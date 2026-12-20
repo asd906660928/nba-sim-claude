@@ -1,0 +1,43 @@
+# Leak-free walk-forward back-test: rebuilds the model for every date from games before that date only.
+# First run downloads every box score + play-by-play of the season (a few minutes); later runs are incremental.
+name: backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      start: { description: "开始日期 YYYY-MM-DD（留空 = 开季后第 15 天）", required: false }
+      end:   { description: "结束日期 YYYY-MM-DD（留空 = 最近一天）", required: false }
+  schedule:
+    - cron: "43 15 * * 1"       # Mondays 10:43 ET
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-sim-claude-state
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: bash scripts/restore_dashboard.sh
+      - run: python run.py pit-sync
+      - name: Walk-forward back-test
+        env:
+          S: ${{ inputs.start }}
+          E: ${{ inputs.end }}
+        run: |
+          args=(pit-backtest)
+          [ -n "$S" ] && args+=(--start "$S")
+          [ -n "$E" ] && args+=(--end "$E")
+          python run.py "${args[@]}"
+          python run.py export
+      - run: bash scripts/commit_state.sh "backtest $(date -u +%Y-%m-%d)"
+      - env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: bash scripts/publish_dashboard.sh

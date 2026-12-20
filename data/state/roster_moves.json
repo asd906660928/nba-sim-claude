@@ -1,0 +1,39 @@
+{
+ "moves": [
+  {
+   "pid": 203932,
+   "player": "Aaron Gordon",
+   "to": "LAC",
+   "date": "2026-12-16",
+   "note": "DEN-LAC trade"
+  },
+  {
+   "pid": 1630192,
+   "player": "Zeke Nnaji",
+   "to": "LAC",
+   "date": "2026-12-16",
+   "note": "DEN-LAC trade"
+  },
+  {
+   "pid": 1629060,
+   "player": "Rui Hachimura",
+   "to": "DEN",
+   "date": "2026-12-16",
+   "note": "DEN-LAC trade"
+  },
+  {
+   "pid": 1627884,
+   "player": "Derrick Jones Jr.",
+   "to": "DEN",
+   "date": "2026-12-16",
+   "note": "DEN-LAC trade"
+  },
+  {
+   "pid": 1627739,
+   "player": "Kris Dunn",
+   "to": "DEN",
+   "date": "2026-12-16",
+   "note": "DEN-LAC trade"
+  }
+ ]
+}

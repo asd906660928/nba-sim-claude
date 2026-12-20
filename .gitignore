@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+engine/*.so
+out/
+site/data/
+.DS_Store
+data/state/bets.json

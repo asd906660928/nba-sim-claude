@@ -1,0 +1,52 @@
+# Daily automation for nba-sim-claude (independent of any other project / repository).
+# GitHub starts scheduled runs late when it is busy (often 5-30 min, sometimes an hour) and avoids nothing at :00,
+# so this fires every 30 minutes at :07 / :37 and `run.py auto` decides what is due from the US-Eastern clock and
+# each game's tip-off: post-game calibration, the main pre-game run (from 09:30 ET) and a refresh for every game
+# tipping off within the next 100 minutes. A run that starts late still lands before tip-off; predictions are locked
+# at tip-off, so a very late run can never touch a game that has started.
+name: auto
+
+on:
+  schedule:
+    - cron: "17 10-12 * * *"    # 05:17-07:17 ET (06:17-08:17 EDT): post-game results + calibration
+    - cron: "7,37 14-23 * * *"  # 09:07-18:37 ET: main pre-game run, early-game refreshes
+    - cron: "7,37 0-3 * * *"    # 19:07-22:37 ET: refreshes for evening and late games (10:30 PM tips included)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-sim-claude-state
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Plan
+        id: plan
+        run: python run.py auto --plan
+      - name: Restore dashboard data
+        if: steps.plan.outputs.idle != 'true'
+        run: bash scripts/restore_dashboard.sh
+      - name: Run due steps
+        if: steps.plan.outputs.idle != 'true'
+        run: python run.py auto
+      - name: Commit state
+        if: steps.plan.outputs.idle != 'true'
+        run: bash scripts/commit_state.sh "auto $(date -u +%Y-%m-%dT%H:%MZ)"
+      - name: Publish dashboard
+        if: steps.plan.outputs.idle != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publish_dashboard.sh
