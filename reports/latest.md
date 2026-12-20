@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-20
 
-更新时间：12-20 11:46（美东）；本次运行：postgame 2026-12-19；main
+更新时间：12-20 15:33（美东）；本次运行：refresh PHX@MEM
 
 ## 赛果对比（2026-12-19）
 
@@ -21,7 +21,7 @@
 |---|---|---|---|---|---|---|
 | WAS@BKN | 15:00 | 113.0-115.5 | 56.6% | +2.5 / 228.5 | 主-3.5→-2.5 / 224.5→224.5 | 111-114（主胜 59.9%） |
 | HOU@TOR | 15:30 | 116.2-107.8 | 28.4% | -8.4 / 224.1 | 主+7.5→+8.5 / 220.5→223.5 | 114-107（主胜 26.9%） |
-| PHX@MEM | 16:00 | 111.3-115.1 | 59.5% | +3.9 / 226.4 | 主-4.5→-5.5 / 222.5→220.5 | 110-114（主胜 62.7%） |
+| PHX@MEM | 16:00 | 111.2-115.2 | 59.7% | +4.0 / 226.5 | 主-4.5→-5.5 / 222.5→220.5 | 109-114（主胜 64.3%） |
 | UTA@CLE | 18:00 | 115.6-118.0 | 56.9% | +2.4 / 233.6 | 主-8.5→-7.5 / 237.5→237.5 | 115-121（主胜 68.1%） |
 | SAC@MIA | 18:00 | 109.1-121.5 | 78.5% | +12.4 / 230.5 | 主-14.5→-13.5 / 234.5→232.5 | 110-123（主胜 82.8%） |
 | OKC@ATL | 19:00 | 112.0-115.3 | 57.7% | +3.3 / 227.3 | 主+1.5→+1.5 / 225.5→226.5 | 113-113（主胜 51.5%） |
@@ -34,7 +34,7 @@
 
 - **WAS@BKN**：让分 主-3.5 → 主-2.5，向奇才移动 1 分；总分 224.5 → 224.5，基本没动；独赢去水后主胜率 58.2% → 57.3%；模型相对初盘更看好奇才 1.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向
 - **HOU@TOR**：让分 主+7.5 → 主+8.5，向火箭移动 1 分；总分 220.5 → 223.5，升 3 分；独赢去水后主胜率 27.2% → 27.8%；模型相对初盘更看好火箭 0.9 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
-- **PHX@MEM**：让分 主-4.5 → 主-5.5，向灰熊移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 220.5，降 2 分；独赢去水后主胜率 61.4% → 63.0%；模型相对初盘更看好太阳 0.6 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
+- **PHX@MEM**：让分 主-4.5 → 主-5.5，向灰熊移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 220.5，降 2 分；独赢去水后主胜率 61.4% → 63.0%；模型相对初盘更看好太阳 0.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
 - **UTA@CLE**：让分 主-8.5 → 主-7.5，向爵士移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 237.5 → 237.5，基本没动；独赢去水后主胜率 73.8% → 71.2%；模型相对初盘更看好爵士 6.1 分；让分走向和模型一致：市场后来的资金和信息与模型同向
 - **SAC@MIA**：让分 主-14.5 → 主-13.5，向国王移动 1 分；NBA 官方赔率源的让分朝相反方向走，两家不一致，信号偏弱；总分 234.5 → 232.5，降 2 分；独赢去水后主胜率 83.9% → 83.4%；模型相对初盘更看好国王 2.1 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
 - **OKC@ATL**：让分 主+1.5 → 主+1.5，基本没动；总分 225.5 → 226.5，升 1 分；独赢去水后主胜率 47.3% → 48.0%；模型相对初盘更看好老鹰 4.8 分；总分走向和模型一致
@@ -44,7 +44,7 @@
 - **IND@LAC**：让分 主+3.5 → 主+5.5，向步行者移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 224.5 → 224.5，基本没动；独赢去水后主胜率 42.1% → 35.8%；模型相对初盘更看好步行者 1.6 分；让分走向和模型一致：市场后来的资金和信息与模型同向
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 59.0%（36/61）；走势与模型反向时，模型那边命中 44.8%（13/29）。样本还小。
 
-伤停：Nolan Traore（Out）、Steven Adams（Out）、Scottie Barnes（Out）、Collin Gillespie（Out）、Ty Jerome（Out）、Cameron Boozer（Out）、Josh Green（Out）、Darryn Peterson（Out）、Keegan Murray（Out）、Alex Caruso（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Tobias Harris（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Cade Cunningham（Out）、Myles Turner（Out）、Jaime Jaquez Jr.（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Aaron Gordon（Out）
+伤停：Nolan Traore（Out）、Steven Adams（Out）、Scottie Barnes（Out）、Dillon Brooks（Out）、Collin Gillespie（Out）、Ty Jerome（Out）、Cameron Boozer（Out）、Josh Green（Out）、Darryn Peterson（Out）、Keegan Murray（Out）、Alex Caruso（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Tobias Harris（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Cade Cunningham（Out）、Myles Turner（Out）、Jaime Jaquez Jr.（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Aaron Gordon（Out）
 
 ## 账本
 
