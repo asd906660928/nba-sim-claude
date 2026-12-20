@@ -531,6 +531,82 @@
     "Natalie Sago",
     "Scott Twardoski"
    ]
+  },
+  {
+   "gid": "0022600396",
+   "date": "2026-12-19",
+   "home": "CHA",
+   "away": "POR",
+   "hpts": 108,
+   "apts": 119,
+   "hposs": 104,
+   "aposs": 102,
+   "hfta": 18,
+   "afta": 24,
+   "hpf": 22,
+   "apf": 17,
+   "refs": [
+    "James Capers",
+    "Brandon Schwab",
+    "Tyler Ricks"
+   ]
+  },
+  {
+   "gid": "0022600397",
+   "date": "2026-12-19",
+   "home": "ATL",
+   "away": "ORL",
+   "hpts": 99,
+   "apts": 91,
+   "hposs": 94,
+   "aposs": 90,
+   "hfta": 16,
+   "afta": 17,
+   "hpf": 15,
+   "apf": 21,
+   "refs": [
+    "Zach Zarba",
+    "Mark Lindsay",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "gid": "0022600398",
+   "date": "2026-12-19",
+   "home": "DAL",
+   "away": "CHI",
+   "hpts": 128,
+   "apts": 107,
+   "hposs": 104,
+   "aposs": 100,
+   "hfta": 28,
+   "afta": 27,
+   "hpf": 19,
+   "apf": 24,
+   "refs": [
+    "Marc Davis",
+    "Brent Barnaky",
+    "Agon Abazi"
+   ]
+  },
+  {
+   "gid": "0022600399",
+   "date": "2026-12-19",
+   "home": "DEN",
+   "away": "LAL",
+   "hpts": 106,
+   "apts": 114,
+   "hposs": 99,
+   "aposs": 101,
+   "hfta": 24,
+   "afta": 35,
+   "hpf": 25,
+   "apf": 25,
+   "refs": [
+    "Josh Tiven",
+    "Eric Dalen",
+    "Chelisa Painter"
+   ]
   }
  ]
 }
