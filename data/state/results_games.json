@@ -607,6 +607,196 @@
     "Eric Dalen",
     "Chelisa Painter"
    ]
+  },
+  {
+   "gid": "0022600400",
+   "date": "2026-12-20",
+   "home": "BKN",
+   "away": "WAS",
+   "hpts": 105,
+   "apts": 102,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 16,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 19,
+   "refs": [
+    "Karl Lane",
+    "Brian Forte",
+    "Dannica Baroody"
+   ]
+  },
+  {
+   "gid": "0022600401",
+   "date": "2026-12-20",
+   "home": "TOR",
+   "away": "HOU",
+   "hpts": 108,
+   "apts": 106,
+   "hposs": 102,
+   "aposs": 100,
+   "hfta": 25,
+   "afta": 19,
+   "hpf": 20,
+   "apf": 24,
+   "refs": [
+    "Tony Brothers",
+    "Jonathan Sterling",
+    "Brandon Adair"
+   ]
+  },
+  {
+   "gid": "0022600402",
+   "date": "2026-12-20",
+   "home": "MEM",
+   "away": "PHX",
+   "hpts": 96,
+   "apts": 105,
+   "hposs": 98,
+   "aposs": 94,
+   "hfta": 16,
+   "afta": 19,
+   "hpf": 18,
+   "apf": 16,
+   "refs": [
+    "James Williams",
+    "Robert Hussey",
+    "Simone Jelks"
+   ]
+  },
+  {
+   "gid": "0022600403",
+   "date": "2026-12-20",
+   "home": "CLE",
+   "away": "UTA",
+   "hpts": 119,
+   "apts": 115,
+   "hposs": 100,
+   "aposs": 101,
+   "hfta": 30,
+   "afta": 26,
+   "hpf": 21,
+   "apf": 22,
+   "refs": [
+    "Ben Taylor",
+    "Dedric Taylor",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600404",
+   "date": "2026-12-20",
+   "home": "MIA",
+   "away": "SAC",
+   "hpts": 119,
+   "apts": 107,
+   "hposs": 104,
+   "aposs": 102,
+   "hfta": 37,
+   "afta": 15,
+   "hpf": 11,
+   "apf": 27,
+   "refs": [
+    "Bill Kennedy",
+    "Ray Acosta",
+    "Suyash Mehta"
+   ]
+  },
+  {
+   "gid": "0022600405",
+   "date": "2026-12-20",
+   "home": "ATL",
+   "away": "OKC",
+   "hpts": 110,
+   "apts": 120,
+   "hposs": 100,
+   "aposs": 95,
+   "hfta": 16,
+   "afta": 28,
+   "hpf": 28,
+   "apf": 18,
+   "refs": [
+    "Scott Foster",
+    "CJ Washington",
+    "Nate Cearley"
+   ]
+  },
+  {
+   "gid": "0022600406",
+   "date": "2026-12-20",
+   "home": "NOP",
+   "away": "SAS",
+   "hpts": 96,
+   "apts": 109,
+   "hposs": 101,
+   "aposs": 102,
+   "hfta": 24,
+   "afta": 27,
+   "hpf": 22,
+   "apf": 18,
+   "refs": [
+    "Nick Buchert",
+    "Natalie Sago",
+    "Phenizee Ransom"
+   ]
+  },
+  {
+   "gid": "0022600407",
+   "date": "2026-12-20",
+   "home": "BOS",
+   "away": "DET",
+   "hpts": 118,
+   "apts": 115,
+   "hposs": 102,
+   "aposs": 103,
+   "hfta": 24,
+   "afta": 20,
+   "hpf": 18,
+   "apf": 23,
+   "refs": [
+    "Sean Wright",
+    "Mousa Dagher",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600408",
+   "date": "2026-12-20",
+   "home": "MIL",
+   "away": "GSW",
+   "hpts": 101,
+   "apts": 116,
+   "hposs": 100,
+   "aposs": 102,
+   "hfta": 17,
+   "afta": 27,
+   "hpf": 21,
+   "apf": 16,
+   "refs": [
+    "Courtney Kirkland",
+    "Ashley Moyer-Gleich",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600409",
+   "date": "2026-12-20",
+   "home": "LAC",
+   "away": "IND",
+   "hpts": 124,
+   "apts": 132,
+   "hposs": 100,
+   "aposs": 99,
+   "hfta": 17,
+   "afta": 25,
+   "hpf": 19,
+   "apf": 15,
+   "refs": [
+    "Tre Maddox",
+    "John Butler",
+    "J.T. Orr"
+   ]
   }
  ]
 }
