@@ -3799,7 +3799,7 @@
     "gid": "0022600418",
     "tip_utc": "2026-12-22T03:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": -10.5,
      "spread": -10.5,
@@ -3865,7 +3865,8 @@
       "spread": -9.5,
       "total_line": 232.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-22T03:17:51+00:00"
    },
    "DEN@LAC": {
     "home": "LAC",
@@ -3909,7 +3910,7 @@
     ],
     "sd_margin": 13.5,
     "model_version": 5,
-    "created_utc": "2026-12-22T02:24:23+00:00",
+    "created_utc": "2026-12-22T03:17:51+00:00",
     "gid": "0022600419",
     "tip_utc": "2026-12-22T03:30:00Z",
     "run_type": "refresh",
@@ -3918,17 +3919,17 @@
      "open_spread": 8.5,
      "spread": 10.5,
      "open_total": 228.5,
-     "total": 228.5,
+     "total": 229.5,
      "p_home_open": 0.2515,
      "p_home": 0.214,
      "spread_odds_home": -112.0,
      "spread_odds_away": -108.0,
-     "over_odds": -115.0,
-     "under_odds": -105.0
+     "over_odds": -107.0,
+     "under_odds": -113.0
     },
     "movement": {
      "spread_move": 2.0,
-     "total_move": 0.0,
+     "total_move": 1.0,
      "p_home_open": 0.2515,
      "p_home": 0.214,
      "nba_move": 2.0,
@@ -3936,10 +3937,10 @@
      "model_edge_open": 7.1,
      "model_total_edge_open": -2.5,
      "spread_vs_model": "against_model",
-     "total_vs_model": null,
-     "market_shift_since_prev": -1.0,
-     "model_shift_since_prev": 3.3,
-     "prev_utc": "2026-12-21T16:50:56+00:00"
+     "total_vs_model": "against_model",
+     "market_shift_since_prev": 0.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-22T02:24:23+00:00"
     },
     "blend": {
      "mean_home": 110.9,
@@ -3950,7 +3951,7 @@
      "p_cover_open": 0.544,
      "p_over_open": 0.4682,
      "p_cover_cur": 0.6332,
-     "p_over_cur": 0.4682,
+     "p_over_cur": 0.4462,
      "w_margin": 0.434,
      "w_total": 0.236
     },
@@ -3958,7 +3959,7 @@
      "p_cover_open": 0.6733,
      "p_over_open": 0.4427,
      "p_cover_cur": 0.7482,
-     "p_over_cur": 0.4427
+     "p_over_cur": 0.419
     },
     "revisions": [
      {
@@ -3969,6 +3970,15 @@
       "run_type": "main",
       "spread": 9.5,
       "total_line": 230.5
+     },
+     {
+      "mean_home": 112.3,
+      "mean_away": 113.7,
+      "p_home": 0.4442,
+      "created_utc": "2026-12-22T02:24:23+00:00",
+      "run_type": "refresh",
+      "spread": 10.5,
+      "total_line": 228.5
      }
     ]
    }

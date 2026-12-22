@@ -333,8 +333,8 @@
   {
    "team": "IND",
    "player": "T.J. McConnell",
-   "status": "Questionable",
-   "note": "McConnell (hamstring) is questionable for Monday's game against the Lakers."
+   "status": "Out",
+   "note": "McConnell (hamstring) is out for Monday's meeting with the Lakers."
   },
   {
    "team": "IND",
@@ -389,6 +389,12 @@
    "player": "Adou Thiero",
    "status": "Out",
    "note": "Thiero (face) has been ruled out for Monday's game against the Pacers."
+  },
+  {
+   "team": "MEM",
+   "player": "Jaylen Wells",
+   "status": "Doubtful",
+   "note": "Wells is doubtful to return to Monday's game in New Orleans due to a neck injury."
   },
   {
    "team": "MEM",
@@ -644,15 +650,15 @@
   },
   {
    "team": "POR",
-   "player": "Ja Morant",
-   "status": "Day-To-Day",
-   "note": "Morant tallied 31 points (11-19 FG, 4-7 3Pt, 5-5 FT), three rebounds, seven assists and one steal in 39 minutes during S"
+   "player": "Robert Williams III",
+   "status": "Out",
+   "note": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn."
   },
   {
    "team": "POR",
-   "player": "Robert Williams III",
-   "status": "Questionable",
-   "note": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury."
+   "player": "Ja Morant",
+   "status": "Out",
+   "note": "Morant (nose) won't return to Monday's game versus the Nets."
   },
   {
    "team": "POR",
@@ -783,44 +789,20 @@
  ],
  "roster_moves": [],
  "odds": {
-  "IND@LAL": {
-   "book": "Draft Kings",
-   "open_spread": -10.5,
-   "spread": -10.5,
-   "open_total": 228.5,
-   "total": 232.5,
-   "ml_home_open": -402.0,
-   "ml_home": -406.0,
-   "ml_away_open": 317.0,
-   "ml_away": 319.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -116.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -10.0,
-    "spread": -10.5,
-    "dec_home_open": 1.24,
-    "dec_home": 1.24,
-    "dec_away_open": 4.2,
-    "dec_away": 4.2
-   }
-  },
   "DEN@LAC": {
    "book": "Draft Kings",
    "open_spread": 8.5,
    "spread": 10.5,
    "open_total": 228.5,
-   "total": 228.5,
+   "total": 229.5,
    "ml_home_open": 282.0,
    "ml_home": 349.0,
    "ml_away_open": -353.0,
    "ml_away": -449.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
@@ -925,6 +907,18 @@
     "dec_home": 1.17,
     "dec_away_open": 6.6,
     "dec_away": 5.25
+   }
+  },
+  "IND@LAL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -10.0,
+    "spread": -10.5,
+    "dec_home_open": 1.24,
+    "dec_home": 1.25,
+    "dec_away_open": 4.2,
+    "dec_away": 4.1
    }
   }
  }

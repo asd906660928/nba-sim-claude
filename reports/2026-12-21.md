@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-21
 
-更新时间：12-21 21:24（美东）；本次运行：refresh IND@LAL,DEN@LAC
+更新时间：12-21 22:17（美东）；本次运行：refresh DEN@LAC
 
 ## 赛果对比（2026-12-20）
 
@@ -34,7 +34,7 @@
 | MEM@NOP | 20:00 | 115.8-111.9 | 39.4% | -3.9 / 227.8 | 主+3.5→+4.5 / 229.5→228.5 | 117-113（主胜 37.8%） |
 | MIL@SAS | 20:00 | 105.6-118.0 | 79.5% | +12.5 / 223.6 | 主-15.5→-11.5 / 226.5→223.5 | 106-120（主胜 85.8%） |
 | IND@LAL | 22:00 | 112.3-117.6 | 64.1% | +5.3 / 229.9 | 主-10.5→-10.5 / 228.5→232.5 | 110-119（主胜 74.2%） |
-| DEN@LAC | 22:30 | 113.7-112.3 | 44.4% | -1.4 / 226.0 | 主+8.5→+10.5 / 228.5→228.5 | 117-111（主胜 31.3%） |
+| DEN@LAC | 22:30 | 113.7-112.3 | 44.4% | -1.4 / 226.0 | 主+8.5→+10.5 / 228.5→229.5 | 117-111（主胜 31.3%） |
 
 ## 盘口走势
 
@@ -47,7 +47,7 @@
 - **MEM@NOP**：让分 主+3.5 → 主+4.5，向灰熊移动 1 分；NBA 官方赔率源的让分朝相反方向走，两家不一致，信号偏弱；总分 229.5 → 228.5，降 1 分；独赢去水后主胜率 42.4% → 37.5%；模型和初盘的分差判断基本一致；总分走向和模型一致；与上次模拟相比，模型分差变化 +0.7（伤病名单更新）
 - **MIL@SAS**：让分 主-15.5 → 主-11.5，向雄鹿移动 4 分；NBA 官方赔率源同方向移动，两家一致；总分 226.5 → 223.5，降 3 分；独赢去水后主胜率 85.4% → 80.6%；模型相对初盘更看好雄鹿 3.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
 - **IND@LAL**：让分 主-10.5 → 主-10.5，基本没动；总分 228.5 → 232.5，升 4 分；独赢去水后主胜率 77.0% → 77.1%；模型相对初盘更看好步行者 5.2 分；总分走向和模型一致
-- **DEN@LAC**：让分 主+8.5 → 主+10.5，向掘金移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 228.5 → 228.5，基本没动；独赢去水后主胜率 25.1% → 21.4%；模型相对初盘更看好快船 7.1 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；与上次模拟相比，模型分差变化 +3.3（伤病名单更新）
+- **DEN@LAC**：让分 主+8.5 → 主+10.5，向掘金移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 228.5 → 229.5，升 1 分；独赢去水后主胜率 25.1% → 21.4%；模型相对初盘更看好快船 7.1 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 57.4%（39/68）；走势与模型反向时，模型那边命中 48.4%（15/31）。样本还小。
 
 伤停：Joel Embiid（Out）、Jalen Brunson（Out）、Landry Shamet（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Keegan Murray（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Damian Lillard（Out）、Trey Murphy III（Out）、Day'Ron Sharpe（Out）、Nolan Traore（Out）、Mikel Brown Jr.（Out）、Jalen Smith（Out）、Caleb Wilson（Out）、Dillon Brooks（Out）、Collin Gillespie（Out）、Anthony Edwards（Out）、Bones Hyland（Out）、Joan Beringer（Out）、Ty Jerome（Out）、Myles Turner（Out）、Caris LeVert（Out）、Kyle Kuzma（Out）、Tyler Herro（Out）、Jaime Jaquez Jr.（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Devin Vassell（Out）、Victor Wembanyama（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Braden Smith（Out）、Trevon Brazile（Out）、Darius Garland（Out）、Isaiah Jackson（Out）
