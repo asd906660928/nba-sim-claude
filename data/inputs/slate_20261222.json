@@ -82,20 +82,8 @@
   {
    "team": "BKN",
    "player": "Day'Ron Sharpe",
-   "status": "Out",
-   "note": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers."
-  },
-  {
-   "team": "BKN",
-   "player": "Trey Murphy III",
-   "status": "Out",
-   "note": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers."
-  },
-  {
-   "team": "BKN",
-   "player": "Mikel Brown Jr.",
-   "status": "Out",
-   "note": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers."
+   "status": "Questionable",
+   "note": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs."
   },
   {
    "team": "BKN",
@@ -358,20 +346,26 @@
   {
    "team": "MEM",
    "player": "Jaylen Wells",
-   "status": "Day-To-Day",
-   "note": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two"
+   "status": "Doubtful",
+   "note": "Wells (neck) is doubtful for Wednesday's game against the Raptors."
+  },
+  {
+   "team": "MEM",
+   "player": "Quinten Post",
+   "status": "Out",
+   "note": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
+  },
+  {
+   "team": "MEM",
+   "player": "Cedric Coward",
+   "status": "Questionable",
+   "note": "Coward (neck) is questionable for Wednesday's game against the Raptors."
   },
   {
    "team": "MEM",
    "player": "Karim Lopez",
    "status": "Out",
    "note": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
-  },
-  {
-   "team": "MEM",
-   "player": "Quinten Post",
-   "status": "Out",
-   "note": "Post (ankle) has been ruled out for Monday's game against New Orleans."
   },
   {
    "team": "MEM",
@@ -399,27 +393,27 @@
   },
   {
    "team": "MIL",
-   "player": "Caris LeVert",
-   "status": "Out",
-   "note": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy."
+   "player": "Tyler Herro",
+   "status": "Questionable",
+   "note": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
   },
   {
    "team": "MIL",
-   "player": "Kyle Kuzma",
+   "player": "Caris LeVert",
    "status": "Out",
-   "note": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio."
+   "note": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
   },
   {
    "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "status": "Out",
-   "note": "Jaquez (ankle) has been ruled out for Monday's game against the Spurs."
+   "note": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
   },
   {
    "team": "MIL",
-   "player": "Tyler Herro",
-   "status": "Out",
-   "note": "Herro (back) has been ruled out for Monday's game against the Spurs."
+   "player": "Nate Ament",
+   "status": "Questionable",
+   "note": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
   },
   {
    "team": "MIL",
@@ -429,9 +423,15 @@
   },
   {
    "team": "MIN",
+   "player": "Terrence Shannon Jr.",
+   "status": "Questionable",
+   "note": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks."
+  },
+  {
+   "team": "MIN",
    "player": "Bones Hyland",
-   "status": "Out",
-   "note": "Hyland (ankle) has been ruled out for Monday's game against the Suns."
+   "status": "Questionable",
+   "note": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
   },
   {
    "team": "MIN",
@@ -453,15 +453,21 @@
   },
   {
    "team": "NO",
+   "player": "Karlo Matkovic",
+   "status": "Questionable",
+   "note": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
+  },
+  {
+   "team": "NO",
    "player": "Bennedict Mathurin",
    "status": "Out",
    "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
   },
   {
-   "team": "NO",
-   "player": "Karlo Matkovic",
+   "team": "NY",
+   "player": "Miles McBride",
    "status": "Out",
-   "note": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
+   "note": "McBride (groin) won't play in Wednesday's game against the Jazz."
   },
   {
    "team": "NY",
@@ -474,12 +480,6 @@
    "player": "Jalen Brunson",
    "status": "Day-To-Day",
    "note": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
-  },
-  {
-   "team": "NY",
-   "player": "Miles McBride",
-   "status": "Out",
-   "note": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports."
   },
   {
    "team": "NY",
@@ -575,7 +575,7 @@
    "team": "PHI",
    "player": "LeBron James",
    "status": "Out",
-   "note": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 1"
+   "note": "James (back) won't play in Wednesday's game against the Rockets."
   },
   {
    "team": "PHI",
@@ -687,15 +687,15 @@
   },
   {
    "team": "TOR",
-   "player": "Trayce Jackson-Davis",
+   "player": "Jakob Poeltl",
    "status": "Out",
-   "note": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
+   "note": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
   },
   {
    "team": "TOR",
-   "player": "Jakob Poeltl",
-   "status": "Questionable",
-   "note": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
+   "player": "Trayce Jackson-Davis",
+   "status": "Out",
+   "note": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
   },
   {
    "team": "TOR",
@@ -723,12 +723,6 @@
   },
   {
    "team": "WSH",
-   "player": "Tre Johnson",
-   "status": "Questionable",
-   "note": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors."
-  },
-  {
-   "team": "WSH",
    "player": "Tristan Vukcevic",
    "status": "Out",
    "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
@@ -749,65 +743,65 @@
  "roster_moves": [],
  "odds": {
   "TOR@WAS": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 1.5,
-   "spread": -1.5,
+   "spread": 1.5,
    "open_total": 218.5,
-   "total": 221.5,
+   "total": 220.5,
    "ml_home_open": -104.0,
-   "ml_home": -117.0,
+   "ml_home": -102.0,
    "ml_away_open": -114.0,
-   "ml_away": -101.0,
-   "spread_odds_home": -107.0,
-   "spread_odds_away": -113.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "ml_away": -116.0,
+   "spread_odds_home": -111.0,
+   "spread_odds_away": -109.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 1.5,
-    "spread": -1.5,
+    "spread": 1.5,
     "dec_home_open": 1.96,
-    "dec_home": 1.87,
+    "dec_home": 1.99,
     "dec_away_open": 1.87,
-    "dec_away": 1.96
+    "dec_away": 1.84
    }
   },
   "DET@OKC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 2.5,
    "spread": -1.5,
    "open_total": 217.5,
-   "total": 218.5,
+   "total": 217.5,
    "ml_home_open": 118.0,
    "ml_home": -118.0,
    "ml_away_open": -140.0,
    "ml_away": 100.0,
    "spread_odds_home": -107.0,
    "spread_odds_away": -113.0,
-   "over_odds": -111.0,
-   "under_odds": -109.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -1.0,
+    "spread": -1.5,
     "dec_home_open": 1.73,
-    "dec_home": 1.83,
+    "dec_home": 1.87,
     "dec_away_open": 2.14,
-    "dec_away": 2.0
+    "dec_away": 1.96
    }
   },
   "DAL@GSW": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -3.5,
-   "spread": 2.5,
+   "spread": 3.5,
    "open_total": 225.5,
    "total": 221.5,
    "ml_home_open": -146.0,
-   "ml_home": 123.0,
+   "ml_home": 129.0,
    "ml_away_open": 123.0,
-   "ml_away": -145.0,
-   "spread_odds_home": -105.0,
-   "spread_odds_away": -115.0,
+   "ml_away": -153.0,
+   "spread_odds_home": -118.0,
+   "spread_odds_away": -102.0,
    "over_odds": -112.0,
    "under_odds": -108.0,
    "nba": {
@@ -815,9 +809,9 @@
     "open_spread": -3.5,
     "spread": 3.5,
     "dec_home_open": 1.62,
-    "dec_home": 2.22,
+    "dec_home": 2.26,
     "dec_away_open": 2.34,
-    "dec_away": 1.68
+    "dec_away": 1.66
    }
   }
  }
