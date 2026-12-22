@@ -212,6 +212,30 @@
   },
   {
    "team": "DAL",
+   "player": "Naji Marshall",
+   "status": "Questionable",
+   "note": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning"
+  },
+  {
+   "team": "DAL",
+   "player": "Jett Howard",
+   "status": "Out",
+   "note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
+  },
+  {
+   "team": "DAL",
+   "player": "Sergio de Larrea",
+   "status": "Probable",
+   "note": "De Larrea (knee) is probable for Tuesday's game against the Warriors."
+  },
+  {
+   "team": "DAL",
+   "player": "Tarik Biberovic",
+   "status": "Doubtful",
+   "note": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News r"
+  },
+  {
+   "team": "DAL",
    "player": "Kyrie Irving",
    "status": "Out",
    "note": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesda"
@@ -221,24 +245,6 @@
    "player": "Dereck Lively II",
    "status": "Out",
    "note": "Lively (foot) has been cleared for full-contact practices and scrimmages."
-  },
-  {
-   "team": "DAL",
-   "player": "Sergio de Larrea",
-   "status": "Out",
-   "note": "De Larrea (knee) won't play Saturday versus the Bulls."
-  },
-  {
-   "team": "DAL",
-   "player": "Tarik Biberovic",
-   "status": "Out",
-   "note": "Biberovic (heel) has been ruled out for Saturday's game against Chicago."
-  },
-  {
-   "team": "DAL",
-   "player": "Jett Howard",
-   "status": "Out",
-   "note": "Howard (knee) has been ruled out for Saturday's game against the Bulls."
   },
   {
    "team": "DAL",
@@ -386,12 +392,6 @@
   },
   {
    "team": "MEM",
-   "player": "Cameron Boozer",
-   "status": "Questionable",
-   "note": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans."
-  },
-  {
-   "team": "MEM",
    "player": "Karim Lopez",
    "status": "Out",
    "note": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
@@ -401,12 +401,6 @@
    "player": "Quinten Post",
    "status": "Out",
    "note": "Post (ankle) has been ruled out for Monday's game against New Orleans."
-  },
-  {
-   "team": "MEM",
-   "player": "Isaiah Stewart",
-   "status": "Questionable",
-   "note": "Stewart (knee) is questionable for Monday's game against the Pelicans."
   },
   {
    "team": "MEM",
@@ -777,140 +771,20 @@
  ],
  "roster_moves": [],
  "odds": {
-  "POR@BKN": {
-   "book": "DraftKings",
-   "open_spread": 5.5,
-   "spread": 9.5,
-   "open_total": 223.5,
-   "total": 221.5,
-   "ml_home_open": 173.0,
-   "ml_home": 284.0,
-   "ml_away_open": -207.0,
-   "ml_away": -355.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 5.5,
-    "spread": 9.5,
-    "dec_home_open": 2.98,
-    "dec_home": 3.8,
-    "dec_away_open": 1.41,
-    "dec_away": 1.28
-   }
-  },
-  "CHI@MIA": {
-   "book": "DraftKings",
-   "open_spread": -9.5,
-   "spread": -7.5,
-   "open_total": 235.5,
-   "total": 234.5,
-   "ml_home_open": -339.0,
-   "ml_home": -281.0,
-   "ml_away_open": 272.0,
-   "ml_away": 230.0,
-   "spread_odds_home": -115.0,
-   "spread_odds_away": -105.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -7.0,
-    "spread": -7.5,
-    "dec_home_open": 1.32,
-    "dec_home": 1.36,
-    "dec_away_open": 3.45,
-    "dec_away": 3.25
-   }
-  },
-  "PHX@MIN": {
-   "book": "DraftKings",
-   "open_spread": -8.5,
-   "spread": -8.5,
-   "open_total": 223.5,
-   "total": 219.5,
-   "ml_home_open": -315.0,
-   "ml_home": -326.0,
-   "ml_away_open": 254.0,
-   "ml_away": 263.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -8.5,
-    "spread": -7.5,
-    "dec_home_open": 1.3,
-    "dec_home": 1.31,
-    "dec_away_open": 3.65,
-    "dec_away": 3.55
-   }
-  },
-  "MEM@NOP": {
-   "book": "DraftKings",
-   "open_spread": 3.5,
-   "spread": 4.5,
-   "open_total": 229.5,
-   "total": 228.5,
-   "ml_home_open": 126.0,
-   "ml_home": 156.0,
-   "ml_away_open": -150.0,
-   "ml_away": -186.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 4.5,
-    "spread": 3.5,
-    "dec_home_open": 2.48,
-    "dec_home": 2.42,
-    "dec_away_open": 1.56,
-    "dec_away": 1.58
-   }
-  },
-  "MIL@SAS": {
-   "book": "DraftKings",
-   "open_spread": -15.5,
-   "spread": -11.5,
-   "open_total": 226.5,
-   "total": 223.5,
-   "ml_home_open": -800.0,
-   "ml_home": -520.0,
-   "ml_away_open": 557.0,
-   "ml_away": 395.0,
-   "spread_odds_home": -109.0,
-   "spread_odds_away": -111.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -15.5,
-    "spread": -11.5,
-    "dec_home_open": 1.12,
-    "dec_home": 1.19,
-    "dec_away_open": 6.6,
-    "dec_away": 4.9
-   }
-  },
   "IND@LAL": {
    "book": "DraftKings",
    "open_spread": -10.5,
    "spread": -9.5,
    "open_total": 228.5,
-   "total": 231.5,
+   "total": 232.5,
    "ml_home_open": -402.0,
    "ml_home": -406.0,
    "ml_away_open": 317.0,
    "ml_away": 319.0,
    "spread_odds_home": -114.0,
    "spread_odds_away": -106.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -10.0,
@@ -924,25 +798,25 @@
   "DEN@LAC": {
    "book": "DraftKings",
    "open_spread": 8.5,
-   "spread": 11.5,
+   "spread": 10.5,
    "open_total": 228.5,
    "total": 229.5,
    "ml_home_open": 282.0,
-   "ml_home": 365.0,
+   "ml_home": 349.0,
    "ml_away_open": -353.0,
-   "ml_away": -474.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "ml_away": -449.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -114.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
-    "spread": 11.0,
+    "spread": 10.0,
     "dec_home_open": 3.7,
-    "dec_home": 4.6,
+    "dec_home": 4.45,
     "dec_away_open": 1.29,
-    "dec_away": 1.21
+    "dec_away": 1.22
    }
   },
   "PHI@CHA": {
@@ -979,6 +853,66 @@
     "dec_home": 1.19,
     "dec_away_open": 5.0,
     "dec_away": 4.9
+   }
+  },
+  "POR@BKN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 5.5,
+    "spread": 9.5,
+    "dec_home_open": 2.98,
+    "dec_home": 3.8,
+    "dec_away_open": 1.41,
+    "dec_away": 1.28
+   }
+  },
+  "CHI@MIA": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -7.0,
+    "spread": -7.5,
+    "dec_home_open": 1.32,
+    "dec_home": 1.36,
+    "dec_away_open": 3.45,
+    "dec_away": 3.25
+   }
+  },
+  "PHX@MIN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -8.5,
+    "spread": -7.5,
+    "dec_home_open": 1.3,
+    "dec_home": 1.31,
+    "dec_away_open": 3.65,
+    "dec_away": 3.55
+   }
+  },
+  "MEM@NOP": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 4.5,
+    "spread": 4.5,
+    "dec_home_open": 2.48,
+    "dec_home": 2.38,
+    "dec_away_open": 1.56,
+    "dec_away": 1.6
+   }
+  },
+  "MIL@SAS": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -15.5,
+    "spread": -12.5,
+    "dec_home_open": 1.12,
+    "dec_home": 1.17,
+    "dec_away_open": 6.6,
+    "dec_away": 5.25
    }
   }
  }
