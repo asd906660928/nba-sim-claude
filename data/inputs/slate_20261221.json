@@ -278,15 +278,27 @@
   },
   {
    "team": "GS",
-   "player": "Draymond Green",
-   "status": "Out",
-   "note": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+   "player": "Gary Payton II",
+   "status": "Questionable",
+   "note": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
   },
   {
    "team": "GS",
    "player": "De'Anthony Melton",
-   "status": "Out",
-   "note": "Melton (knee) is listed as out for Sunday's game versus Milwaukee."
+   "status": "Questionable",
+   "note": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
+  },
+  {
+   "team": "GS",
+   "player": "Al Horford",
+   "status": "Questionable",
+   "note": "Horford (back) is questionable for Tuesday's game against the Mavericks."
+  },
+  {
+   "team": "GS",
+   "player": "Draymond Green",
+   "status": "Questionable",
+   "note": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
   },
   {
    "team": "GS",
@@ -317,12 +329,6 @@
    "player": "Jabari Smith Jr.",
    "status": "Day-To-Day",
    "note": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports."
-  },
-  {
-   "team": "IND",
-   "player": "Johnny Furphy",
-   "status": "Questionable",
-   "note": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers."
   },
   {
    "team": "IND",
@@ -383,12 +389,6 @@
    "player": "Adou Thiero",
    "status": "Out",
    "note": "Thiero (face) has been ruled out for Monday's game against the Pacers."
-  },
-  {
-   "team": "LAL",
-   "player": "Matisse Thybulle",
-   "status": "Questionable",
-   "note": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
    "team": "MEM",
@@ -644,6 +644,18 @@
   },
   {
    "team": "POR",
+   "player": "Ja Morant",
+   "status": "Day-To-Day",
+   "note": "Morant tallied 31 points (11-19 FG, 4-7 3Pt, 5-5 FT), three rebounds, seven assists and one steal in 39 minutes during S"
+  },
+  {
+   "team": "POR",
+   "player": "Robert Williams III",
+   "status": "Questionable",
+   "note": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury."
+  },
+  {
+   "team": "POR",
    "player": "Damian Lillard",
    "status": "Out",
    "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same c"
@@ -772,17 +784,17 @@
  "roster_moves": [],
  "odds": {
   "IND@LAL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -10.5,
-   "spread": -9.5,
+   "spread": -10.5,
    "open_total": 228.5,
    "total": 232.5,
    "ml_home_open": -402.0,
    "ml_home": -406.0,
    "ml_away_open": 317.0,
    "ml_away": 319.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
+   "spread_odds_home": -104.0,
+   "spread_odds_away": -116.0,
    "over_odds": -107.0,
    "under_odds": -113.0,
    "nba": {
@@ -790,29 +802,29 @@
     "open_spread": -10.0,
     "spread": -10.5,
     "dec_home_open": 1.24,
-    "dec_home": 1.25,
+    "dec_home": 1.24,
     "dec_away_open": 4.2,
-    "dec_away": 4.1
+    "dec_away": 4.2
    }
   },
   "DEN@LAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 8.5,
    "spread": 10.5,
    "open_total": 228.5,
-   "total": 229.5,
+   "total": 228.5,
    "ml_home_open": 282.0,
    "ml_home": 349.0,
    "ml_away_open": -353.0,
    "ml_away": -449.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "spread_odds_home": -112.0,
+   "spread_odds_away": -108.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
-    "spread": 10.0,
+    "spread": 10.5,
     "dec_home_open": 3.7,
     "dec_home": 4.45,
     "dec_away_open": 1.29,
