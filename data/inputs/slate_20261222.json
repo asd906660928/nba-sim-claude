@@ -147,21 +147,9 @@
   },
   {
    "team": "DAL",
-   "player": "Naji Marshall",
-   "status": "Questionable",
-   "note": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning"
-  },
-  {
-   "team": "DAL",
    "player": "Jett Howard",
    "status": "Out",
    "note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
-  },
-  {
-   "team": "DAL",
-   "player": "Sergio de Larrea",
-   "status": "Probable",
-   "note": "De Larrea (knee) is probable for Tuesday's game against the Warriors."
   },
   {
    "team": "DAL",
@@ -184,14 +172,8 @@
   {
    "team": "DEN",
    "player": "Trevon Brazile",
-   "status": "Day-To-Day",
-   "note": "Brazile (thumb) is out for Monday's game against the Clippers."
-  },
-  {
-   "team": "DET",
-   "player": "John Collins",
-   "status": "Questionable",
-   "note": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder."
+   "status": "Out",
+   "note": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
   },
   {
    "team": "DET",
@@ -213,12 +195,6 @@
   },
   {
    "team": "GS",
-   "player": "Charles Bassey",
-   "status": "Day-To-Day",
-   "note": "Bassey (illness) is expected to play Tuesday against Dallas."
-  },
-  {
-   "team": "GS",
    "player": "Al Horford",
    "status": "Out",
    "note": "Horford (back) is out for Tuesday's game against the Mavericks."
@@ -234,12 +210,6 @@
    "player": "Stephen Curry",
    "status": "Out",
    "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-  },
-  {
-   "team": "GS",
-   "player": "Gary Payton II",
-   "status": "Questionable",
-   "note": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
   },
   {
    "team": "GS",
@@ -285,9 +255,15 @@
   },
   {
    "team": "IND",
+   "player": "T.J. McConnell",
+   "status": "Questionable",
+   "note": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
+  },
+  {
+   "team": "IND",
    "player": "Johnny Furphy",
-   "status": "Available",
-   "note": "Furphy is available for Monday's game against the Lakers."
+   "status": "Questionable",
+   "note": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
   },
   {
    "team": "IND",
@@ -300,12 +276,6 @@
    "player": "Ivica Zubac",
    "status": "Questionable",
    "note": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
-  },
-  {
-   "team": "IND",
-   "player": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "note": "McConnell (hamstring) is out for Monday's meeting with the Lakers."
   },
   {
    "team": "IND",
@@ -327,15 +297,15 @@
   },
   {
    "team": "LAC",
-   "player": "Darius Garland",
+   "player": "Isaiah Jackson",
    "status": "Out",
-   "note": "Garland (rest) has been ruled out for Monday's game against the Nuggets."
+   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
-   "player": "Isaiah Jackson",
+   "player": "Keaton Wagler",
    "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Monday's game against Denver."
+   "note": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -352,8 +322,8 @@
   {
    "team": "LAL",
    "player": "Adou Thiero",
-   "status": "Out",
-   "note": "Thiero (face) has been ruled out for Monday's game against the Pacers."
+   "status": "Questionable",
+   "note": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
   },
   {
    "team": "MEM",
@@ -611,19 +581,19 @@
    "team": "PHX",
    "player": "Dillon Brooks",
    "status": "Out",
-   "note": "Brooks (knee) has been ruled out for Monday's game at Minnesota."
-  },
-  {
-   "team": "PHX",
-   "player": "Collin Gillespie",
-   "status": "Out",
-   "note": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves."
+   "note": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
   },
   {
    "team": "PHX",
    "player": "Koa Peat",
    "status": "Out",
-   "note": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema."
+   "note": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
+  },
+  {
+   "team": "PHX",
+   "player": "Collin Gillespie",
+   "status": "Questionable",
+   "note": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
   },
   {
    "team": "PHX",
@@ -663,9 +633,27 @@
   },
   {
    "team": "SAC",
+   "player": "Leaky Black",
+   "status": "Doubtful",
+   "note": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
+  },
+  {
+   "team": "SAC",
+   "player": "Domantas Sabonis",
+   "status": "Questionable",
+   "note": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
+  },
+  {
+   "team": "SAC",
    "player": "Keegan Murray",
    "status": "Out",
-   "note": "Murray (ankle) has been ruled out for Monday's game against the Magic."
+   "note": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
+  },
+  {
+   "team": "SAC",
+   "player": "Daeqwon Plowden",
+   "status": "Questionable",
+   "note": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
   },
   {
    "team": "SAC",
@@ -754,52 +742,28 @@
  ],
  "roster_moves": [],
  "odds": {
-  "DET@OKC": {
-   "book": "DraftKings",
-   "open_spread": 2.5,
-   "spread": -1.5,
-   "open_total": 217.5,
-   "total": 217.5,
-   "ml_home_open": 118.0,
-   "ml_home": -114.0,
-   "ml_away_open": -140.0,
-   "ml_away": -104.0,
-   "spread_odds_home": -102.0,
-   "spread_odds_away": -118.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -2.5,
-    "spread": -1.5,
-    "dec_home_open": 1.73,
-    "dec_home": 1.87,
-    "dec_away_open": 2.14,
-    "dec_away": 1.96
-   }
-  },
   "DAL@GSW": {
    "book": "DraftKings",
    "open_spread": -3.5,
    "spread": 3.5,
    "open_total": 225.5,
-   "total": 221.5,
+   "total": 222.5,
    "ml_home_open": -146.0,
    "ml_home": 129.0,
    "ml_away_open": 123.0,
    "ml_away": -153.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "over_odds": -106.0,
+   "under_odds": -114.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.5,
-    "spread": 4.0,
+    "spread": 3.0,
     "dec_home_open": 1.62,
-    "dec_home": 2.32,
+    "dec_home": 2.28,
     "dec_away_open": 2.34,
-    "dec_away": 1.63
+    "dec_away": 1.65
    }
   },
   "TOR@WAS": {
@@ -812,6 +776,18 @@
     "dec_home": 2.04,
     "dec_away_open": 1.87,
     "dec_away": 1.8
+   }
+  },
+  "DET@OKC": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -2.5,
+    "spread": 1.5,
+    "dec_home_open": 1.73,
+    "dec_home": 2.0,
+    "dec_away_open": 2.14,
+    "dec_away": 1.83
    }
   }
  }
