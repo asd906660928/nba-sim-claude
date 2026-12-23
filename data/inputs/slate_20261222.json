@@ -195,6 +195,12 @@
   },
   {
    "team": "GS",
+   "player": "De'Anthony Melton",
+   "status": "Out",
+   "note": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
+  },
+  {
+   "team": "GS",
    "player": "Al Horford",
    "status": "Out",
    "note": "Horford (back) is out for Tuesday's game against the Mavericks."
@@ -210,12 +216,6 @@
    "player": "Stephen Curry",
    "status": "Out",
    "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-  },
-  {
-   "team": "GS",
-   "player": "De'Anthony Melton",
-   "status": "Questionable",
-   "note": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
   },
   {
    "team": "GS",
@@ -754,8 +754,8 @@
    "ml_away": -153.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
-   "over_odds": -106.0,
-   "under_odds": -114.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.5,
