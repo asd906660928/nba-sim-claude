@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-23
 
-更新时间：12-23 10:24（美东）；本次运行：main
+更新时间：12-23 17:24（美东）；本次运行：refresh DET@ATL,CHA@ORL,CLE@WAS
 
 ## 赛果对比（2026-12-22）
 
@@ -19,8 +19,8 @@
 | 比赛（客@主） | 开赛（美东） | 模型比分 | 主胜率 | 分差 / 总分 | 初盘 → 当前（让分 / 总分） | 融合比分 |
 |---|---|---|---|---|---|---|
 | DET@ATL | 19:00 | 110.7-111.3 | 51.6% | +0.6 / 222.0 | 主-1.5→-2.5 / 217.5→219.5 | 108-110（主胜 54.9%） |
-| CHA@ORL | 19:00 | 98.6-107.0 | 70.5% | +8.4 / 205.6 | 主-2.5→-3.5 / 206.5→207.5 | 101-105（主胜 60.0%） |
-| CLE@WAS | 19:00 | 116.9-113.7 | 40.7% | -3.2 / 230.7 | 主+7.5→+7.5 / 227.5→227.5 | 118-111（主胜 31.6%） |
+| CHA@ORL | 19:00 | 98.7-106.9 | 70.8% | +8.2 / 205.6 | 主-2.5→-3.5 / 206.5→209.5 | 101-105（主胜 59.4%） |
+| CLE@WAS | 19:00 | 118.0-112.0 | 34.0% | -6.0 / 230.0 | 主+7.5→+9.5 / 227.5→225.5 | 118-111（主胜 29.7%） |
 | POR@BOS | 19:30 | 103.3-111.6 | 70.7% | +8.3 / 214.9 | 主-9.5→-10.5 / 217.5→215.5 | 104-113（主胜 74.6%） |
 | SAS@BKN | 19:30 | 116.6-103.9 | 17.5% | -12.6 / 220.5 | 主+11.5→+11.5 / 218.5→215.5 | 115-104（主胜 21.5%） |
 | CHI@MIA | 19:30 | 115.6-125.0 | 76.1% | +9.4 / 240.7 | 主-8.5→-8.5 / 236.5→237.5 | 115-123（主胜 75.6%） |
@@ -36,9 +36,9 @@
 
 ## 盘口走势
 
-- **DET@ATL**：让分 主-1.5 → 主-2.5，向老鹰移动 1 分；总分 217.5 → 219.5，升 2 分；独赢去水后主胜率 52.4% → 54.3%；模型相对初盘更看好活塞 0.9 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
-- **CHA@ORL**：让分 主-2.5 → 主-3.5，向魔术移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 206.5 → 207.5，升 1 分；独赢去水后主胜率 54.3% → 59.2%；模型相对初盘更看好魔术 5.9 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分朝模型的反方向走
-- **CLE@WAS**：让分 主+7.5 → 主+7.5，基本没动；总分 227.5 → 227.5，基本没动；独赢去水后主胜率 26.8% → 28.2%；模型相对初盘更看好奇才 4.3 分
+- **DET@ATL**：让分 主-1.5 → 主-2.5，向老鹰移动 1 分；总分 217.5 → 219.5，升 2 分；独赢去水后主胜率 52.4% → 54.8%；模型相对初盘更看好活塞 0.9 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
+- **CHA@ORL**：让分 主-2.5 → 主-3.5，向魔术移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 206.5 → 209.5，升 3 分；独赢去水后主胜率 54.3% → 60.0%；模型相对初盘更看好魔术 5.7 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分朝模型的反方向走
+- **CLE@WAS**：让分 主+7.5 → 主+9.5，向骑士移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 227.5 → 225.5，降 2 分；独赢去水后主胜率 26.8% → 26.0%；模型相对初盘更看好奇才 1.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走；与上次模拟相比，模型分差变化 -2.8（伤病名单更新）
 - **POR@BOS**：让分 主-9.5 → 主-10.5，向凯尔特人移动 1 分；NBA 官方赔率源的让分朝相反方向走，两家不一致，信号偏弱；总分 217.5 → 215.5，降 2 分；独赢去水后主胜率 77.3% → 78.1%；模型相对初盘更看好开拓者 1.2 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
 - **SAS@BKN**：让分 主+11.5 → 主+11.5，基本没动；总分 218.5 → 215.5，降 3 分；独赢去水后主胜率 18.3% → 19.5%；模型相对初盘更看好马刺 1.1 分；总分朝模型的反方向走
 - **CHI@MIA**：让分 主-8.5 → 主-8.5，基本没动；总分 236.5 → 237.5，升 1 分；独赢去水后主胜率 73.9% → 74.5%；模型相对初盘更看好热火 0.9 分；总分走向和模型一致
@@ -53,7 +53,7 @@
 - **GSW@LAC**：让分 主+4.5 → 主+5.5，向勇士移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 225.5 → 227.5，升 2 分；独赢去水后主胜率 39.5% → 37.5%；模型相对初盘更看好勇士 2.4 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分朝模型的反方向走
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 58.7%（44/75）；走势与模型反向时，模型那边命中 45.5%（15/33）。样本还小。
 
-伤停：Cade Cunningham（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Moussa Diabaté（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Damian Lillard（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Nolan Traore（Out）、Jalen Smith（Out）、Josh Green（Out）、Darryn Peterson（Out）、Landry Shamet（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Jabari Smith Jr.（Out）、LeBron James（Out）、Joel Embiid（Out）、Jakob Poeltl（Out）、Scottie Barnes（Out）、Ty Jerome（Out）、Anthony Edwards（Out）、Joan Beringer（Out）、Myles Turner（Out）、Caris LeVert（Out）、Jaime Jaquez Jr.（Out）、Alex Caruso（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Dillon Brooks（Out）、Trevon Brazile（Out）、Kyrie Irving（Out）、P.J. Washington（Out）、Keegan Murray（Out）
+伤停：Cade Cunningham（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Moussa Diabaté（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Jase Richardson（Out）、Jaylon Tyson（Out）、Damian Lillard（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Nolan Traore（Out）、Jalen Smith（Out）、Josh Green（Out）、Darryn Peterson（Out）、Landry Shamet（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Jabari Smith Jr.（Out）、LeBron James（Out）、Joel Embiid（Out）、Jakob Poeltl（Out）、Scottie Barnes（Out）、Ty Jerome（Out）、Anthony Edwards（Out）、Joan Beringer（Out）、Myles Turner（Out）、Caris LeVert（Out）、Jaime Jaquez Jr.（Out）、Alex Caruso（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Dillon Brooks（Out）、Trevon Brazile（Out）、Kyrie Irving（Out）
 
 ## 账本
 
