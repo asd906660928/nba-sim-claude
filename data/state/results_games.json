@@ -987,6 +987,63 @@
     "Jacyn Goble",
     "Rodney Mott"
    ]
+  },
+  {
+   "gid": "0022600420",
+   "date": "2026-12-22",
+   "home": "WAS",
+   "away": "TOR",
+   "hpts": 109,
+   "apts": 102,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 24,
+   "afta": 24,
+   "hpf": 23,
+   "apf": 20,
+   "refs": [
+    "Bill Kennedy",
+    "CJ Washington",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600421",
+   "date": "2026-12-22",
+   "home": "OKC",
+   "away": "DET",
+   "hpts": 117,
+   "apts": 127,
+   "hposs": 95,
+   "aposs": 93,
+   "hfta": 21,
+   "afta": 16,
+   "hpf": 16,
+   "apf": 18,
+   "refs": [
+    "James Williams",
+    "Natalie Sago",
+    "Klajdi Mulla"
+   ]
+  },
+  {
+   "gid": "0022600422",
+   "date": "2026-12-22",
+   "home": "GSW",
+   "away": "DAL",
+   "hpts": 118,
+   "apts": 128,
+   "hposs": 99,
+   "aposs": 97,
+   "hfta": 16,
+   "afta": 22,
+   "hpf": 19,
+   "apf": 12,
+   "refs": [
+    "JB DeRosa",
+    "John Butler",
+    "J.T. Orr"
+   ]
   }
  ]
 }
