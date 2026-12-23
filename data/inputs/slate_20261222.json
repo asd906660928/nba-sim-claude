@@ -285,9 +285,21 @@
   },
   {
    "team": "IND",
+   "player": "Johnny Furphy",
+   "status": "Available",
+   "note": "Furphy is available for Monday's game against the Lakers."
+  },
+  {
+   "team": "IND",
    "player": "Braden Smith",
-   "status": "Out",
-   "note": "Smith (illness) has been ruled out for Monday's game against the Lakers."
+   "status": "Questionable",
+   "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+  },
+  {
+   "team": "IND",
+   "player": "Ivica Zubac",
+   "status": "Questionable",
+   "note": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
   },
   {
    "team": "IND",
@@ -495,15 +507,15 @@
   },
   {
    "team": "OKC",
-   "player": "Alex Caruso",
+   "player": "Jaylin Williams",
    "status": "Out",
-   "note": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
+   "note": "Williams (back) is out for Tuesday's game against the Pistons."
   },
   {
    "team": "OKC",
-   "player": "Jaylin Williams",
-   "status": "Questionable",
-   "note": "Williams (back) is listed as questionable for Tuesday's game against the Pistons."
+   "player": "Alex Caruso",
+   "status": "Out",
+   "note": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
   },
   {
    "team": "OKC",
@@ -742,30 +754,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "TOR@WAS": {
-   "book": "DraftKings",
-   "open_spread": 1.5,
-   "spread": 1.5,
-   "open_total": 218.5,
-   "total": 220.5,
-   "ml_home_open": -104.0,
-   "ml_home": -102.0,
-   "ml_away_open": -114.0,
-   "ml_away": -116.0,
-   "spread_odds_home": -111.0,
-   "spread_odds_away": -109.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 1.5,
-    "spread": 1.5,
-    "dec_home_open": 1.96,
-    "dec_home": 1.99,
-    "dec_away_open": 1.87,
-    "dec_away": 1.84
-   }
-  },
   "DET@OKC": {
    "book": "DraftKings",
    "open_spread": 2.5,
@@ -773,11 +761,11 @@
    "open_total": 217.5,
    "total": 217.5,
    "ml_home_open": 118.0,
-   "ml_home": -118.0,
+   "ml_home": -114.0,
    "ml_away_open": -140.0,
-   "ml_away": 100.0,
-   "spread_odds_home": -107.0,
-   "spread_odds_away": -113.0,
+   "ml_away": -104.0,
+   "spread_odds_home": -102.0,
+   "spread_odds_away": -118.0,
    "over_odds": -113.0,
    "under_odds": -107.0,
    "nba": {
@@ -800,18 +788,30 @@
    "ml_home": 129.0,
    "ml_away_open": 123.0,
    "ml_away": -153.0,
-   "spread_odds_home": -118.0,
-   "spread_odds_away": -102.0,
+   "spread_odds_home": -112.0,
+   "spread_odds_away": -108.0,
    "over_odds": -112.0,
    "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.5,
-    "spread": 3.5,
+    "spread": 4.0,
     "dec_home_open": 1.62,
-    "dec_home": 2.26,
+    "dec_home": 2.32,
     "dec_away_open": 2.34,
-    "dec_away": 1.66
+    "dec_away": 1.63
+   }
+  },
+  "TOR@WAS": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 1.5,
+    "spread": 2.0,
+    "dec_home_open": 1.96,
+    "dec_home": 2.04,
+    "dec_away_open": 1.87,
+    "dec_away": 1.8
    }
   }
  }
