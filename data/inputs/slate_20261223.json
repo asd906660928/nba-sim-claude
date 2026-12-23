@@ -267,12 +267,6 @@
   },
   {
    "team": "CLE",
-   "player": "Peyton Watson",
-   "status": "Questionable",
-   "note": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
-  },
-  {
-   "team": "CLE",
    "player": "Nae'Qwan Tomlin",
    "status": "Out",
    "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
@@ -378,18 +372,6 @@
    "player": "Kristaps Porzingis",
    "status": "Out",
    "note": "Porzingis announced on his social media that he's stepping away from basketball."
-  },
-  {
-   "team": "HOU",
-   "player": "Marcus Smart",
-   "status": "Questionable",
-   "note": "Smart (back) is questionable for Wednesday's game against the 76ers."
-  },
-  {
-   "team": "HOU",
-   "player": "Tari Eason",
-   "status": "Questionable",
-   "note": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
   },
   {
    "team": "HOU",
@@ -615,12 +597,6 @@
   },
   {
    "team": "NY",
-   "player": "Jalen Brunson",
-   "status": "Day-To-Day",
-   "note": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
-  },
-  {
-   "team": "NY",
    "player": "Mohamed Diawara",
    "status": "Out",
    "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
@@ -714,12 +690,6 @@
    "player": "Izaiyah Nelson",
    "status": "Out",
    "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the"
-  },
-  {
-   "team": "PHI",
-   "player": "Rayan Rupert",
-   "status": "Probable",
-   "note": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston."
   },
   {
    "team": "PHI",
@@ -886,8 +856,8 @@
   {
    "team": "WSH",
    "player": "Anthony Davis",
-   "status": "Questionable",
-   "note": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
+   "status": "Out",
+   "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
   },
   {
    "team": "WSH",
@@ -917,9 +887,9 @@
    "open_total": 217.5,
    "total": 219.5,
    "ml_home_open": -120.0,
-   "ml_home": -133.0,
+   "ml_home": -138.0,
    "ml_away_open": 102.0,
-   "ml_away": 112.0,
+   "ml_away": 116.0,
    "spread_odds_home": -105.0,
    "spread_odds_away": -115.0,
    "over_odds": -107.0,
@@ -929,9 +899,9 @@
     "open_spread": -1.5,
     "spread": -1.5,
     "dec_home_open": 1.83,
-    "dec_home": 1.73,
+    "dec_home": 1.71,
     "dec_away_open": 2.0,
-    "dec_away": 2.14
+    "dec_away": 2.18
    }
   },
   "CHA@ORL": {
@@ -961,25 +931,25 @@
   "CLE@WAS": {
    "book": "DraftKings",
    "open_spread": 7.5,
-   "spread": 9.5,
+   "spread": 10.5,
    "open_total": 227.5,
-   "total": 225.5,
+   "total": 226.5,
    "ml_home_open": 258.0,
-   "ml_home": 270.0,
+   "ml_home": 344.0,
    "ml_away_open": -319.0,
-   "ml_away": -336.0,
-   "spread_odds_home": -116.0,
-   "spread_odds_away": -104.0,
-   "over_odds": -115.0,
-   "under_odds": -106.0,
+   "ml_away": -442.0,
+   "spread_odds_home": -110.0,
+   "spread_odds_away": -110.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.0,
-    "spread": 9.0,
+    "spread": 10.0,
     "dec_home_open": 3.55,
-    "dec_home": 3.75,
+    "dec_home": 4.35,
     "dec_away_open": 1.31,
-    "dec_away": 1.28
+    "dec_away": 1.23
    }
   },
   "POR@BOS": {
@@ -992,18 +962,18 @@
    "ml_home": -463.0,
    "ml_away_open": 324.0,
    "ml_away": 358.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -116.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
    "over_odds": -114.0,
    "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -10.5,
-    "spread": -10.0,
+    "spread": -10.5,
     "dec_home_open": 1.23,
-    "dec_home": 1.22,
+    "dec_home": 1.21,
     "dec_away_open": 4.3,
-    "dec_away": 4.5
+    "dec_away": 4.6
    }
   },
   "SAS@BKN": {
@@ -1011,15 +981,15 @@
    "open_spread": 11.5,
    "spread": 11.5,
    "open_total": 218.5,
-   "total": 215.5,
+   "total": 216.5,
    "ml_home_open": 426.0,
    "ml_home": 377.0,
    "ml_away_open": -569.0,
    "ml_away": -492.0,
    "spread_odds_home": -113.0,
    "spread_odds_away": -107.0,
-   "over_odds": -109.0,
-   "under_odds": -111.0,
+   "over_odds": -106.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 11.5,
@@ -1049,33 +1019,33 @@
     "open_spread": -8.5,
     "spread": -9.5,
     "dec_home_open": 1.29,
-    "dec_home": 1.29,
+    "dec_home": 1.28,
     "dec_away_open": 3.7,
-    "dec_away": 3.7
+    "dec_away": 3.75
    }
   },
   "UTA@NYK": {
    "book": "DraftKings",
    "open_spread": -8.5,
-   "spread": -6.5,
+   "spread": -8.5,
    "open_total": 221.5,
-   "total": 224.5,
+   "total": 226.5,
    "ml_home_open": -289.0,
-   "ml_home": -242.0,
+   "ml_home": -310.0,
    "ml_away_open": 235.0,
-   "ml_away": 200.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -116.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "ml_away": 251.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -7.5,
-    "spread": -7.0,
+    "spread": -9.0,
     "dec_home_open": 1.34,
-    "dec_home": 1.41,
+    "dec_home": 1.32,
     "dec_away_open": 3.35,
-    "dec_away": 2.98
+    "dec_away": 3.5
    }
   },
   "HOU@PHI": {
@@ -1083,19 +1053,19 @@
    "open_spread": 4.5,
    "spread": 5.5,
    "open_total": 226.5,
-   "total": 224.5,
+   "total": 223.5,
    "ml_home_open": 151.0,
    "ml_home": 181.0,
    "ml_away_open": -180.0,
    "ml_away": -218.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
-    "spread": 5.0,
+    "spread": 6.5,
     "dec_home_open": 2.68,
     "dec_home": 2.8,
     "dec_away_open": 1.49,
@@ -1131,15 +1101,15 @@
    "open_spread": 10.5,
    "spread": 11.5,
    "open_total": 230.5,
-   "total": 227.5,
+   "total": 226.5,
    "ml_home_open": 384.0,
-   "ml_home": 376.0,
+   "ml_home": 394.0,
    "ml_away_open": -503.0,
-   "ml_away": -491.0,
-   "spread_odds_home": -110.0,
-   "spread_odds_away": -110.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "ml_away": -518.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 10.5,
@@ -1179,15 +1149,15 @@
    "open_spread": -2.5,
    "spread": -1.5,
    "open_total": 224.5,
-   "total": 223.5,
+   "total": 224.5,
    "ml_home_open": -141.0,
    "ml_home": -124.0,
    "ml_away_open": 119.0,
    "ml_away": 105.0,
    "spread_odds_home": -113.0,
    "spread_odds_away": -107.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.0,
@@ -1203,15 +1173,15 @@
    "open_spread": -4.5,
    "spread": -3.5,
    "open_total": 236.5,
-   "total": 234.5,
+   "total": 233.5,
    "ml_home_open": -164.0,
    "ml_home": -166.0,
    "ml_away_open": 138.0,
    "ml_away": 139.0,
    "spread_odds_home": -111.0,
    "spread_odds_away": -109.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -114.0,
+   "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.5,
@@ -1225,17 +1195,17 @@
   "DAL@SAC": {
    "book": "DraftKings",
    "open_spread": 5.5,
-   "spread": 6.5,
+   "spread": 7.5,
    "open_total": 223.5,
    "total": 227.5,
    "ml_home_open": 177.0,
    "ml_home": 221.0,
    "ml_away_open": -213.0,
    "ml_away": -270.0,
-   "spread_odds_home": -103.0,
-   "spread_odds_away": -118.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "spread_odds_home": -118.0,
+   "spread_odds_away": -103.0,
+   "over_odds": -106.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
@@ -1265,9 +1235,9 @@
     "open_spread": 4.5,
     "spread": 4.5,
     "dec_home_open": 2.42,
-    "dec_home": 2.48,
+    "dec_home": 2.52,
     "dec_away_open": 1.58,
-    "dec_away": 1.56
+    "dec_away": 1.54
    }
   }
  }
