@@ -279,27 +279,27 @@
   },
   {
    "team": "DAL",
+   "player": "Tarik Biberovic",
+   "status": "Out",
+   "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
+   "player": "Naji Marshall",
+   "status": "Out",
+   "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
    "player": "Tobi Lawal",
    "status": "Out",
    "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
-   "player": "Tarik Biberovic",
-   "status": "Questionable",
-   "note": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
    "player": "Jett Howard",
    "status": "Out",
    "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player": "Naji Marshall",
-   "status": "Questionable",
-   "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -345,27 +345,9 @@
   },
   {
    "team": "GS",
-   "player": "Charles Bassey",
-   "status": "Probable",
-   "note": "Bassey (illness) is probable for Wednesday's game against the Clippers."
-  },
-  {
-   "team": "GS",
    "player": "De'Anthony Melton",
    "status": "Out",
    "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-  },
-  {
-   "team": "GS",
-   "player": "Draymond Green",
-   "status": "Questionable",
-   "note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
-  },
-  {
-   "team": "GS",
-   "player": "Stephen Curry",
-   "status": "Questionable",
-   "note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
   },
   {
    "team": "GS",
@@ -570,12 +552,6 @@
    "player": "Jordan Clarkson",
    "status": "Out",
    "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
-  },
-  {
-   "team": "OKC",
-   "player": "Bennett Stirtz",
-   "status": "Day-To-Day",
-   "note": "Stirtz headed back to the locker room with a towel over his face during Wednesday's game against New Orleans, Justin Mar"
   },
   {
    "team": "OKC",
@@ -838,76 +814,28 @@
  ],
  "roster_moves": [],
  "odds": {
-  "DEN@LAL": {
-   "book": "DraftKings",
-   "open_spread": -4.5,
-   "spread": -3.5,
-   "open_total": 236.5,
-   "total": 232.5,
-   "ml_home_open": -164.0,
-   "ml_home": -148.0,
-   "ml_away_open": 138.0,
-   "ml_away": 125.0,
-   "spread_odds_home": -102.0,
-   "spread_odds_away": -118.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -3.5,
-    "spread": -2.5,
-    "dec_home_open": 1.58,
-    "dec_home": 1.65,
-    "dec_away_open": 2.42,
-    "dec_away": 2.28
-   }
-  },
-  "DAL@SAC": {
-   "book": "DraftKings",
-   "open_spread": 5.5,
-   "spread": 7.5,
-   "open_total": 223.5,
-   "total": 227.5,
-   "ml_home_open": 177.0,
-   "ml_home": 221.0,
-   "ml_away_open": -213.0,
-   "ml_away": -270.0,
-   "spread_odds_home": -116.0,
-   "spread_odds_away": -105.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 5.5,
-    "spread": 6.5,
-    "dec_home_open": 2.8,
-    "dec_home": 3.25,
-    "dec_away_open": 1.45,
-    "dec_away": 1.36
-   }
-  },
   "GSW@LAC": {
    "book": "DraftKings",
    "open_spread": 4.5,
-   "spread": 4.5,
+   "spread": 5.5,
    "open_total": 225.5,
    "total": 229.5,
    "ml_home_open": 143.0,
-   "ml_home": 151.0,
+   "ml_home": 180.0,
    "ml_away_open": -170.0,
-   "ml_away": -180.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -105.0,
+   "ml_away": -217.0,
+   "spread_odds_home": -105.0,
+   "spread_odds_away": -115.0,
+   "over_odds": -106.0,
    "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
-    "spread": 3.5,
+    "spread": 5.5,
     "dec_home_open": 2.42,
-    "dec_home": 2.28,
+    "dec_home": 2.78,
     "dec_away_open": 1.58,
-    "dec_away": 1.65
+    "dec_away": 1.46
    }
   },
   "DET@ATL": {
@@ -1052,6 +980,30 @@
     "dec_home": 1.73,
     "dec_away_open": 2.18,
     "dec_away": 2.14
+   }
+  },
+  "DEN@LAL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -3.5,
+    "spread": -2.5,
+    "dec_home_open": 1.58,
+    "dec_home": 1.65,
+    "dec_away_open": 2.42,
+    "dec_away": 2.28
+   }
+  },
+  "DAL@SAC": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 5.5,
+    "spread": 6.5,
+    "dec_home_open": 2.8,
+    "dec_home": 3.25,
+    "dec_away_open": 1.45,
+    "dec_away": 1.36
    }
   }
  }
