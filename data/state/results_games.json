@@ -1044,6 +1044,291 @@
     "John Butler",
     "J.T. Orr"
    ]
+  },
+  {
+   "gid": "0022600423",
+   "date": "2026-12-23",
+   "home": "ATL",
+   "away": "DET",
+   "hpts": 129,
+   "apts": 102,
+   "hposs": 97,
+   "aposs": 100,
+   "hfta": 34,
+   "afta": 21,
+   "hpf": 20,
+   "apf": 22,
+   "refs": [
+    "Nick Buchert",
+    "Phenizee Ransom",
+    "Brandon Schwab"
+   ]
+  },
+  {
+   "gid": "0022600424",
+   "date": "2026-12-23",
+   "home": "ORL",
+   "away": "CHA",
+   "hpts": 114,
+   "apts": 129,
+   "hposs": 94,
+   "aposs": 94,
+   "hfta": 30,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 21,
+   "refs": [
+    "Brent Barnaky",
+    "Eric Lewis",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600425",
+   "date": "2026-12-23",
+   "home": "WAS",
+   "away": "CLE",
+   "hpts": 112,
+   "apts": 125,
+   "hposs": 100,
+   "aposs": 98,
+   "hfta": 21,
+   "afta": 30,
+   "hpf": 20,
+   "apf": 18,
+   "refs": [
+    "Scott Foster",
+    "Marat Kogut",
+    "Gina Catanzariti"
+   ]
+  },
+  {
+   "gid": "0022600426",
+   "date": "2026-12-23",
+   "home": "BOS",
+   "away": "POR",
+   "hpts": 107,
+   "apts": 104,
+   "hposs": 110,
+   "aposs": 111,
+   "hfta": 23,
+   "afta": 18,
+   "hpf": 19,
+   "apf": 24,
+   "refs": [
+    "Marc Davis",
+    "Che Flores",
+    "Pat O'Connell"
+   ]
+  },
+  {
+   "gid": "0022600427",
+   "date": "2026-12-23",
+   "home": "BKN",
+   "away": "SAS",
+   "hpts": 90,
+   "apts": 94,
+   "hposs": 95,
+   "aposs": 91,
+   "hfta": 20,
+   "afta": 39,
+   "hpf": 33,
+   "apf": 22,
+   "refs": [
+    "Mitchell Ervin",
+    "Ray Acosta",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600428",
+   "date": "2026-12-23",
+   "home": "MIA",
+   "away": "CHI",
+   "hpts": 110,
+   "apts": 143,
+   "hposs": 104,
+   "aposs": 106,
+   "hfta": 23,
+   "afta": 25,
+   "hpf": 20,
+   "apf": 22,
+   "refs": [
+    "James Capers",
+    "Karl Lane",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600429",
+   "date": "2026-12-23",
+   "home": "NYK",
+   "away": "UTA",
+   "hpts": 114,
+   "apts": 127,
+   "hposs": 98,
+   "aposs": 102,
+   "hfta": 20,
+   "afta": 30,
+   "hpf": 25,
+   "apf": 21,
+   "refs": [
+    "Brian Forte",
+    "Nate Green",
+    "JD Ralls"
+   ]
+  },
+  {
+   "gid": "0022600430",
+   "date": "2026-12-23",
+   "home": "PHI",
+   "away": "HOU",
+   "hpts": 97,
+   "apts": 124,
+   "hposs": 98,
+   "aposs": 102,
+   "hfta": 21,
+   "afta": 31,
+   "hpf": 25,
+   "apf": 15,
+   "refs": [
+    "Josh Tiven",
+    "Eric Dalen",
+    "Sha'Rae Mitchell"
+   ]
+  },
+  {
+   "gid": "0022600431",
+   "date": "2026-12-23",
+   "home": "MEM",
+   "away": "TOR",
+   "hpts": 141,
+   "apts": 104,
+   "hposs": 98,
+   "aposs": 97,
+   "hfta": 30,
+   "afta": 26,
+   "hpf": 29,
+   "apf": 26,
+   "refs": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Brent Haskill"
+   ]
+  },
+  {
+   "gid": "0022600432",
+   "date": "2026-12-23",
+   "home": "MIL",
+   "away": "MIN",
+   "hpts": 96,
+   "apts": 104,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 17,
+   "afta": 28,
+   "hpf": 22,
+   "apf": 17,
+   "refs": [
+    "Ben Taylor",
+    "Andy Nagy",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600433",
+   "date": "2026-12-23",
+   "home": "NOP",
+   "away": "OKC",
+   "hpts": 98,
+   "apts": 108,
+   "hposs": 94,
+   "aposs": 94,
+   "hfta": 16,
+   "afta": 12,
+   "hpf": 15,
+   "apf": 19,
+   "refs": [
+    "Curtis Blair",
+    "Mark Lindsay",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600434",
+   "date": "2026-12-23",
+   "home": "PHX",
+   "away": "IND",
+   "hpts": 82,
+   "apts": 111,
+   "hposs": 96,
+   "aposs": 97,
+   "hfta": 20,
+   "afta": 21,
+   "hpf": 19,
+   "apf": 14,
+   "refs": [
+    "Tony Brothers",
+    "Ed Malloy",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600435",
+   "date": "2026-12-23",
+   "home": "LAL",
+   "away": "DEN",
+   "hpts": 110,
+   "apts": 132,
+   "hposs": 104,
+   "aposs": 104,
+   "hfta": 26,
+   "afta": 18,
+   "hpf": 23,
+   "apf": 25,
+   "refs": [
+    "Justin Van Duyne",
+    "Tre Maddox",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "gid": "0022600436",
+   "date": "2026-12-23",
+   "home": "SAC",
+   "away": "DAL",
+   "hpts": 111,
+   "apts": 117,
+   "hposs": 101,
+   "aposs": 99,
+   "hfta": 16,
+   "afta": 38,
+   "hpf": 30,
+   "apf": 19,
+   "refs": [
+    "Jacyn Goble",
+    "Jason Goldenberg",
+    "Rodney Mott"
+   ]
+  },
+  {
+   "gid": "0022600437",
+   "date": "2026-12-23",
+   "home": "LAC",
+   "away": "GSW",
+   "hpts": 114,
+   "apts": 109,
+   "hposs": 101,
+   "aposs": 102,
+   "hfta": 21,
+   "afta": 24,
+   "hpf": 21,
+   "apf": 20,
+   "refs": [
+    "Kevin Cutler",
+    "Robert Hussey",
+    "Derrick Collins"
+   ]
   }
  ]
 }
