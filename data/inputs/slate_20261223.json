@@ -219,6 +219,12 @@
   },
   {
    "team": "CHA",
+   "player": "Grayson Allen",
+   "status": "Day-To-Day",
+   "note": "Allen supplied 22 points (8-13 FG, 5-8 3Pt, 1-2 FT), six rebounds, four assists and one steal in 36 minutes during Monda"
+  },
+  {
+   "team": "CHA",
    "player": "Moussa Diabate",
    "status": "Out",
    "note": "Diabate (concussion) is out for Wednesday's game against the Magic."
@@ -528,12 +534,6 @@
    "player": "Terrence Shannon Jr.",
    "status": "Out",
    "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injur"
-  },
-  {
-   "team": "MIN",
-   "player": "Bones Hyland",
-   "status": "Questionable",
-   "note": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
   },
   {
    "team": "MIN",
@@ -863,7 +863,7 @@
  "roster_moves": [],
  "odds": {
   "POR@BOS": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -9.5,
    "spread": -10.5,
    "open_total": 217.5,
@@ -887,7 +887,7 @@
    }
   },
   "SAS@BKN": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 11.5,
    "spread": 11.5,
    "open_total": 218.5,
@@ -903,7 +903,7 @@
    "nba": {
     "book": "Caliente",
     "open_spread": 11.5,
-    "spread": 11.0,
+    "spread": 10.5,
     "dec_home_open": 5.25,
     "dec_home": 4.9,
     "dec_away_open": 1.17,
@@ -911,23 +911,23 @@
    }
   },
   "CHI@MIA": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -8.5,
    "spread": -8.5,
    "open_total": 236.5,
-   "total": 235.5,
+   "total": 236.5,
    "ml_home_open": -333.0,
    "ml_home": -345.0,
    "ml_away_open": 268.0,
    "ml_away": 276.0,
    "spread_odds_home": -115.0,
    "spread_odds_away": -105.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -8.5,
-    "spread": -9.5,
+    "spread": -8.5,
     "dec_home_open": 1.29,
     "dec_home": 1.29,
     "dec_away_open": 3.7,
@@ -935,7 +935,7 @@
    }
   },
   "UTA@NYK": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -8.5,
    "spread": -8.5,
    "open_total": 221.5,
@@ -959,19 +959,19 @@
    }
   },
   "HOU@PHI": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 4.5,
-   "spread": 5.5,
+   "spread": 6.5,
    "open_total": 226.5,
-   "total": 223.5,
+   "total": 224.5,
    "ml_home_open": 151.0,
-   "ml_home": 189.0,
+   "ml_home": 205.0,
    "ml_away_open": -180.0,
-   "ml_away": -228.0,
-   "spread_odds_home": -105.0,
-   "spread_odds_away": -116.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
+   "ml_away": -249.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
@@ -983,19 +983,19 @@
    }
   },
   "TOR@MEM": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -6.5,
-   "spread": -7.5,
+   "spread": -6.5,
    "open_total": 217.5,
    "total": 218.5,
    "ml_home_open": -264.0,
-   "ml_home": -265.0,
+   "ml_home": -249.0,
    "ml_away_open": 217.0,
-   "ml_away": 218.0,
-   "spread_odds_home": -105.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
+   "ml_away": 205.0,
+   "spread_odds_home": -115.0,
+   "spread_odds_away": -106.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -7.5,
@@ -1007,23 +1007,23 @@
    }
   },
   "MIN@MIL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 10.5,
    "spread": 11.5,
    "open_total": 230.5,
-   "total": 227.5,
+   "total": 226.5,
    "ml_home_open": 384.0,
    "ml_home": 393.0,
    "ml_away_open": -503.0,
    "ml_away": -517.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 10.5,
-    "spread": 12.0,
+    "spread": 12.5,
     "dec_home_open": 4.3,
     "dec_home": 4.85,
     "dec_away_open": 1.23,
@@ -1031,7 +1031,7 @@
    }
   },
   "OKC@NOP": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -1.5,
    "spread": 2.5,
    "open_total": 225.5,
@@ -1055,7 +1055,7 @@
    }
   },
   "IND@PHX": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -2.5,
    "spread": -1.5,
    "open_total": 224.5,
@@ -1066,8 +1066,8 @@
    "ml_away": 105.0,
    "spread_odds_home": -110.0,
    "spread_odds_away": -110.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.0,
@@ -1079,7 +1079,7 @@
    }
   },
   "DEN@LAL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -4.5,
    "spread": -3.5,
    "open_total": 236.5,
@@ -1103,19 +1103,19 @@
    }
   },
   "DAL@SAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 5.5,
    "spread": 7.5,
    "open_total": 223.5,
-   "total": 227.5,
+   "total": 226.5,
    "ml_home_open": 177.0,
    "ml_home": 221.0,
    "ml_away_open": -213.0,
    "ml_away": -270.0,
    "spread_odds_home": -116.0,
    "spread_odds_away": -105.0,
-   "over_odds": -106.0,
-   "under_odds": -115.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
@@ -1127,7 +1127,7 @@
    }
   },
   "GSW@LAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 4.5,
    "spread": 4.5,
    "open_total": 225.5,
