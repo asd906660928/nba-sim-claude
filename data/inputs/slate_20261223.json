@@ -219,6 +219,18 @@
   },
   {
    "team": "CHA",
+   "player": "Coby White",
+   "status": "Day-To-Day",
+   "note": "White won't return to Wednesday's game against the Magic due to a left groin injury."
+  },
+  {
+   "team": "CHA",
+   "player": "Grayson Allen",
+   "status": "Day-To-Day",
+   "note": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 "
+  },
+  {
+   "team": "CHA",
    "player": "Moussa Diabate",
    "status": "Out",
    "note": "Diabate (concussion) is out for Wednesday's game against the Magic."
@@ -405,15 +417,15 @@
   },
   {
    "team": "LAC",
-   "player": "Isaiah Jackson",
+   "player": "Keaton Wagler",
    "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
   },
   {
    "team": "LAC",
-   "player": "Keaton Wagler",
+   "player": "Isaiah Jackson",
    "status": "Out",
-   "note": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -426,12 +438,6 @@
    "player": "Jordan Miller",
    "status": "Out",
    "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Mu"
-  },
-  {
-   "team": "LAL",
-   "player": "Adou Thiero",
-   "status": "Questionable",
-   "note": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
   },
   {
    "team": "MEM",
@@ -564,6 +570,12 @@
    "player": "Jordan Clarkson",
    "status": "Out",
    "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
+  },
+  {
+   "team": "OKC",
+   "player": "Bennett Stirtz",
+   "status": "Day-To-Day",
+   "note": "Stirtz headed back to the locker room with a towel over his face during Wednesday's game against New Orleans, Justin Mar"
   },
   {
    "team": "OKC",
@@ -826,68 +838,44 @@
  ],
  "roster_moves": [],
  "odds": {
-  "IND@PHX": {
-   "book": "Draft Kings",
-   "open_spread": -2.5,
-   "spread": -1.5,
-   "open_total": 224.5,
-   "total": 224.5,
-   "ml_home_open": -141.0,
-   "ml_home": -124.0,
-   "ml_away_open": 119.0,
-   "ml_away": 105.0,
-   "spread_odds_home": -115.0,
-   "spread_odds_away": -105.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -2.0,
-    "spread": -2.0,
-    "dec_home_open": 1.7,
-    "dec_home": 1.79,
-    "dec_away_open": 2.18,
-    "dec_away": 2.05
-   }
-  },
   "DEN@LAL": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -4.5,
    "spread": -3.5,
    "open_total": 236.5,
-   "total": 233.5,
+   "total": 232.5,
    "ml_home_open": -164.0,
-   "ml_home": -160.0,
+   "ml_home": -148.0,
    "ml_away_open": 138.0,
-   "ml_away": 135.0,
-   "spread_odds_home": -111.0,
-   "spread_odds_away": -109.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "ml_away": 125.0,
+   "spread_odds_home": -102.0,
+   "spread_odds_away": -118.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.5,
-    "spread": -3.5,
+    "spread": -2.5,
     "dec_home_open": 1.58,
-    "dec_home": 1.62,
+    "dec_home": 1.65,
     "dec_away_open": 2.42,
-    "dec_away": 2.34
+    "dec_away": 2.28
    }
   },
   "DAL@SAC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 5.5,
    "spread": 7.5,
    "open_total": 223.5,
-   "total": 226.5,
+   "total": 227.5,
    "ml_home_open": 177.0,
    "ml_home": 221.0,
    "ml_away_open": -213.0,
    "ml_away": -270.0,
    "spread_odds_home": -116.0,
    "spread_odds_away": -105.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
@@ -899,27 +887,27 @@
    }
   },
   "GSW@LAC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 4.5,
    "spread": 4.5,
    "open_total": 225.5,
-   "total": 228.5,
+   "total": 229.5,
    "ml_home_open": 143.0,
    "ml_home": 151.0,
    "ml_away_open": -170.0,
    "ml_away": -180.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -114.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
-    "spread": 5.5,
+    "spread": 3.5,
     "dec_home_open": 2.42,
-    "dec_home": 2.52,
+    "dec_home": 2.28,
     "dec_away_open": 1.58,
-    "dec_away": 1.54
+    "dec_away": 1.65
    }
   },
   "DET@ATL": {
@@ -1052,6 +1040,18 @@
     "dec_home": 2.18,
     "dec_away_open": 1.96,
     "dec_away": 1.71
+   }
+  },
+  "IND@PHX": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -2.0,
+    "spread": -1.5,
+    "dec_home_open": 1.7,
+    "dec_home": 1.73,
+    "dec_away_open": 2.18,
+    "dec_away": 2.14
    }
   }
  }
