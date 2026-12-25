@@ -109,21 +109,21 @@
   },
   {
    "team": "CHA",
-   "player": "Moussa Diabate",
-   "status": "Day-To-Day",
-   "note": "Diabate (concussion) is out for Wednesday's game against the Magic."
+   "player": "Coby White",
+   "status": "Out",
+   "note": "White (groin) has been ruled out for Saturday's game against the Hawks."
   },
   {
    "team": "CHA",
-   "player": "Coby White",
-   "status": "Day-To-Day",
-   "note": "White won't return to Wednesday's game against the Magic due to a left groin injury."
+   "player": "Moussa Diabate",
+   "status": "Out",
+   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
   },
   {
    "team": "CHA",
    "player": "Grayson Allen",
-   "status": "Day-To-Day",
-   "note": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 "
+   "status": "Questionable",
+   "note": "Allen (knee) is listed as questionable for Saturday's game against the Hawks."
   },
   {
    "team": "CHA",
@@ -133,9 +133,15 @@
   },
   {
    "team": "CHI",
-   "player": "Noa Essengue",
+   "player": "Jalen Smith",
    "status": "Out",
-   "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+   "note": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
+  },
+  {
+   "team": "CHI",
+   "player": "Noa Essengue",
+   "status": "Questionable",
+   "note": "Essengue (hip) is questionable for Saturday's game against the Pistons."
   },
   {
    "team": "CHI",
@@ -148,12 +154,6 @@
    "player": "Caleb Wilson",
    "status": "Out",
    "note": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
-  },
-  {
-   "team": "CHI",
-   "player": "Jalen Smith",
-   "status": "Out",
-   "note": "Smith (left calf strain) is out for Wednesday's game against the Heat."
   },
   {
    "team": "CLE",
@@ -237,7 +237,7 @@
    "team": "DET",
    "player": "Jalen Duren",
    "status": "Out",
-   "note": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
+   "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
   },
   {
    "team": "DET",
@@ -457,21 +457,21 @@
   },
   {
    "team": "NO",
-   "player": "Zion Williamson",
-   "status": "Out",
-   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
-  },
-  {
-   "team": "NO",
    "player": "Karlo Matkovic",
-   "status": "Out",
-   "note": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
+   "status": "Questionable",
+   "note": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn."
   },
   {
    "team": "NO",
    "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "note": "Mathurin (foot) is questionable for Saturday's game against the Nets."
+  },
+  {
+   "team": "NO",
+   "player": "Zion Williamson",
    "status": "Out",
-   "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
+   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
   },
   {
    "team": "NY",
@@ -530,8 +530,8 @@
   {
    "team": "ORL",
    "player": "Jase Richardson",
-   "status": "Out",
-   "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+   "status": "Questionable",
+   "note": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
   },
   {
    "team": "ORL",
@@ -607,12 +607,6 @@
   },
   {
    "team": "POR",
-   "player": "Ja Morant",
-   "status": "Day-To-Day",
-   "note": "Morant (nose) is out for Wednesday's game against the Celtics."
-  },
-  {
-   "team": "POR",
    "player": "Damian Lillard",
    "status": "Out",
    "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same c"
@@ -674,14 +668,14 @@
   {
    "team": "TOR",
    "player": "Jamison Battle",
-   "status": "Day-To-Day",
-   "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+   "status": "Questionable",
+   "note": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
   },
   {
    "team": "TOR",
    "player": "Jakob Poeltl",
-   "status": "Out",
-   "note": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
+   "status": "Questionable",
+   "note": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
   },
   {
    "team": "TOR",
@@ -716,8 +710,14 @@
   {
    "team": "WSH",
    "player": "Anthony Davis",
-   "status": "Out",
-   "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+   "status": "Questionable",
+   "note": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
+  },
+  {
+   "team": "WSH",
+   "player": "Kyshawn George",
+   "status": "Questionable",
+   "note": "George (groin) is questionable for Saturday's game against Portland."
   },
   {
    "team": "WSH",
@@ -740,44 +740,20 @@
  ],
  "roster_moves": [],
  "odds": {
-  "PHI@LAL": {
-   "book": "Draft Kings",
-   "open_spread": -1.5,
-   "spread": -1.5,
-   "open_total": 234.5,
-   "total": 218.5,
-   "ml_home_open": -120.0,
-   "ml_home": -122.0,
-   "ml_away_open": 100.0,
-   "ml_away": 103.0,
-   "spread_odds_home": -112.0,
-   "spread_odds_away": -108.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -1.5,
-    "spread": -2.0,
-    "dec_home_open": 1.87,
-    "dec_home": 1.8,
-    "dec_away_open": 1.95,
-    "dec_away": 2.05
-   }
-  },
   "OKC@MIN": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 3.5,
    "spread": -4.5,
    "open_total": 231.5,
    "total": 223.5,
    "ml_home_open": 142.0,
-   "ml_home": -185.0,
+   "ml_home": -178.0,
    "ml_away_open": -170.0,
-   "ml_away": 155.0,
-   "spread_odds_home": -111.0,
-   "spread_odds_away": -109.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "ml_away": 149.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -114.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
@@ -789,7 +765,7 @@
    }
   },
   "DEN@GSW": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 2.5,
    "spread": 4.5,
    "open_total": 233.5,
@@ -834,6 +810,18 @@
     "dec_home": 1.45,
     "dec_away_open": 2.65,
     "dec_away": 2.8
+   }
+  },
+  "PHI@LAL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -1.5,
+    "spread": -2.5,
+    "dec_home_open": 1.87,
+    "dec_home": 1.769,
+    "dec_away_open": 1.95,
+    "dec_away": 2.1
    }
   }
  }
