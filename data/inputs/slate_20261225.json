@@ -109,6 +109,12 @@
   },
   {
    "team": "CHA",
+   "player": "Moussa Diabate",
+   "status": "Day-To-Day",
+   "note": "Diabate (concussion) is out for Wednesday's game against the Magic."
+  },
+  {
+   "team": "CHA",
    "player": "Coby White",
    "status": "Day-To-Day",
    "note": "White won't return to Wednesday's game against the Magic due to a left groin injury."
@@ -121,27 +127,21 @@
   },
   {
    "team": "CHA",
-   "player": "Moussa Diabate",
-   "status": "Out",
-   "note": "Diabate (concussion) is out for Wednesday's game against the Magic."
-  },
-  {
-   "team": "CHA",
    "player": "Kon Knueppel",
    "status": "Out",
    "note": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
   },
   {
    "team": "CHI",
-   "player": "Patrick Williams",
-   "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
-  },
-  {
-   "team": "CHI",
    "player": "Noa Essengue",
    "status": "Out",
    "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+  },
+  {
+   "team": "CHI",
+   "player": "Patrick Williams",
+   "status": "Out",
+   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
   },
   {
    "team": "CHI",
@@ -169,9 +169,9 @@
   },
   {
    "team": "DAL",
-   "player": "Tarik Biberovic",
+   "player": "Tobi Lawal",
    "status": "Out",
-   "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -181,9 +181,9 @@
   },
   {
    "team": "DAL",
-   "player": "Tobi Lawal",
+   "player": "Tarik Biberovic",
    "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+   "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -313,15 +313,15 @@
   },
   {
    "team": "LAC",
-   "player": "Darius Garland",
+   "player": "Keaton Wagler",
    "status": "Day-To-Day",
-   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.co"
+   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
   },
   {
    "team": "LAC",
-   "player": "Keaton Wagler",
-   "status": "Out",
-   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+   "player": "Darius Garland",
+   "status": "Day-To-Day",
+   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.co"
   },
   {
    "team": "LAC",
@@ -614,7 +614,7 @@
   {
    "team": "POR",
    "player": "Ja Morant",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Morant (nose) is out for Wednesday's game against the Celtics."
   },
   {
@@ -680,7 +680,7 @@
   {
    "team": "TOR",
    "player": "Jamison Battle",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
   },
   {
@@ -751,19 +751,19 @@
    "open_spread": -1.5,
    "spread": 4.5,
    "open_total": 229.5,
-   "total": 212.5,
+   "total": 211.5,
    "ml_home_open": -120.0,
-   "ml_home": 164.0,
+   "ml_home": 155.0,
    "ml_away_open": 100.0,
-   "ml_away": -197.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -185.0,
+   "spread_odds_home": -109.0,
+   "spread_odds_away": -111.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 1.5,
-    "spread": 4.0,
+    "spread": 5.0,
     "dec_home_open": 1.95,
     "dec_home": 2.625,
     "dec_away_open": 1.87,
@@ -797,15 +797,15 @@
   "PHI@LAL": {
    "book": "DraftKings",
    "open_spread": -1.5,
-   "spread": 1.5,
+   "spread": -1.5,
    "open_total": 234.5,
    "total": 219.5,
    "ml_home_open": -120.0,
-   "ml_home": -104.0,
+   "ml_home": -108.0,
    "ml_away_open": 100.0,
-   "ml_away": -114.0,
-   "spread_odds_home": -118.0,
-   "spread_odds_away": -102.0,
+   "ml_away": -110.0,
+   "spread_odds_home": 100.0,
+   "spread_odds_away": -122.0,
    "over_odds": -110.0,
    "under_odds": -110.0,
    "nba": {
@@ -813,9 +813,9 @@
     "open_spread": -1.5,
     "spread": 1.0,
     "dec_home_open": 1.87,
-    "dec_home": 1.95,
+    "dec_home": 1.909,
     "dec_away_open": 1.95,
-    "dec_away": 1.87
+    "dec_away": 1.909
    }
   },
   "OKC@MIN": {
@@ -830,8 +830,8 @@
    "ml_away": 155.0,
    "spread_odds_home": -111.0,
    "spread_odds_away": -109.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
@@ -847,21 +847,21 @@
    "open_spread": 2.5,
    "spread": 4.5,
    "open_total": 233.5,
-   "total": 234.5,
+   "total": 236.5,
    "ml_home_open": 114.0,
    "ml_home": 160.0,
    "ml_away_open": -135.0,
    "ml_away": -191.0,
-   "spread_odds_home": -107.0,
-   "spread_odds_away": -113.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "spread_odds_home": -110.0,
+   "spread_odds_away": -110.0,
+   "over_odds": -106.0,
+   "under_odds": -114.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": 5.5,
+    "spread": 4.5,
     "dec_home_open": 2.15,
-    "dec_home": 2.65,
+    "dec_home": 2.6,
     "dec_away_open": 1.727,
     "dec_away": 1.5
    }

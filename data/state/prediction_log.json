@@ -6101,34 +6101,37 @@
     ],
     "sd_margin": 13.2,
     "model_version": 8,
-    "created_utc": "2026-12-25T15:24:37+00:00",
+    "created_utc": "2026-12-25T16:23:52+00:00",
     "gid": "0022600010",
     "tip_utc": "2026-12-25T17:00:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": -1.5,
      "spread": 4.5,
      "open_total": 229.5,
-     "total": 212.5,
+     "total": 211.5,
      "p_home_open": 0.5217,
-     "p_home": 0.3635,
-     "spread_odds_home": -106.0,
-     "spread_odds_away": -115.0,
-     "over_odds": -112.0,
-     "under_odds": -108.0
+     "p_home": 0.3766,
+     "spread_odds_home": -109.0,
+     "spread_odds_away": -111.0,
+     "over_odds": -113.0,
+     "under_odds": -107.0
     },
     "movement": {
      "spread_move": 6.0,
-     "total_move": -17.0,
+     "total_move": -18.0,
      "p_home_open": 0.5217,
-     "p_home": 0.3635,
-     "nba_move": 2.5,
+     "p_home": 0.3766,
+     "nba_move": 3.5,
      "books_agree": "same",
      "model_edge_open": -7.5,
      "model_total_edge_open": -25.6,
      "spread_vs_model": "with_model",
-     "total_vs_model": "with_model"
+     "total_vs_model": "with_model",
+     "market_shift_since_prev": 0.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-25T15:24:37+00:00"
     },
     "blend": {
      "mean_home": 112.5,
@@ -6139,7 +6142,7 @@
      "p_cover_open": 0.4838,
      "p_over_open": 0.387,
      "p_cover_cur": 0.6352,
-     "p_over_cur": 0.7298,
+     "p_over_cur": 0.7475,
      "w_margin": 0.179,
      "w_total": 0.179
     },
@@ -6147,8 +6150,19 @@
      "p_cover_open": 0.2935,
      "p_over_open": 0.0882,
      "p_cover_cur": 0.437,
-     "p_over_cur": 0.3127
-    }
+     "p_over_cur": 0.3292
+    },
+    "revisions": [
+     {
+      "mean_home": 99.0,
+      "mean_away": 105.0,
+      "p_home": 0.3402,
+      "created_utc": "2026-12-25T15:24:37+00:00",
+      "run_type": "main",
+      "spread": 4.5,
+      "total_line": 212.5
+     }
+    ]
    },
    "MIA@BOS": {
     "home": "BOS",
