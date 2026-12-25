@@ -313,6 +313,12 @@
   },
   {
    "team": "LAC",
+   "player": "Isaiah Jackson",
+   "status": "Out",
+   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+  },
+  {
+   "team": "LAC",
    "player": "Keaton Wagler",
    "status": "Day-To-Day",
    "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
@@ -322,12 +328,6 @@
    "player": "Darius Garland",
    "status": "Day-To-Day",
    "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.co"
-  },
-  {
-   "team": "LAC",
-   "player": "Isaiah Jackson",
-   "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -565,6 +565,12 @@
   },
   {
    "team": "PHI",
+   "player": "Joel Embiid",
+   "status": "Out",
+   "note": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+  },
+  {
+   "team": "PHI",
    "player": "Adem Bona",
    "status": "Probable",
    "note": "Bona (hamstring) is probable for Friday's game against the Lakers."
@@ -574,12 +580,6 @@
    "player": "LeBron James",
    "status": "Probable",
    "note": "James (back) is probable for Friday's game against the Lakers."
-  },
-  {
-   "team": "PHI",
-   "player": "Joel Embiid",
-   "status": "Out",
-   "note": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
   },
   {
    "team": "PHI",
@@ -746,30 +746,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "SAS@NYK": {
-   "book": "DraftKings",
-   "open_spread": -1.5,
-   "spread": 4.5,
-   "open_total": 229.5,
-   "total": 211.5,
-   "ml_home_open": -120.0,
-   "ml_home": 155.0,
-   "ml_away_open": 100.0,
-   "ml_away": -185.0,
-   "spread_odds_home": -109.0,
-   "spread_odds_away": -111.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 1.5,
-    "spread": 5.0,
-    "dec_home_open": 1.95,
-    "dec_home": 2.625,
-    "dec_away_open": 1.87,
-    "dec_away": 1.5
-   }
-  },
   "MIA@BOS": {
    "book": "DraftKings",
    "open_spread": -5.5,
@@ -801,21 +777,21 @@
    "open_total": 234.5,
    "total": 219.5,
    "ml_home_open": -120.0,
-   "ml_home": -108.0,
+   "ml_home": -112.0,
    "ml_away_open": 100.0,
-   "ml_away": -110.0,
-   "spread_odds_home": 100.0,
-   "spread_odds_away": -122.0,
+   "ml_away": -105.0,
+   "spread_odds_home": -104.0,
+   "spread_odds_away": -117.0,
    "over_odds": -110.0,
    "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -1.5,
-    "spread": 1.0,
+    "spread": -1.5,
     "dec_home_open": 1.87,
-    "dec_home": 1.909,
+    "dec_home": 1.87,
     "dec_away_open": 1.95,
-    "dec_away": 1.909
+    "dec_away": 1.95
    }
   },
   "OKC@MIN": {
@@ -847,22 +823,34 @@
    "open_spread": 2.5,
    "spread": 4.5,
    "open_total": 233.5,
-   "total": 236.5,
+   "total": 235.5,
    "ml_home_open": 114.0,
-   "ml_home": 160.0,
+   "ml_home": 155.0,
    "ml_away_open": -135.0,
-   "ml_away": -191.0,
+   "ml_away": -185.0,
    "spread_odds_home": -110.0,
    "spread_odds_away": -110.0,
-   "over_odds": -106.0,
-   "under_odds": -114.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
     "spread": 4.5,
     "dec_home_open": 2.15,
-    "dec_home": 2.6,
+    "dec_home": 2.55,
     "dec_away_open": 1.727,
+    "dec_away": 1.533
+   }
+  },
+  "SAS@NYK": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 1.5,
+    "spread": 5.0,
+    "dec_home_open": 1.95,
+    "dec_home": 2.625,
+    "dec_away_open": 1.87,
     "dec_away": 1.5
    }
   }
