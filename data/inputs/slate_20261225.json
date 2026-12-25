@@ -211,6 +211,12 @@
   },
   {
    "team": "DEN",
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "note": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
+  },
+  {
+   "team": "DEN",
    "player": "Spencer Jones",
    "status": "Out",
    "note": "Jones (thumb) has been ruled out for Friday's game against Golden State."
@@ -571,18 +577,6 @@
   },
   {
    "team": "PHI",
-   "player": "Adem Bona",
-   "status": "Probable",
-   "note": "Bona (hamstring) is probable for Friday's game against the Lakers."
-  },
-  {
-   "team": "PHI",
-   "player": "LeBron James",
-   "status": "Probable",
-   "note": "James (back) is probable for Friday's game against the Lakers."
-  },
-  {
-   "team": "PHI",
    "player": "Ariel Hukporti",
    "status": "Out",
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
@@ -747,31 +741,31 @@
  "roster_moves": [],
  "odds": {
   "PHI@LAL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -1.5,
    "spread": -1.5,
    "open_total": 234.5,
-   "total": 219.5,
+   "total": 218.5,
    "ml_home_open": -120.0,
-   "ml_home": -117.0,
+   "ml_home": -122.0,
    "ml_away_open": 100.0,
-   "ml_away": -101.0,
-   "spread_odds_home": -107.0,
-   "spread_odds_away": -113.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "ml_away": 103.0,
+   "spread_odds_home": -112.0,
+   "spread_odds_away": -108.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -1.5,
-    "spread": -1.5,
+    "spread": -2.0,
     "dec_home_open": 1.87,
-    "dec_home": 1.87,
+    "dec_home": 1.8,
     "dec_away_open": 1.95,
-    "dec_away": 1.95
+    "dec_away": 2.05
    }
   },
   "OKC@MIN": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 3.5,
    "spread": -4.5,
    "open_total": 231.5,
@@ -795,7 +789,7 @@
    }
   },
   "DEN@GSW": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 2.5,
    "spread": 4.5,
    "open_total": 233.5,
