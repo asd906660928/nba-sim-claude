@@ -6211,7 +6211,7 @@
     "gid": "0022600011",
     "tip_utc": "2026-12-25T19:30:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": -5.5,
      "spread": -6.5,
@@ -6277,7 +6277,8 @@
       "spread": -6.5,
       "total_line": 226.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-25T20:24:06+00:00"
    },
    "PHI@LAL": {
     "home": "LAL",
@@ -6321,34 +6322,37 @@
     ],
     "sd_margin": 13.6,
     "model_version": 8,
-    "created_utc": "2026-12-25T15:24:37+00:00",
+    "created_utc": "2026-12-25T20:24:06+00:00",
     "gid": "0022600012",
     "tip_utc": "2026-12-25T22:00:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": -1.5,
-     "spread": 1.5,
+     "spread": -1.5,
      "open_total": 234.5,
      "total": 219.5,
      "p_home_open": 0.5217,
-     "p_home": 0.489,
-     "spread_odds_home": -118.0,
-     "spread_odds_away": -102.0,
-     "over_odds": -110.0,
-     "under_odds": -110.0
+     "p_home": 0.5176,
+     "spread_odds_home": -107.0,
+     "spread_odds_away": -113.0,
+     "over_odds": -108.0,
+     "under_odds": -112.0
     },
     "movement": {
-     "spread_move": 3.0,
+     "spread_move": 0.0,
      "total_move": -15.0,
      "p_home_open": 0.5217,
-     "p_home": 0.489,
-     "nba_move": 2.5,
+     "p_home": 0.5176,
+     "nba_move": 0.0,
      "books_agree": "same",
      "model_edge_open": 4.3,
      "model_total_edge_open": -6.3,
-     "spread_vs_model": "against_model",
-     "total_vs_model": "with_model"
+     "spread_vs_model": null,
+     "total_vs_model": "with_model",
+     "market_shift_since_prev": 3.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-25T15:24:37+00:00"
     },
     "blend": {
      "mean_home": 117.6,
@@ -6358,7 +6362,7 @@
      "p_home": 0.553,
      "p_cover_open": 0.5275,
      "p_over_open": 0.4602,
-     "p_cover_cur": 0.5807,
+     "p_cover_cur": 0.5275,
      "p_over_cur": 0.75,
      "w_margin": 0.179,
      "w_total": 0.179
@@ -6366,9 +6370,20 @@
     "vs_market": {
      "p_cover_open": 0.6318,
      "p_over_open": 0.3648,
-     "p_cover_cur": 0.6823,
+     "p_cover_cur": 0.6318,
      "p_over_cur": 0.6733
-    }
+    },
+    "revisions": [
+     {
+      "mean_home": 117.0,
+      "mean_away": 111.2,
+      "p_home": 0.6316,
+      "created_utc": "2026-12-25T15:24:37+00:00",
+      "run_type": "main",
+      "spread": 1.5,
+      "total_line": 219.5
+     }
+    ]
    },
    "OKC@MIN": {
     "home": "MIN",

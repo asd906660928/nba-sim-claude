@@ -415,6 +415,12 @@
   },
   {
    "team": "MIN",
+   "player": "Jonathan Kuminga",
+   "status": "Out",
+   "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+  },
+  {
+   "team": "MIN",
    "player": "Donte DiVincenzo",
    "status": "Questionable",
    "note": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City."
@@ -436,12 +442,6 @@
    "player": "Joan Beringer",
    "status": "Out",
    "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
-  },
-  {
-   "team": "MIN",
-   "player": "Jonathan Kuminga",
-   "status": "Questionable",
-   "note": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
   },
   {
    "team": "MIN",
@@ -746,30 +746,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "MIA@BOS": {
-   "book": "DraftKings",
-   "open_spread": -5.5,
-   "spread": -6.5,
-   "open_total": 229.5,
-   "total": 226.5,
-   "ml_home_open": -198.0,
-   "ml_home": -230.0,
-   "ml_away_open": 164.0,
-   "ml_away": 191.0,
-   "spread_odds_home": -110.0,
-   "spread_odds_away": -110.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -5.5,
-    "spread": -5.5,
-    "dec_home_open": 1.5,
-    "dec_home": 1.444,
-    "dec_away_open": 2.65,
-    "dec_away": 2.85
-   }
-  },
   "PHI@LAL": {
    "book": "DraftKings",
    "open_spread": -1.5,
@@ -813,9 +789,9 @@
     "open_spread": 4.5,
     "spread": -3.5,
     "dec_home_open": 2.35,
-    "dec_home": 1.533,
+    "dec_home": 1.55,
     "dec_away_open": 1.615,
-    "dec_away": 2.55
+    "dec_away": 2.5
    }
   },
   "DEN@GSW": {
@@ -852,6 +828,18 @@
     "dec_home": 2.625,
     "dec_away_open": 1.87,
     "dec_away": 1.5
+   }
+  },
+  "MIA@BOS": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -5.5,
+    "spread": -5.5,
+    "dec_home_open": 1.5,
+    "dec_home": 1.45,
+    "dec_away_open": 2.65,
+    "dec_away": 2.8
    }
   }
  }
