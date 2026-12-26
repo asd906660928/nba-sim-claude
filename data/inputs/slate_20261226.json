@@ -268,15 +268,15 @@
   },
   {
    "team": "DET",
-   "player": "Jalen Duren",
+   "player": "Cade Cunningham",
    "status": "Out",
-   "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
+   "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
   },
   {
    "team": "DET",
-   "player": "Cade Cunningham",
+   "player": "Jalen Duren",
    "status": "Out",
-   "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+   "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
   },
   {
    "team": "DET",
@@ -466,21 +466,21 @@
   },
   {
    "team": "NY",
-   "player": "Miles McBride",
+   "player": "Mohamed Diawara",
    "status": "Out",
-   "note": "McBride (groin) won't play in Friday's game against the Spurs."
+   "note": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
   },
   {
    "team": "NY",
    "player": "Landry Shamet",
-   "status": "Out",
-   "note": "Shamet (calf) won't play Friday against the Spurs."
+   "status": "Questionable",
+   "note": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
   },
   {
    "team": "NY",
-   "player": "Mohamed Diawara",
+   "player": "Miles McBride",
    "status": "Out",
-   "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
+   "note": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
   },
   {
    "team": "OKC",
@@ -617,8 +617,8 @@
   {
    "team": "SAC",
    "player": "Leaky Black",
-   "status": "Day-To-Day",
-   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+   "status": "Out",
+   "note": "Black (ankle) won't play in Sunday's game against the Jazz."
   },
   {
    "team": "SAC",
@@ -689,8 +689,8 @@
   {
    "team": "UTAH",
    "player": "Jusuf Nurkic",
-   "status": "Questionable",
-   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+   "status": "Out",
+   "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
   },
   {
    "team": "UTAH",
@@ -737,52 +737,28 @@
  ],
  "roster_moves": [],
  "odds": {
-  "IND@UTA": {
-   "book": "DraftKings",
-   "open_spread": 2.5,
-   "spread": 2.5,
-   "open_total": 233.5,
-   "total": 232.5,
-   "ml_home_open": 122.0,
-   "ml_home": 114.0,
-   "ml_away_open": -145.0,
-   "ml_away": -134.0,
-   "spread_odds_home": -111.0,
-   "spread_odds_away": -109.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 3.0,
-    "spread": 1.5,
-    "dec_home_open": 2.28,
-    "dec_home": 2.14,
-    "dec_away_open": 1.65,
-    "dec_away": 1.73
-   }
-  },
   "NOP@BKN": {
    "book": "DraftKings",
    "open_spread": -2.5,
-   "spread": -1.5,
+   "spread": -2.5,
    "open_total": 225.5,
    "total": 223.5,
    "ml_home_open": -143.0,
-   "ml_home": -129.0,
+   "ml_home": -134.0,
    "ml_away_open": 120.0,
-   "ml_away": 109.0,
-   "spread_odds_home": -113.0,
-   "spread_odds_away": -107.0,
+   "ml_away": 113.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
    "over_odds": -105.0,
    "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -2.5,
+    "spread": -1.5,
     "dec_home_open": 1.76,
-    "dec_home": 1.77,
+    "dec_home": 1.73,
     "dec_away_open": 2.1,
-    "dec_away": 2.08
+    "dec_away": 2.14
    }
   },
   "TOR@ORL": {
@@ -862,15 +838,15 @@
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 220.5,
-   "total": 221.5,
+   "total": 222.5,
    "ml_home_open": 276.0,
    "ml_home": 295.0,
    "ml_away_open": -344.0,
    "ml_away": -372.0,
    "spread_odds_home": -116.0,
    "spread_odds_away": -104.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
@@ -903,6 +879,18 @@
     "dec_home": 1.45,
     "dec_away_open": 2.58,
     "dec_away": 2.8
+   }
+  },
+  "IND@UTA": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 3.0,
+    "spread": 1.5,
+    "dec_home_open": 2.28,
+    "dec_home": 2.14,
+    "dec_away_open": 1.65,
+    "dec_away": 1.73
    }
   }
  }
