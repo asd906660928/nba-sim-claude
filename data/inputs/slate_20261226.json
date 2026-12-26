@@ -142,15 +142,15 @@
   },
   {
    "team": "CHA",
-   "player": "Grayson Allen",
+   "player": "Coby White",
    "status": "Out",
-   "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
+   "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
   },
   {
    "team": "CHA",
-   "player": "Coby White",
+   "player": "Grayson Allen",
    "status": "Out",
-   "note": "White (groin) has been ruled out for Saturday's game against the Hawks."
+   "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
   },
   {
    "team": "CHA",
@@ -688,6 +688,18 @@
   },
   {
    "team": "UTAH",
+   "player": "Josh Green",
+   "status": "Out",
+   "note": "Green (ankle) was cleared to return to practice Saturday."
+  },
+  {
+   "team": "UTAH",
+   "player": "Darryn Peterson",
+   "status": "Out",
+   "note": "Peterson (adductor) will be re-evaluated in one week."
+  },
+  {
+   "team": "UTAH",
    "player": "Lauri Markkanen",
    "status": "Questionable",
    "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
@@ -697,18 +709,6 @@
    "player": "Jusuf Nurkic",
    "status": "Questionable",
    "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
-  },
-  {
-   "team": "UTAH",
-   "player": "Josh Green",
-   "status": "Out",
-   "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lak"
-  },
-  {
-   "team": "UTAH",
-   "player": "Darryn Peterson",
-   "status": "Out",
-   "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
   },
   {
    "team": "WSH",
@@ -798,21 +798,21 @@
    "open_total": 225.5,
    "total": 223.5,
    "ml_home_open": -143.0,
-   "ml_home": -135.0,
+   "ml_home": -130.0,
    "ml_away_open": 120.0,
-   "ml_away": 114.0,
+   "ml_away": 110.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -115.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -2.0,
+    "spread": -1.5,
     "dec_home_open": 1.76,
-    "dec_home": 1.76,
+    "dec_home": 1.8,
     "dec_away_open": 2.1,
-    "dec_away": 2.1
+    "dec_away": 2.04
    }
   },
   "TOR@ORL": {
@@ -846,9 +846,9 @@
    "open_total": 227.5,
    "total": 225.5,
    "ml_home_open": 133.0,
-   "ml_home": 155.0,
+   "ml_home": 150.0,
    "ml_away_open": -159.0,
-   "ml_away": -185.0,
+   "ml_away": -179.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
    "over_odds": -110.0,
