@@ -283,12 +283,6 @@
   },
   {
    "team": "IND",
-   "player": "Braden Smith",
-   "status": "Questionable",
-   "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-  },
-  {
-   "team": "IND",
    "player": "Tyrese Haliburton",
    "status": "Out",
    "note": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
@@ -400,6 +394,12 @@
    "player": "Myles Turner",
    "status": "Out",
    "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com dur"
+  },
+  {
+   "team": "MIN",
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two"
   },
   {
    "team": "MIN",
@@ -729,13 +729,13 @@
    "open_total": 233.5,
    "total": 236.5,
    "ml_home_open": 114.0,
-   "ml_home": 137.0,
+   "ml_home": 131.0,
    "ml_away_open": -135.0,
-   "ml_away": -162.0,
+   "ml_away": -156.0,
    "spread_odds_home": -110.0,
    "spread_odds_away": -110.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
