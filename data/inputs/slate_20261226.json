@@ -688,6 +688,12 @@
   },
   {
    "team": "UTAH",
+   "player": "Jusuf Nurkic",
+   "status": "Questionable",
+   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+  },
+  {
+   "team": "UTAH",
    "player": "Josh Green",
    "status": "Out",
    "note": "Green (ankle) was cleared to return to practice Saturday."
@@ -697,18 +703,6 @@
    "player": "Darryn Peterson",
    "status": "Out",
    "note": "Peterson (adductor) will be re-evaluated in one week."
-  },
-  {
-   "team": "UTAH",
-   "player": "Lauri Markkanen",
-   "status": "Questionable",
-   "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
-  },
-  {
-   "team": "UTAH",
-   "player": "Jusuf Nurkic",
-   "status": "Questionable",
-   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
   },
   {
    "team": "WSH",
@@ -743,30 +737,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "CHA@ATL": {
-   "book": "DraftKings",
-   "open_spread": -4.5,
-   "spread": -5.5,
-   "open_total": 215.5,
-   "total": 211.5,
-   "ml_home_open": -178.0,
-   "ml_home": -216.0,
-   "ml_away_open": 150.0,
-   "ml_away": 180.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -5.0,
-    "spread": -4.5,
-    "dec_home_open": 1.52,
-    "dec_home": 1.45,
-    "dec_away_open": 2.58,
-    "dec_away": 2.8
-   }
-  },
   "IND@UTA": {
    "book": "DraftKings",
    "open_spread": 2.5,
@@ -774,45 +744,45 @@
    "open_total": 233.5,
    "total": 232.5,
    "ml_home_open": 122.0,
-   "ml_home": 125.0,
+   "ml_home": 114.0,
    "ml_away_open": -145.0,
-   "ml_away": -148.0,
-   "spread_odds_home": -103.0,
-   "spread_odds_away": -118.0,
+   "ml_away": -134.0,
+   "spread_odds_home": -111.0,
+   "spread_odds_away": -109.0,
    "over_odds": -108.0,
    "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 3.0,
-    "spread": 3.5,
+    "spread": 1.5,
     "dec_home_open": 2.28,
-    "dec_home": 2.22,
+    "dec_home": 2.14,
     "dec_away_open": 1.65,
-    "dec_away": 1.68
+    "dec_away": 1.73
    }
   },
   "NOP@BKN": {
    "book": "DraftKings",
    "open_spread": -2.5,
-   "spread": -2.5,
+   "spread": -1.5,
    "open_total": 225.5,
    "total": 223.5,
    "ml_home_open": -143.0,
-   "ml_home": -130.0,
+   "ml_home": -129.0,
    "ml_away_open": 120.0,
-   "ml_away": 110.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -115.0,
+   "ml_away": 109.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
    "over_odds": -105.0,
    "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -1.5,
+    "spread": -2.5,
     "dec_home_open": 1.76,
-    "dec_home": 1.8,
+    "dec_home": 1.77,
     "dec_away_open": 2.1,
-    "dec_away": 2.04
+    "dec_away": 2.08
    }
   },
   "TOR@ORL": {
@@ -820,19 +790,19 @@
    "open_spread": -3.5,
    "spread": -3.5,
    "open_total": 216.5,
-   "total": 215.5,
+   "total": 216.5,
    "ml_home_open": -152.0,
-   "ml_home": -161.0,
+   "ml_home": -169.0,
    "ml_away_open": 128.0,
-   "ml_away": 136.0,
+   "ml_away": 142.0,
    "spread_odds_home": -115.0,
    "spread_odds_away": -105.0,
-   "over_odds": -115.0,
-   "under_odds": -105.0,
+   "over_odds": -109.0,
+   "under_odds": -111.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.0,
-    "spread": -4.0,
+    "spread": -4.5,
     "dec_home_open": 1.6,
     "dec_home": 1.6,
     "dec_away_open": 2.38,
@@ -921,6 +891,18 @@
     "dec_home": 3.45,
     "dec_away_open": 1.44,
     "dec_away": 1.32
+   }
+  },
+  "CHA@ATL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -5.0,
+    "spread": -5.5,
+    "dec_home_open": 1.52,
+    "dec_home": 1.45,
+    "dec_away_open": 2.58,
+    "dec_away": 2.8
    }
   }
  }
