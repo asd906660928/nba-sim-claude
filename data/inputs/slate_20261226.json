@@ -131,7 +131,7 @@
   {
    "team": "BOS",
    "player": "Amari Williams",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
   },
   {
@@ -533,8 +533,8 @@
   {
    "team": "ORL",
    "player": "Jase Richardson",
-   "status": "Questionable",
-   "note": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
+   "status": "Out",
+   "note": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
   },
   {
    "team": "ORL",
@@ -628,15 +628,15 @@
   },
   {
    "team": "SAC",
-   "player": "Keegan Murray",
-   "status": "Out",
-   "note": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 S"
+   "player": "Leaky Black",
+   "status": "Day-To-Day",
+   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas."
   },
   {
    "team": "SAC",
-   "player": "Leaky Black",
+   "player": "Keegan Murray",
    "status": "Out",
-   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+   "note": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 S"
   },
   {
    "team": "SAC",
@@ -724,15 +724,21 @@
   },
   {
    "team": "WSH",
-   "player": "Anthony Davis",
-   "status": "Questionable",
-   "note": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
-  },
-  {
-   "team": "WSH",
    "player": "Kyshawn George",
    "status": "Questionable",
    "note": "George (groin) is questionable for Saturday's game against Portland."
+  },
+  {
+   "team": "WSH",
+   "player": "Deandre Ayton",
+   "status": "Out",
+   "note": "Ayton had eight points (4-5 FG), 11 rebounds and two blocks over 19 minutes during Friday's 108-105 win over the Knicks."
+  },
+  {
+   "team": "WSH",
+   "player": "Anthony Davis",
+   "status": "Questionable",
+   "note": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
   },
   {
    "team": "WSH",
@@ -758,25 +764,25 @@
   "POR@WAS": {
    "book": "DraftKings",
    "open_spread": 5.5,
-   "spread": 6.5,
+   "spread": 7.5,
    "open_total": 223.5,
    "total": 221.5,
    "ml_home_open": 175.0,
-   "ml_home": 190.0,
+   "ml_home": 249.0,
    "ml_away_open": -210.0,
-   "ml_away": -229.0,
-   "spread_odds_home": -118.0,
-   "spread_odds_away": -103.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -308.0,
+   "spread_odds_home": -103.0,
+   "spread_odds_away": -117.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 6.5,
-    "spread": 6.0,
+    "spread": 8.5,
     "dec_home_open": 2.85,
-    "dec_home": 2.9,
+    "dec_home": 3.5,
     "dec_away_open": 1.44,
-    "dec_away": 1.43
+    "dec_away": 1.32
    }
   },
   "CHA@ATL": {
@@ -784,11 +790,11 @@
    "open_spread": -4.5,
    "spread": -5.5,
    "open_total": 215.5,
-   "total": 213.5,
+   "total": 211.5,
    "ml_home_open": -178.0,
-   "ml_home": -216.0,
+   "ml_home": -223.0,
    "ml_away_open": 150.0,
-   "ml_away": 179.0,
+   "ml_away": 185.0,
    "spread_odds_home": -114.0,
    "spread_odds_away": -106.0,
    "over_odds": -113.0,
@@ -796,7 +802,7 @@
    "nba": {
     "book": "Caliente",
     "open_spread": -5.0,
-    "spread": -5.0,
+    "spread": -5.5,
     "dec_home_open": 1.52,
     "dec_home": 1.45,
     "dec_away_open": 2.58,
@@ -808,19 +814,19 @@
    "open_spread": 2.5,
    "spread": 2.5,
    "open_total": 233.5,
-   "total": 233.5,
+   "total": 234.5,
    "ml_home_open": 122.0,
    "ml_home": 125.0,
    "ml_away_open": -145.0,
    "ml_away": -148.0,
    "spread_odds_home": -103.0,
    "spread_odds_away": -118.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "over_odds": -106.0,
+   "under_odds": -114.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 3.0,
-    "spread": 2.0,
+    "spread": 3.5,
     "dec_home_open": 2.28,
     "dec_home": 2.22,
     "dec_away_open": 1.65,
@@ -856,23 +862,23 @@
    "open_spread": -3.5,
    "spread": -3.5,
    "open_total": 216.5,
-   "total": 216.5,
+   "total": 215.5,
    "ml_home_open": -152.0,
    "ml_home": -167.0,
    "ml_away_open": 128.0,
    "ml_away": 140.0,
    "spread_odds_home": -115.0,
    "spread_odds_away": -105.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.0,
     "spread": -4.0,
     "dec_home_open": 1.6,
-    "dec_home": 1.6,
+    "dec_home": 1.61,
     "dec_away_open": 2.38,
-    "dec_away": 2.38
+    "dec_away": 2.35
    }
   },
   "DET@CHI": {
@@ -880,15 +886,15 @@
    "open_spread": 3.5,
    "spread": 4.5,
    "open_total": 227.5,
-   "total": 224.5,
+   "total": 223.5,
    "ml_home_open": 133.0,
    "ml_home": 160.0,
    "ml_away_open": -159.0,
    "ml_away": -192.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
@@ -906,21 +912,21 @@
    "open_total": 222.5,
    "total": 221.5,
    "ml_home_open": -160.0,
-   "ml_home": -146.0,
+   "ml_home": -140.0,
    "ml_away_open": 134.0,
-   "ml_away": 124.0,
-   "spread_odds_home": -113.0,
-   "spread_odds_away": -107.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "ml_away": 119.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -4.0,
     "spread": -3.0,
     "dec_home_open": 1.58,
-    "dec_home": 1.68,
+    "dec_home": 1.71,
     "dec_away_open": 2.42,
-    "dec_away": 2.22
+    "dec_away": 2.18
    }
   },
   "MEM@LAC": {
