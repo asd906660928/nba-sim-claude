@@ -133,6 +133,18 @@
   },
   {
    "team": "CHI",
+   "player": "Caleb Wilson",
+   "status": "Questionable",
+   "note": "Wilson (hand) is listed as questionable for Saturday's game against Detroit."
+  },
+  {
+   "team": "CHI",
+   "player": "Patrick Williams",
+   "status": "Questionable",
+   "note": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit."
+  },
+  {
+   "team": "CHI",
    "player": "Jalen Smith",
    "status": "Out",
    "note": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
@@ -142,18 +154,6 @@
    "player": "Noa Essengue",
    "status": "Questionable",
    "note": "Essengue (hip) is questionable for Saturday's game against the Pistons."
-  },
-  {
-   "team": "CHI",
-   "player": "Patrick Williams",
-   "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
-  },
-  {
-   "team": "CHI",
-   "player": "Caleb Wilson",
-   "status": "Out",
-   "note": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
   },
   {
    "team": "CLE",
@@ -170,32 +170,32 @@
   {
    "team": "DAL",
    "player": "Tobi Lawal",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player": "Naji Marshall",
-   "status": "Out",
-   "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+   "status": "Questionable",
+   "note": "Lawal (ankle) is questionable for Saturday's game against the Suns."
   },
   {
    "team": "DAL",
    "player": "Tarik Biberovic",
+   "status": "Questionable",
+   "note": "Biberovic (heel) is questionable for Saturday's game against Phoenix."
+  },
+  {
+   "team": "DAL",
+   "player": "Naji Marshall",
+   "status": "Questionable",
+   "note": "Marshall (shoulder) is questionable for Saturday's game against the Suns."
+  },
+  {
+   "team": "DAL",
+   "player": "Kyrie Irving",
    "status": "Out",
-   "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+   "note": "Irving (knee) has been ruled out for Saturday's game against the Suns."
   },
   {
    "team": "DAL",
    "player": "Jett Howard",
    "status": "Out",
    "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player": "Kyrie Irving",
-   "status": "Out",
-   "note": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesda"
   },
   {
    "team": "DAL",
@@ -427,12 +427,6 @@
   },
   {
    "team": "MIN",
-   "player": "Donte DiVincenzo",
-   "status": "Questionable",
-   "note": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City."
-  },
-  {
-   "team": "MIN",
    "player": "Terrence Shannon Jr.",
    "status": "Out",
    "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
@@ -466,12 +460,6 @@
    "player": "Bennedict Mathurin",
    "status": "Questionable",
    "note": "Mathurin (foot) is questionable for Saturday's game against the Nets."
-  },
-  {
-   "team": "NO",
-   "player": "Zion Williamson",
-   "status": "Out",
-   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
   },
   {
    "team": "NY",
@@ -583,6 +571,12 @@
   },
   {
    "team": "PHX",
+   "player": "Collin Gillespie",
+   "status": "Questionable",
+   "note": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
+  },
+  {
+   "team": "PHX",
    "player": "Dillon Brooks",
    "status": "Out",
    "note": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
@@ -592,12 +586,6 @@
    "player": "Koa Peat",
    "status": "Out",
    "note": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com report"
-  },
-  {
-   "team": "PHX",
-   "player": "Collin Gillespie",
-   "status": "Out",
-   "note": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
   },
   {
    "team": "PHX",
@@ -747,9 +735,9 @@
    "open_total": 231.5,
    "total": 223.5,
    "ml_home_open": 142.0,
-   "ml_home": -178.0,
+   "ml_home": -179.0,
    "ml_away_open": -170.0,
-   "ml_away": 149.0,
+   "ml_away": 150.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -114.0,
    "over_odds": -112.0,
