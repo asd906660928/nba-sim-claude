@@ -1329,6 +1329,101 @@
     "Robert Hussey",
     "Derrick Collins"
    ]
+  },
+  {
+   "gid": "0022600010",
+   "date": "2026-12-25",
+   "home": "NYK",
+   "away": "SAS",
+   "hpts": 91,
+   "apts": 93,
+   "hposs": 96,
+   "aposs": 100,
+   "hfta": 17,
+   "afta": 33,
+   "hpf": 30,
+   "apf": 19,
+   "refs": [
+    "James Capers",
+    "Karl Lane",
+    "Sha'Rae Mitchell"
+   ]
+  },
+  {
+   "gid": "0022600011",
+   "date": "2026-12-25",
+   "home": "BOS",
+   "away": "MIA",
+   "hpts": 131,
+   "apts": 85,
+   "hposs": 103,
+   "aposs": 102,
+   "hfta": 17,
+   "afta": 22,
+   "hpf": 15,
+   "apf": 14,
+   "refs": [
+    "Josh Tiven",
+    "Marat Kogut",
+    "Nate Green"
+   ]
+  },
+  {
+   "gid": "0022600012",
+   "date": "2026-12-25",
+   "home": "LAL",
+   "away": "PHI",
+   "hpts": 104,
+   "apts": 126,
+   "hposs": 98,
+   "aposs": 101,
+   "hfta": 30,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 19,
+   "refs": [
+    "Tony Brothers",
+    "Natalie Sago",
+    "Robert Hussey"
+   ]
+  },
+  {
+   "gid": "0022600013",
+   "date": "2026-12-25",
+   "home": "MIN",
+   "away": "OKC",
+   "hpts": 107,
+   "apts": 114,
+   "hposs": 100,
+   "aposs": 101,
+   "hfta": 18,
+   "afta": 21,
+   "hpf": 17,
+   "apf": 15,
+   "refs": [
+    "Marc Davis",
+    "Ray Acosta",
+    "John Butler"
+   ]
+  },
+  {
+   "gid": "0022600014",
+   "date": "2026-12-25",
+   "home": "GSW",
+   "away": "DEN",
+   "hpts": 108,
+   "apts": 116,
+   "hposs": 102,
+   "aposs": 97,
+   "hfta": 24,
+   "afta": 24,
+   "hpf": 18,
+   "apf": 20,
+   "refs": [
+    "Sean Wright",
+    "Ed Malloy",
+    "Jason Goldenberg"
+   ]
   }
  ]
 }
