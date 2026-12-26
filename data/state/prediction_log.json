@@ -6669,34 +6669,37 @@
     ],
     "sd_margin": 13.8,
     "model_version": 9,
-    "created_utc": "2026-12-26T15:23:59+00:00",
+    "created_utc": "2026-12-26T16:24:08+00:00",
     "gid": "0022600438",
     "tip_utc": "2026-12-26T18:00:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": 5.5,
      "spread": 6.5,
      "open_total": 223.5,
-     "total": 222.5,
+     "total": 221.5,
      "p_home_open": 0.3493,
-     "p_home": 0.3245,
-     "spread_odds_home": -116.0,
-     "spread_odds_away": -105.0,
-     "over_odds": -113.0,
-     "under_odds": -107.0
+     "p_home": 0.3313,
+     "spread_odds_home": -118.0,
+     "spread_odds_away": -103.0,
+     "over_odds": -112.0,
+     "under_odds": -108.0
     },
     "movement": {
      "spread_move": 1.0,
-     "total_move": -1.0,
+     "total_move": -2.0,
      "p_home_open": 0.3493,
-     "p_home": 0.3245,
+     "p_home": 0.3313,
      "nba_move": -0.5,
      "books_agree": "opposite",
      "model_edge_open": 0.4,
      "model_total_edge_open": -1.3,
      "spread_vs_model": null,
-     "total_vs_model": "with_model"
+     "total_vs_model": "with_model",
+     "market_shift_since_prev": 0.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-26T15:23:59+00:00"
     },
     "blend": {
      "mean_home": 108.9,
@@ -6707,7 +6710,7 @@
      "p_cover_open": 0.4733,
      "p_over_open": 0.5015,
      "p_cover_cur": 0.4973,
-     "p_over_cur": 0.5212,
+     "p_over_cur": 0.5437,
      "w_margin": 0.172,
      "w_total": 0.286
     },
@@ -6715,8 +6718,19 @@
      "p_cover_open": 0.5075,
      "p_over_open": 0.4605,
      "p_cover_cur": 0.5363,
-     "p_over_cur": 0.4808
-    }
+     "p_over_cur": 0.5022
+    },
+    "revisions": [
+     {
+      "mean_home": 108.5,
+      "mean_away": 113.7,
+      "p_home": 0.3783,
+      "created_utc": "2026-12-26T15:23:59+00:00",
+      "run_type": "main",
+      "spread": 6.5,
+      "total_line": 222.5
+     }
+    ]
    },
    "CHA@ATL": {
     "home": "ATL",
