@@ -142,15 +142,15 @@
   },
   {
    "team": "CHA",
-   "player": "Coby White",
-   "status": "Out",
-   "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
-  },
-  {
-   "team": "CHA",
    "player": "Grayson Allen",
    "status": "Out",
    "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
+  },
+  {
+   "team": "CHA",
+   "player": "Coby White",
+   "status": "Day-To-Day",
+   "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
   },
   {
    "team": "CHA",
@@ -202,21 +202,9 @@
   },
   {
    "team": "DAL",
-   "player": "Tarik Biberovic",
-   "status": "Probable",
-   "note": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns."
-  },
-  {
-   "team": "DAL",
    "player": "Tobi Lawal",
    "status": "Doubtful",
    "note": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
-  },
-  {
-   "team": "DAL",
-   "player": "Naji Marshall",
-   "status": "Probable",
-   "note": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix."
   },
   {
    "team": "DAL",
@@ -400,27 +388,33 @@
   },
   {
    "team": "MIL",
-   "player": "Nate Ament",
+   "player": "Kyle Kuzma",
    "status": "Out",
-   "note": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
-  },
-  {
-   "team": "MIL",
-   "player": "Tyler Herro",
-   "status": "Out",
-   "note": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+   "note": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
    "player": "Caris LeVert",
+   "status": "Probable",
+   "note": "LeVert (knee) is probable for Sunday's game against Orlando."
+  },
+  {
+   "team": "MIL",
+   "player": "Ousmane Dieng",
    "status": "Out",
-   "note": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
+   "note": "Dieng (finger) won't play in Sunday's game against the Magic."
+  },
+  {
+   "team": "MIL",
+   "player": "Kel'el Ware",
+   "status": "Questionable",
+   "note": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "status": "Out",
-   "note": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
+   "note": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
@@ -481,6 +475,12 @@
    "player": "Miles McBride",
    "status": "Out",
    "note": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
+  },
+  {
+   "team": "OKC",
+   "player": "Shai Gilgeous-Alexander",
+   "status": "Out",
+   "note": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and thre"
   },
   {
    "team": "OKC",
@@ -634,6 +634,12 @@
   },
   {
    "team": "SA",
+   "player": "Victor Wembanyama",
+   "status": "Doubtful",
+   "note": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
+  },
+  {
+   "team": "SA",
    "player": "Maliq Brown",
    "status": "Day-To-Day",
    "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102"
@@ -659,8 +665,8 @@
   {
    "team": "TOR",
    "player": "Jamison Battle",
-   "status": "Questionable",
-   "note": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
+   "status": "Out",
+   "note": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports"
   },
   {
    "team": "TOR",
@@ -737,90 +743,66 @@
  ],
  "roster_moves": [],
  "odds": {
-  "NOP@BKN": {
-   "book": "DraftKings",
-   "open_spread": -2.5,
-   "spread": -2.5,
-   "open_total": 225.5,
-   "total": 223.5,
-   "ml_home_open": -143.0,
-   "ml_home": -134.0,
-   "ml_away_open": 120.0,
-   "ml_away": 113.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -2.5,
-    "spread": -1.5,
-    "dec_home_open": 1.76,
-    "dec_home": 1.73,
-    "dec_away_open": 2.1,
-    "dec_away": 2.14
-   }
-  },
   "TOR@ORL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -3.5,
-   "spread": -3.5,
+   "spread": -4.5,
    "open_total": 216.5,
-   "total": 216.5,
+   "total": 215.5,
    "ml_home_open": -152.0,
-   "ml_home": -169.0,
+   "ml_home": -178.0,
    "ml_away_open": 128.0,
-   "ml_away": 142.0,
-   "spread_odds_home": -115.0,
-   "spread_odds_away": -105.0,
-   "over_odds": -109.0,
-   "under_odds": -111.0,
+   "ml_away": 150.0,
+   "spread_odds_home": -104.0,
+   "spread_odds_away": -116.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -3.0,
-    "spread": -4.5,
+    "spread": -3.5,
     "dec_home_open": 1.6,
-    "dec_home": 1.6,
+    "dec_home": 1.55,
     "dec_away_open": 2.38,
-    "dec_away": 2.38
+    "dec_away": 2.5
    }
   },
   "DET@CHI": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 3.5,
    "spread": 4.5,
    "open_total": 227.5,
    "total": 225.5,
    "ml_home_open": 133.0,
-   "ml_home": 150.0,
+   "ml_home": 155.0,
    "ml_away_open": -159.0,
-   "ml_away": -179.0,
-   "spread_odds_home": -112.0,
-   "spread_odds_away": -108.0,
+   "ml_away": -185.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -114.0,
    "over_odds": -110.0,
    "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
-    "spread": 4.0,
+    "spread": 5.5,
     "dec_home_open": 2.34,
-    "dec_home": 2.52,
+    "dec_home": 2.58,
     "dec_away_open": 1.62,
-    "dec_away": 1.54
+    "dec_away": 1.52
    }
   },
   "PHX@DAL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -3.5,
    "spread": -2.5,
    "open_total": 222.5,
    "total": 220.5,
    "ml_home_open": -160.0,
-   "ml_home": -140.0,
+   "ml_home": -146.0,
    "ml_away_open": 134.0,
-   "ml_away": 119.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
+   "ml_away": 123.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
    "over_odds": -107.0,
    "under_odds": -113.0,
    "nba": {
@@ -828,13 +810,13 @@
     "open_spread": -4.0,
     "spread": -3.0,
     "dec_home_open": 1.58,
-    "dec_home": 1.71,
+    "dec_home": 1.68,
     "dec_away_open": 2.42,
-    "dec_away": 2.18
+    "dec_away": 2.22
    }
   },
   "MEM@LAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 220.5,
@@ -850,7 +832,7 @@
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
-    "spread": 9.0,
+    "spread": 10.0,
     "dec_home_open": 3.65,
     "dec_home": 3.85,
     "dec_away_open": 1.3,
@@ -891,6 +873,18 @@
     "dec_home": 2.14,
     "dec_away_open": 1.65,
     "dec_away": 1.73
+   }
+  },
+  "NOP@BKN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -2.5,
+    "spread": -3.0,
+    "dec_home_open": 1.76,
+    "dec_home": 1.71,
+    "dec_away_open": 2.1,
+    "dec_away": 2.18
    }
   }
  }
