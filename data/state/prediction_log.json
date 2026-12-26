@@ -6441,7 +6441,7 @@
     "gid": "0022600013",
     "tip_utc": "2026-12-26T01:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 3.5,
      "spread": -4.5,
@@ -6507,98 +6507,113 @@
       "spread": -4.5,
       "total_line": 223.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-26T02:24:13+00:00"
    },
    "DEN@GSW": {
     "home": "GSW",
     "away": "DEN",
-    "mean_home": 114.2,
-    "mean_away": 114.8,
-    "margin": -0.6,
-    "total": 229.0,
-    "p_home": 0.4785,
-    "p_home_raw": 0.4745,
+    "mean_home": 115.7,
+    "mean_away": 115.0,
+    "margin": 0.8,
+    "total": 230.7,
+    "p_home": 0.5181,
+    "p_home_raw": 0.5215,
     "pace": 102.2,
     "team_stats": [
      {
       "poss": 102.2,
-      "fga": 87.1,
-      "fgm": 41.7,
-      "fg3a": 39.7,
-      "fg3m": 14.8,
-      "fta": 20.6,
-      "ftm": 16.0,
+      "fga": 87.2,
+      "fgm": 41.8,
+      "fg3a": 41.1,
+      "fg3m": 15.6,
+      "fta": 20.9,
+      "ftm": 16.5,
       "oreb": 13.5,
-      "tov": 18.3,
+      "tov": 18.2,
       "pf": 19.2,
-      "pts": 114.2,
-      "trans": 13.7
+      "pts": 115.7,
+      "trans": 13.8
      },
      {
       "poss": 102.2,
-      "fga": 89.4,
-      "fgm": 42.2,
-      "fg3a": 38.3,
-      "fg3m": 14.2,
+      "fga": 89.3,
+      "fgm": 42.3,
+      "fg3a": 37.8,
+      "fg3m": 14.0,
       "fta": 20.1,
-      "ftm": 16.2,
-      "oreb": 11.8,
-      "tov": 14.5,
-      "pf": 19.5,
-      "pts": 114.8,
+      "ftm": 16.3,
+      "oreb": 11.9,
+      "tov": 14.8,
+      "pf": 19.6,
+      "pts": 115.0,
       "trans": 15.2
      }
     ],
-    "sd_margin": 13.5,
+    "sd_margin": 13.6,
     "model_version": 8,
-    "created_utc": "2026-12-25T15:24:37+00:00",
+    "created_utc": "2026-12-26T02:24:13+00:00",
     "gid": "0022600014",
     "tip_utc": "2026-12-26T03:30:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": 2.5,
-     "spread": 4.5,
+     "spread": 3.5,
      "open_total": 233.5,
-     "total": 234.5,
+     "total": 236.5,
      "p_home_open": 0.4486,
-     "p_home": 0.3695,
-     "spread_odds_home": -107.0,
-     "spread_odds_away": -113.0,
-     "over_odds": -112.0,
-     "under_odds": -108.0
+     "p_home": 0.4056,
+     "spread_odds_home": -110.0,
+     "spread_odds_away": -110.0,
+     "over_odds": -113.0,
+     "under_odds": -107.0
     },
     "movement": {
-     "spread_move": 2.0,
-     "total_move": 1.0,
+     "spread_move": 1.0,
+     "total_move": 3.0,
      "p_home_open": 0.4486,
-     "p_home": 0.3695,
-     "nba_move": 3.0,
+     "p_home": 0.4056,
+     "nba_move": 0.5,
      "books_agree": "same",
-     "model_edge_open": 1.9,
-     "model_total_edge_open": -4.5,
+     "model_edge_open": 3.3,
+     "model_total_edge_open": -2.8,
      "spread_vs_model": "against_model",
-     "total_vs_model": "against_model"
+     "total_vs_model": "against_model",
+     "market_shift_since_prev": 1.0,
+     "model_shift_since_prev": 1.4,
+     "prev_utc": "2026-12-25T15:24:37+00:00"
     },
     "blend": {
-     "mean_home": 115.0,
+     "mean_home": 115.9,
      "mean_away": 117.5,
-     "margin": -2.4,
-     "total": 232.5,
-     "p_home": 0.422,
-     "p_cover_open": 0.4728,
-     "p_over_open": 0.4725,
-     "p_cover_cur": 0.5443,
-     "p_over_cur": 0.4522,
+     "margin": -1.7,
+     "total": 233.4,
+     "p_home": 0.4425,
+     "p_cover_open": 0.4993,
+     "p_over_open": 0.4868,
+     "p_cover_cur": 0.5365,
+     "p_over_cur": 0.433,
      "w_margin": 0.179,
      "w_total": 0.179
     },
     "vs_market": {
-     "p_cover_open": 0.526,
-     "p_over_open": 0.3972,
-     "p_cover_cur": 0.5927,
-     "p_over_cur": 0.3807
-    }
+     "p_cover_open": 0.572,
+     "p_over_open": 0.4395,
+     "p_cover_cur": 0.6052,
+     "p_over_cur": 0.3822
+    },
+    "revisions": [
+     {
+      "mean_home": 114.2,
+      "mean_away": 114.8,
+      "p_home": 0.4785,
+      "created_utc": "2026-12-25T15:24:37+00:00",
+      "run_type": "main",
+      "spread": 4.5,
+      "total_line": 234.5
+     }
+    ]
    }
   }
  }

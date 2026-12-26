@@ -259,18 +259,6 @@
   },
   {
    "team": "GS",
-   "player": "Draymond Green",
-   "status": "Probable",
-   "note": "Green (abdomen) is probable for Friday's game against the Nuggets."
-  },
-  {
-   "team": "GS",
-   "player": "Stephen Curry",
-   "status": "Questionable",
-   "note": "Curry (elbow) is questionable for Friday's game against Denver."
-  },
-  {
-   "team": "GS",
    "player": "Moses Moody",
    "status": "Out",
    "note": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during pr"
@@ -319,21 +307,15 @@
   },
   {
    "team": "LAC",
+   "player": "Darius Garland",
+   "status": "Out",
+   "note": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+  },
+  {
+   "team": "LAC",
    "player": "Isaiah Jackson",
    "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
-   "player": "Keaton Wagler",
-   "status": "Day-To-Day",
-   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
-  },
-  {
-   "team": "LAC",
-   "player": "Darius Garland",
-   "status": "Day-To-Day",
-   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.co"
+   "note": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
   },
   {
    "team": "LAC",
@@ -357,7 +339,7 @@
    "team": "MEM",
    "player": "Quinten Post",
    "status": "Out",
-   "note": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
+   "note": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
   },
   {
    "team": "MEM",
@@ -685,6 +667,18 @@
   },
   {
    "team": "UTAH",
+   "player": "Lauri Markkanen",
+   "status": "Questionable",
+   "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
+  },
+  {
+   "team": "UTAH",
+   "player": "Jusuf Nurkic",
+   "status": "Questionable",
+   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+  },
+  {
+   "team": "UTAH",
    "player": "Josh Green",
    "status": "Out",
    "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lak"
@@ -728,40 +722,16 @@
  ],
  "roster_moves": [],
  "odds": {
-  "OKC@MIN": {
-   "book": "DraftKings",
-   "open_spread": 3.5,
-   "spread": -4.5,
-   "open_total": 231.5,
-   "total": 223.5,
-   "ml_home_open": 142.0,
-   "ml_home": -179.0,
-   "ml_away_open": -170.0,
-   "ml_away": 150.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 4.5,
-    "spread": -3.5,
-    "dec_home_open": 2.35,
-    "dec_home": 1.55,
-    "dec_away_open": 1.615,
-    "dec_away": 2.5
-   }
-  },
   "DEN@GSW": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 2.5,
-   "spread": 4.5,
+   "spread": 3.5,
    "open_total": 233.5,
-   "total": 235.5,
+   "total": 236.5,
    "ml_home_open": 114.0,
-   "ml_home": 155.0,
+   "ml_home": 137.0,
    "ml_away_open": -135.0,
-   "ml_away": -185.0,
+   "ml_away": -162.0,
    "spread_odds_home": -110.0,
    "spread_odds_away": -110.0,
    "over_odds": -113.0,
@@ -769,11 +739,11 @@
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": 4.5,
+    "spread": 3.0,
     "dec_home_open": 2.15,
-    "dec_home": 2.55,
+    "dec_home": 2.35,
     "dec_away_open": 1.727,
-    "dec_away": 1.533
+    "dec_away": 1.615
    }
   },
   "SAS@NYK": {
@@ -810,6 +780,18 @@
     "dec_home": 1.769,
     "dec_away_open": 1.95,
     "dec_away": 2.1
+   }
+  },
+  "OKC@MIN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 4.5,
+    "spread": -4.5,
+    "dec_home_open": 2.35,
+    "dec_home": 1.571,
+    "dec_away_open": 1.615,
+    "dec_away": 2.45
    }
   }
  }
