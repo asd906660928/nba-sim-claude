@@ -1424,6 +1424,158 @@
     "Ed Malloy",
     "Jason Goldenberg"
    ]
+  },
+  {
+   "gid": "0022600438",
+   "date": "2026-12-26",
+   "home": "WAS",
+   "away": "POR",
+   "hpts": 123,
+   "apts": 113,
+   "hposs": 108,
+   "aposs": 112,
+   "hfta": 31,
+   "afta": 24,
+   "hpf": 23,
+   "apf": 23,
+   "refs": [
+    "Mitchell Ervin",
+    "Eric Dalen",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600439",
+   "date": "2026-12-26",
+   "home": "ATL",
+   "away": "CHA",
+   "hpts": 107,
+   "apts": 111,
+   "hposs": 95,
+   "aposs": 94,
+   "hfta": 10,
+   "afta": 17,
+   "hpf": 18,
+   "apf": 13,
+   "refs": [
+    "Curtis Blair",
+    "Gediminas Petraitis",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600440",
+   "date": "2026-12-26",
+   "home": "UTA",
+   "away": "IND",
+   "hpts": 114,
+   "apts": 118,
+   "hposs": 103,
+   "aposs": 101,
+   "hfta": 20,
+   "afta": 34,
+   "hpf": 23,
+   "apf": 21,
+   "refs": [
+    "Tyler Ford",
+    "Brandon Schwab",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "gid": "0022600441",
+   "date": "2026-12-26",
+   "home": "BKN",
+   "away": "NOP",
+   "hpts": 113,
+   "apts": 110,
+   "hposs": 96,
+   "aposs": 96,
+   "hfta": 33,
+   "afta": 42,
+   "hpf": 28,
+   "apf": 27,
+   "refs": [
+    "Nick Buchert",
+    "Marat Kogut",
+    "Biniam Maru"
+   ]
+  },
+  {
+   "gid": "0022600442",
+   "date": "2026-12-26",
+   "home": "ORL",
+   "away": "TOR",
+   "hpts": 94,
+   "apts": 84,
+   "hposs": 101,
+   "aposs": 100,
+   "hfta": 20,
+   "afta": 17,
+   "hpf": 19,
+   "apf": 16,
+   "refs": [
+    "Justin Van Duyne",
+    "Andy Nagy",
+    "J.T. Orr"
+   ]
+  },
+  {
+   "gid": "0022600443",
+   "date": "2026-12-26",
+   "home": "CHI",
+   "away": "DET",
+   "hpts": 106,
+   "apts": 115,
+   "hposs": 96,
+   "aposs": 99,
+   "hfta": 34,
+   "afta": 25,
+   "hpf": 21,
+   "apf": 30,
+   "refs": [
+    "Mark Lindsay",
+    "Eric Lewis",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600444",
+   "date": "2026-12-26",
+   "home": "DAL",
+   "away": "PHX",
+   "hpts": 117,
+   "apts": 109,
+   "hposs": 93,
+   "aposs": 90,
+   "hfta": 31,
+   "afta": 16,
+   "hpf": 15,
+   "apf": 27,
+   "refs": [
+    "Ben Taylor",
+    "Jonathan Sterling",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600445",
+   "date": "2026-12-26",
+   "home": "LAC",
+   "away": "MEM",
+   "hpts": 100,
+   "apts": 122,
+   "hposs": 100,
+   "aposs": 107,
+   "hfta": 41,
+   "afta": 29,
+   "hpf": 23,
+   "apf": 28,
+   "refs": [
+    "Bill Kennedy",
+    "Ashley Moyer-Gleich",
+    "Scott Twardoski"
+   ]
   }
  ]
 }
