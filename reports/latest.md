@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-27
 
-更新时间：12-27 17:24（美东）；本次运行：refresh WAS@CLE,CHA@MIA,BKN@NYK,MIL@ORL,UTA@SAC,POR@DET,ATL@SAS
+更新时间：12-27 18:24（美东）；本次运行：refresh POR@DET,ATL@SAS,IND@DEN
 
 ## 赛果对比（2026-12-26）
 
@@ -29,9 +29,9 @@
 | BKN@NYK | 18:00 | 101.5-107.8 | 63.8% | +6.4 / 209.3 | 主-10.5→-10.5 / 214.5→212.5 | 102-111（主胜 74.8%） |
 | MIL@ORL | 18:00 | 107.5-113.5 | 63.8% | +6.0 / 221.0 | 主-7.5→-8.5 / 222.5→222.5 | 108-114（主胜 68.3%） |
 | UTA@SAC | 18:00 | 116.1-111.7 | 39.3% | -4.4 / 227.8 | 主+2.5→+3.5 / 233.5→234.5 | 117-114（主胜 42.0%） |
-| POR@DET | 19:00 | 104.1-110.8 | 64.8% | +6.7 / 214.9 | 主-3.5→-1.5 / 218.5→219.5 | 106-111（主胜 61.9%） |
-| ATL@SAS | 19:00 | 106.9-110.9 | 58.4% | +4.0 / 217.8 | 主-6.5→-3.5 / 218.5→217.5 | 106-112（主胜 68.4%） |
-| IND@DEN | 20:00 | 112.1-114.3 | 55.7% | +2.1 / 226.4 | 主-8.5→-10.5 / 230.5→232.5 | 111-118（主胜 70.7%） |
+| POR@DET | 19:00 | 104.0-110.1 | 63.8% | +6.1 / 214.1 | 主-3.5→-1.5 / 218.5→219.5 | 107-111（主胜 62.4%） |
+| ATL@SAS | 19:00 | 106.8-110.2 | 57.1% | +3.4 / 216.9 | 主-6.5→-5.5 / 218.5→217.5 | 106-112（主胜 67.1%） |
+| IND@DEN | 20:00 | 111.3-112.8 | 53.8% | +1.5 / 224.2 | 主-8.5→-12.5 / 230.5→231.5 | 110-118（主胜 73.3%） |
 | MIN@GSW | 20:30 | 111.7-112.0 | 51.5% | +0.3 / 223.6 | 主+2.5→+1.5 / 223.5→228.5 | 113-110（主胜 43.7%） |
 | PHI@LAC | 21:00 | 112.3-106.7 | 36.0% | -5.6 / 218.9 | 主+8.5→+8.5 / 219.5→220.5 | 113-107（主胜 29.6%） |
 | MEM@LAL | 21:00 | 112.0-113.6 | 52.8% | +1.6 / 225.6 | 主-2.5→-2.5 / 220.5→221.5 | 110-113（主胜 57.0%） |
@@ -44,15 +44,15 @@
 - **BKN@NYK**：让分 主-10.5 → 主-10.5，基本没动；总分 214.5 → 212.5，降 2 分；独赢去水后主胜率 79.3% → 77.8%；模型相对初盘更看好篮网 4.1 分；总分走向和模型一致
 - **MIL@ORL**：让分 主-7.5 → 主-8.5，向魔术移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 222.5，基本没动；独赢去水后主胜率 73.8% → 74.0%；模型相对初盘更看好雄鹿 1.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣
 - **UTA@SAC**：让分 主+2.5 → 主+3.5，向爵士移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 233.5 → 234.5，升 1 分；独赢去水后主胜率 44.5% → 41.9%；模型相对初盘更看好爵士 1.9 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分朝模型的反方向走
-- **POR@DET**：让分 主-3.5 → 主-1.5，向开拓者移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 218.5 → 219.5，升 1 分；独赢去水后主胜率 57.7% → 52.3%；模型相对初盘更看好活塞 3.2 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
-- **ATL@SAS**：让分 主-6.5 → 主-3.5，向老鹰移动 3 分；NBA 官方赔率源同方向移动，两家一致；总分 218.5 → 217.5，降 1 分；独赢去水后主胜率 68.3% → 60.0%；模型相对初盘更看好老鹰 2.5 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
-- **IND@DEN**：让分 主-8.5 → 主-10.5，向掘金移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 230.5 → 232.5，升 2 分；独赢去水后主胜率 76.3% → 77.7%；模型相对初盘更看好步行者 6.4 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
+- **POR@DET**：让分 主-3.5 → 主-1.5，向开拓者移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 218.5 → 219.5，升 1 分；独赢去水后主胜率 57.7% → 52.3%；模型相对初盘更看好活塞 2.6 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走；与上次模拟相比，模型分差变化 -0.6（伤病名单更新）
+- **ATL@SAS**：让分 主-6.5 → 主-5.5，向老鹰移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 218.5 → 217.5，降 1 分；独赢去水后主胜率 68.3% → 63.0%；模型相对初盘更看好老鹰 3.1 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致；与上次模拟相比，模型分差变化 -0.6（伤病名单更新）
+- **IND@DEN**：让分 主-8.5 → 主-12.5，向掘金移动 4 分；NBA 官方赔率源同方向移动，两家一致；总分 230.5 → 231.5，升 1 分；独赢去水后主胜率 76.3% → 80.6%；模型相对初盘更看好步行者 7.0 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走；与上次模拟相比，模型分差变化 -0.6（伤病名单更新）
 - **MIN@GSW**：让分 主+2.5 → 主+1.5，向勇士移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 223.5 → 228.5，升 5 分；独赢去水后主胜率 44.4% → 47.9%；模型相对初盘更看好勇士 2.8 分；让分走向和模型一致：市场后来的资金和信息与模型同向
 - **PHI@LAC**：让分 主+8.5 → 主+8.5，基本没动；总分 219.5 → 220.5，升 1 分；独赢去水后主胜率 24.6% → 25.4%；模型相对初盘更看好快船 2.9 分；总分朝模型的反方向走
 - **MEM@LAL**：让分 主-2.5 → 主-2.5，基本没动；总分 220.5 → 221.5，升 1 分；独赢去水后主胜率 55.5% → 54.5%；模型相对初盘更看好灰熊 0.9 分；总分走向和模型一致
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 57.7%（56/97）；走势与模型反向时，模型那边命中 43.9%（18/41）。样本还小。
 
-伤停：Alex Caruso（Out）、Isaiah Hartenstein（Out）、Shai Gilgeous-Alexander（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Kyshawn George（Out）、Jaylon Tyson（Out）、Coby White（Out）、Naz Reid（Out）、Moussa Diabaté（Out）、Nolan Traore（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Jaime Jaquez Jr.（Out）、Ousmane Dieng（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Jusuf Nurkić（Out）、Josh Green（Out）、Darryn Peterson（Out）、Keegan Murray（Out）、Leaky Black（Out）、Damian Lillard（Out）、Robert Williams III（Out）、John Collins（Out）、Cade Cunningham（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Corey Kispert（Out）、Aaron Wiggins（Out）、De'Aaron Fox（Out）、Jordan McLaughlin（Out）、Keldon Johnson（Out）、Victor Wembanyama（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）
+伤停：Alex Caruso（Out）、Isaiah Hartenstein（Out）、Shai Gilgeous-Alexander（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Kyshawn George（Out）、Jaylon Tyson（Out）、Coby White（Out）、Naz Reid（Out）、Moussa Diabaté（Out）、Nolan Traore（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Jaime Jaquez Jr.（Out）、Ousmane Dieng（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Jusuf Nurkić（Out）、Josh Green（Out）、Darryn Peterson（Out）、Keegan Murray（Out）、Leaky Black（Out）、Damian Lillard（Out）、Robert Williams III（Out）、John Collins（Out）、Cade Cunningham（Out）、Tolu Smith（Out）、CJ McCollum（Out）、Jalen Johnson（Out）、Corey Kispert（Out）、Aaron Wiggins（Out）、De'Aaron Fox（Out）、Jordan McLaughlin（Out）、Keldon Johnson（Out）、Victor Wembanyama（Out）、Pascal Siakam（Out）
 
 ## 账本
 
