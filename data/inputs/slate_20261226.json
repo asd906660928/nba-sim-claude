@@ -142,6 +142,12 @@
   },
   {
    "team": "CHA",
+   "player": "Moussa Diabate",
+   "status": "Out",
+   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
+  },
+  {
+   "team": "CHA",
    "player": "Grayson Allen",
    "status": "Out",
    "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
@@ -154,33 +160,15 @@
   },
   {
    "team": "CHA",
-   "player": "Moussa Diabate",
-   "status": "Out",
-   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
-  },
-  {
-   "team": "CHA",
    "player": "Kon Knueppel",
    "status": "Out",
    "note": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
   },
   {
    "team": "CHI",
-   "player": "Noa Essengue",
-   "status": "Probable",
-   "note": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit."
-  },
-  {
-   "team": "CHI",
    "player": "Patrick Williams",
    "status": "Out",
    "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
-  },
-  {
-   "team": "CHI",
-   "player": "Caleb Wilson",
-   "status": "Probable",
-   "note": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons."
   },
   {
    "team": "CHI",
@@ -300,7 +288,7 @@
    "team": "HOU",
    "player": "Jabari Smith Jr.",
    "status": "Probable",
-   "note": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as pr"
+   "note": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
   },
   {
    "team": "IND",
@@ -478,15 +466,27 @@
   },
   {
    "team": "OKC",
-   "player": "Shai Gilgeous-Alexander",
+   "player": "Isaiah Hartenstein",
    "status": "Out",
-   "note": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and thre"
+   "note": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
    "player": "Jaylin Williams",
    "status": "Out",
-   "note": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today."
+   "note": "Williams (illness) won't play in Sunday's game against the Rockets."
+  },
+  {
+   "team": "OKC",
+   "player": "Alex Caruso",
+   "status": "Out",
+   "note": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
+  },
+  {
+   "team": "OKC",
+   "player": "Shai Gilgeous-Alexander",
+   "status": "Out",
+   "note": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
@@ -571,12 +571,6 @@
    "player": "Ariel Hukporti",
    "status": "Out",
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-  },
-  {
-   "team": "PHX",
-   "player": "Collin Gillespie",
-   "status": "Questionable",
-   "note": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
   },
   {
    "team": "PHX",
@@ -670,12 +664,6 @@
   },
   {
    "team": "TOR",
-   "player": "Jakob Poeltl",
-   "status": "Questionable",
-   "note": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
-  },
-  {
-   "team": "TOR",
    "player": "Trayce Jackson-Davis",
    "status": "Out",
    "note": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
@@ -743,32 +731,8 @@
  ],
  "roster_moves": [],
  "odds": {
-  "TOR@ORL": {
-   "book": "Draft Kings",
-   "open_spread": -3.5,
-   "spread": -4.5,
-   "open_total": 216.5,
-   "total": 215.5,
-   "ml_home_open": -152.0,
-   "ml_home": -178.0,
-   "ml_away_open": 128.0,
-   "ml_away": 150.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -116.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -3.0,
-    "spread": -3.5,
-    "dec_home_open": 1.6,
-    "dec_home": 1.55,
-    "dec_away_open": 2.38,
-    "dec_away": 2.5
-   }
-  },
   "DET@CHI": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 3.5,
    "spread": 4.5,
    "open_total": 227.5,
@@ -776,7 +740,7 @@
    "ml_home_open": 133.0,
    "ml_home": 155.0,
    "ml_away_open": -159.0,
-   "ml_away": -185.0,
+   "ml_away": -186.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -114.0,
    "over_odds": -110.0,
@@ -786,13 +750,13 @@
     "open_spread": 4.5,
     "spread": 5.5,
     "dec_home_open": 2.34,
-    "dec_home": 2.58,
+    "dec_home": 2.54,
     "dec_away_open": 1.62,
-    "dec_away": 1.52
+    "dec_away": 1.54
    }
   },
   "PHX@DAL": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -3.5,
    "spread": -2.5,
    "open_total": 222.5,
@@ -816,27 +780,27 @@
    }
   },
   "MEM@LAC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 220.5,
-   "total": 222.5,
+   "total": 221.5,
    "ml_home_open": 276.0,
    "ml_home": 295.0,
    "ml_away_open": -344.0,
    "ml_away": -372.0,
-   "spread_odds_home": -116.0,
-   "spread_odds_away": -104.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "spread_odds_home": -111.0,
+   "spread_odds_away": -109.0,
+   "over_odds": -114.0,
+   "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
-    "spread": 10.0,
+    "spread": 9.5,
     "dec_home_open": 3.65,
-    "dec_home": 3.85,
+    "dec_home": 4.1,
     "dec_away_open": 1.3,
-    "dec_away": 1.27
+    "dec_away": 1.25
    }
   },
   "POR@WAS": {
@@ -885,6 +849,18 @@
     "dec_home": 1.71,
     "dec_away_open": 2.1,
     "dec_away": 2.18
+   }
+  },
+  "TOR@ORL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -3.0,
+    "spread": -3.5,
+    "dec_home_open": 1.6,
+    "dec_home": 1.55,
+    "dec_away_open": 2.38,
+    "dec_away": 2.5
    }
   }
  }
