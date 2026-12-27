@@ -766,23 +766,23 @@
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 220.5,
-   "total": 222.5,
+   "total": 221.5,
    "ml_home_open": 276.0,
    "ml_home": 311.0,
    "ml_away_open": -344.0,
    "ml_away": -394.0,
    "spread_odds_home": -111.0,
    "spread_odds_away": -109.0,
-   "over_odds": -106.0,
-   "under_odds": -114.0,
+   "over_odds": -115.0,
+   "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
     "spread": 9.5,
     "dec_home_open": 3.65,
-    "dec_home": 4.1,
+    "dec_home": 4.2,
     "dec_away_open": 1.3,
-    "dec_away": 1.25
+    "dec_away": 1.24
    }
   },
   "POR@WAS": {
