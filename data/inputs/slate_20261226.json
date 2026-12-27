@@ -166,15 +166,15 @@
   },
   {
    "team": "CHI",
-   "player": "Patrick Williams",
+   "player": "Jalen Smith",
    "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
+   "note": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
   },
   {
    "team": "CHI",
-   "player": "Jalen Smith",
+   "player": "Patrick Williams",
    "status": "Out",
-   "note": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
+   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
   },
   {
    "team": "CLE",
@@ -191,8 +191,8 @@
   {
    "team": "DAL",
    "player": "Tobi Lawal",
-   "status": "Doubtful",
-   "note": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
+   "status": "Out",
+   "note": "Lawal (ankle) is out for Saturday's game against the Suns."
   },
   {
    "team": "DAL",
@@ -220,9 +220,15 @@
   },
   {
    "team": "DEN",
-   "player": "Rui Hachimura",
+   "player": "Trevon Brazile",
    "status": "Out",
-   "note": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
+   "note": "Brazile (thumb) is out for Sunday's game against the Pacers."
+  },
+  {
+   "team": "DEN",
+   "player": "Rui Hachimura",
+   "status": "Doubtful",
+   "note": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
   },
   {
    "team": "DEN",
@@ -232,15 +238,15 @@
   },
   {
    "team": "DEN",
-   "player": "Trevon Brazile",
-   "status": "Out",
-   "note": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
-  },
-  {
-   "team": "DEN",
    "player": "DeMar DeRozan",
    "status": "Out",
    "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN repor"
+  },
+  {
+   "team": "DET",
+   "player": "John Collins",
+   "status": "Out",
+   "note": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
   },
   {
    "team": "DET",
@@ -264,7 +270,13 @@
    "team": "GS",
    "player": "De'Anthony Melton",
    "status": "Out",
-   "note": "Melton (knee) has been ruled out for Friday's game against Denver."
+   "note": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves."
+  },
+  {
+   "team": "GS",
+   "player": "Stephen Curry",
+   "status": "Probable",
+   "note": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
   },
   {
    "team": "GS",
@@ -334,9 +346,15 @@
   },
   {
    "team": "LAL",
+   "player": "Cameron Carr",
+   "status": "Questionable",
+   "note": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
+  },
+  {
+   "team": "LAL",
    "player": "Luka Doncic",
-   "status": "Out",
-   "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
+   "status": "Doubtful",
+   "note": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
   },
   {
    "team": "MEM",
@@ -412,33 +430,39 @@
   },
   {
    "team": "MIN",
-   "player": "Jonathan Kuminga",
-   "status": "Out",
-   "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
-  },
-  {
-   "team": "MIN",
-   "player": "Jaylen Clark",
-   "status": "Day-To-Day",
-   "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two"
-  },
-  {
-   "team": "MIN",
    "player": "Terrence Shannon Jr.",
    "status": "Out",
-   "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
+   "note": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
   },
   {
    "team": "MIN",
    "player": "Bones Hyland",
-   "status": "Day-To-Day",
-   "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+   "status": "Out",
+   "note": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
+  },
+  {
+   "team": "MIN",
+   "player": "Donte DiVincenzo",
+   "status": "Out",
+   "note": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
+  },
+  {
+   "team": "MIN",
+   "player": "Jonathan Kuminga",
+   "status": "Questionable",
+   "note": "Kuminga (foot) is questionable for Sunday's game against Golden State."
+  },
+  {
+   "team": "MIN",
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "note": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors."
   },
   {
    "team": "MIN",
    "player": "Joan Beringer",
    "status": "Out",
-   "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
+   "note": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
   },
   {
    "team": "MIN",
@@ -520,6 +544,12 @@
   },
   {
    "team": "ORL",
+   "player": "Kevin Porter Jr.",
+   "status": "Out",
+   "note": "Porter (hip) won't return to Saturday's game against Toronto."
+  },
+  {
+   "team": "ORL",
    "player": "Jase Richardson",
    "status": "Out",
    "note": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
@@ -563,8 +593,8 @@
   {
    "team": "PHI",
    "player": "Joel Embiid",
-   "status": "Out",
-   "note": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+   "status": "Questionable",
+   "note": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
   },
   {
    "team": "PHI",
@@ -731,68 +761,20 @@
  ],
  "roster_moves": [],
  "odds": {
-  "DET@CHI": {
-   "book": "DraftKings",
-   "open_spread": 3.5,
-   "spread": 4.5,
-   "open_total": 227.5,
-   "total": 225.5,
-   "ml_home_open": 133.0,
-   "ml_home": 155.0,
-   "ml_away_open": -159.0,
-   "ml_away": -186.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 4.5,
-    "spread": 5.5,
-    "dec_home_open": 2.34,
-    "dec_home": 2.54,
-    "dec_away_open": 1.62,
-    "dec_away": 1.54
-   }
-  },
-  "PHX@DAL": {
-   "book": "DraftKings",
-   "open_spread": -3.5,
-   "spread": -2.5,
-   "open_total": 222.5,
-   "total": 220.5,
-   "ml_home_open": -160.0,
-   "ml_home": -146.0,
-   "ml_away_open": 134.0,
-   "ml_away": 123.0,
-   "spread_odds_home": -113.0,
-   "spread_odds_away": -107.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -4.0,
-    "spread": -3.0,
-    "dec_home_open": 1.58,
-    "dec_home": 1.68,
-    "dec_away_open": 2.42,
-    "dec_away": 2.22
-   }
-  },
   "MEM@LAC": {
    "book": "DraftKings",
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 220.5,
-   "total": 221.5,
+   "total": 222.5,
    "ml_home_open": 276.0,
-   "ml_home": 295.0,
+   "ml_home": 311.0,
    "ml_away_open": -344.0,
-   "ml_away": -372.0,
+   "ml_away": -394.0,
    "spread_odds_home": -111.0,
    "spread_odds_away": -109.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
+   "over_odds": -106.0,
+   "under_odds": -114.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
@@ -861,6 +843,30 @@
     "dec_home": 1.55,
     "dec_away_open": 2.38,
     "dec_away": 2.5
+   }
+  },
+  "DET@CHI": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 4.5,
+    "spread": 5.5,
+    "dec_home_open": 2.34,
+    "dec_home": 2.54,
+    "dec_away_open": 1.62,
+    "dec_away": 1.54
+   }
+  },
+  "PHX@DAL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -4.0,
+    "spread": -3.5,
+    "dec_home_open": 1.58,
+    "dec_home": 1.68,
+    "dec_away_open": 2.42,
+    "dec_away": 2.22
    }
   }
  }
