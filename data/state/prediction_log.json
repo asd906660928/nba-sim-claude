@@ -7591,34 +7591,37 @@
     ],
     "sd_margin": 13.5,
     "model_version": 10,
-    "created_utc": "2026-12-27T15:24:18+00:00",
+    "created_utc": "2026-12-27T18:50:03+00:00",
     "gid": "0022600446",
     "tip_utc": "2026-12-27T20:30:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": -8.5,
-     "spread": -16.5,
+     "spread": -17.5,
      "open_total": 221.5,
-     "total": 220.5,
+     "total": 218.5,
      "p_home_open": 0.7249,
-     "p_home": 0.8856,
-     "spread_odds_home": -111.0,
-     "spread_odds_away": -109.0,
-     "over_odds": -109.0,
-     "under_odds": -111.0
+     "p_home": 0.8932,
+     "spread_odds_home": -106.0,
+     "spread_odds_away": -114.0,
+     "over_odds": -115.0,
+     "under_odds": -105.0
     },
     "movement": {
-     "spread_move": -8.0,
-     "total_move": -1.0,
+     "spread_move": -9.0,
+     "total_move": -3.0,
      "p_home_open": 0.7249,
-     "p_home": 0.8856,
-     "nba_move": -2.0,
+     "p_home": 0.8932,
+     "nba_move": -3.5,
      "books_agree": "same",
      "model_edge_open": 1.1,
      "model_total_edge_open": 0.3,
      "spread_vs_model": "with_model",
-     "total_vs_model": null
+     "total_vs_model": null,
+     "market_shift_since_prev": 1.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-27T15:24:18+00:00"
     },
     "blend": {
      "mean_home": 115.6,
@@ -7628,17 +7631,28 @@
      "p_home": 0.7722,
      "p_cover_open": 0.5447,
      "p_over_open": 0.492,
-     "p_cover_cur": 0.2745,
-     "p_over_cur": 0.5175,
+     "p_cover_cur": 0.2535,
+     "p_over_cur": 0.5645,
      "w_margin": 0.162,
      "w_total": 0.304
     },
     "vs_market": {
      "p_cover_open": 0.5455,
      "p_over_open": 0.4938,
-     "p_cover_cur": 0.2858,
-     "p_over_cur": 0.5178
-    }
+     "p_cover_cur": 0.2597,
+     "p_over_cur": 0.557
+    },
+    "revisions": [
+     {
+      "mean_home": 115.7,
+      "mean_away": 106.1,
+      "p_home": 0.713,
+      "created_utc": "2026-12-27T15:24:18+00:00",
+      "run_type": "main",
+      "spread": -16.5,
+      "total_line": 220.5
+     }
+    ]
    },
    "WAS@CLE": {
     "home": "CLE",
