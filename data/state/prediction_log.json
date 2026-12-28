@@ -8630,7 +8630,7 @@
     "gid": "0022600455",
     "tip_utc": "2026-12-28T01:30:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 2.5,
      "spread": -1.5,
@@ -8696,7 +8696,8 @@
       "spread": -1.5,
       "total_line": 229.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-28T06:03:53+00:00"
    },
    "PHI@LAC": {
     "home": "LAC",
@@ -8744,7 +8745,7 @@
     "gid": "0022600456",
     "tip_utc": "2026-12-28T02:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 8.5,
      "spread": 10.5,
@@ -8810,7 +8811,8 @@
       "spread": 9.5,
       "total_line": 219.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-28T06:03:53+00:00"
    },
    "MEM@LAL": {
     "home": "LAL",
@@ -8858,7 +8860,7 @@
     "gid": "0022600457",
     "tip_utc": "2026-12-28T02:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": -2.5,
      "spread": -1.5,
@@ -8924,7 +8926,8 @@
       "spread": 1.5,
       "total_line": 220.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-28T06:03:53+00:00"
    }
   }
  }
