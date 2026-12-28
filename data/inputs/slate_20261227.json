@@ -264,6 +264,12 @@
   },
   {
    "team": "DEN",
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "note": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports."
+  },
+  {
+   "team": "DEN",
    "player": "Spencer Jones",
    "status": "Out",
    "note": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
@@ -273,12 +279,6 @@
    "player": "Trevon Brazile",
    "status": "Out",
    "note": "Brazile (thumb) is out for Sunday's game against the Pacers."
-  },
-  {
-   "team": "DEN",
-   "player": "Rui Hachimura",
-   "status": "Doubtful",
-   "note": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
   },
   {
    "team": "DEN",
@@ -348,15 +348,9 @@
   },
   {
    "team": "IND",
-   "player": "T.J. McConnell",
-   "status": "Questionable",
-   "note": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
-  },
-  {
-   "team": "IND",
    "player": "Johnny Furphy",
-   "status": "Questionable",
-   "note": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
+   "status": "Out",
+   "note": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
   },
   {
    "team": "IND",
@@ -427,14 +421,20 @@
   {
    "team": "LAL",
    "player": "Cameron Carr",
-   "status": "Questionable",
-   "note": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
+   "status": "Out",
+   "note": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
    "team": "LAL",
    "player": "Luka Doncic",
-   "status": "Doubtful",
-   "note": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
+   "status": "Out",
+   "note": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times"
+  },
+  {
+   "team": "LAL",
+   "player": "Austin Reaves",
+   "status": "Questionable",
+   "note": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
   },
   {
    "team": "MEM",
@@ -570,21 +570,21 @@
   },
   {
    "team": "OKC",
-   "player": "Jaylin Williams",
+   "player": "Shai Gilgeous-Alexander",
    "status": "Out",
-   "note": "Williams (illness) won't play in Sunday's game against the Rockets."
+   "note": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
    "player": "Alex Caruso",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
   },
   {
    "team": "OKC",
-   "player": "Shai Gilgeous-Alexander",
+   "player": "Jaylin Williams",
    "status": "Out",
-   "note": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
+   "note": "Williams (illness) won't play in Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
@@ -841,56 +841,8 @@
  ],
  "roster_moves": [],
  "odds": {
-  "POR@DET": {
-   "book": "Draft Kings",
-   "open_spread": -3.5,
-   "spread": -1.5,
-   "open_total": 218.5,
-   "total": 219.5,
-   "ml_home_open": -151.0,
-   "ml_home": -120.0,
-   "ml_away_open": 127.0,
-   "ml_away": 101.0,
-   "spread_odds_home": -107.0,
-   "spread_odds_away": -113.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -3.0,
-    "spread": -1.5,
-    "dec_home_open": 1.65,
-    "dec_home": 1.83,
-    "dec_away_open": 2.28,
-    "dec_away": 2.0
-   }
-  },
-  "ATL@SAS": {
-   "book": "Draft Kings",
-   "open_spread": -6.5,
-   "spread": -5.5,
-   "open_total": 218.5,
-   "total": 217.5,
-   "ml_home_open": -246.0,
-   "ml_home": -191.0,
-   "ml_away_open": 203.0,
-   "ml_away": 160.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -116.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -5.0,
-    "spread": -4.5,
-    "dec_home_open": 1.42,
-    "dec_home": 1.52,
-    "dec_away_open": 2.95,
-    "dec_away": 2.58
-   }
-  },
   "IND@DEN": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -8.5,
    "spread": -12.5,
    "open_total": 230.5,
@@ -898,9 +850,9 @@
    "ml_home_open": -387.0,
    "ml_home": -521.0,
    "ml_away_open": 306.0,
-   "ml_away": 396.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
+   "ml_away": 395.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -115.0,
    "over_odds": -113.0,
    "under_odds": -107.0,
    "nba": {
@@ -908,29 +860,29 @@
     "open_spread": -8.0,
     "spread": -11.5,
     "dec_home_open": 1.25,
-    "dec_home": 1.18,
+    "dec_home": 1.19,
     "dec_away_open": 4.1,
-    "dec_away": 5.0
+    "dec_away": 4.9
    }
   },
   "MIN@GSW": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 2.5,
-   "spread": 1.5,
+   "spread": -1.5,
    "open_total": 223.5,
    "total": 229.5,
    "ml_home_open": 116.0,
    "ml_home": -108.0,
    "ml_away_open": -138.0,
    "ml_away": -109.0,
-   "spread_odds_home": -119.0,
-   "spread_odds_away": -102.0,
+   "spread_odds_home": 100.0,
+   "spread_odds_away": -120.0,
    "over_odds": -109.0,
    "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": -1.0,
+    "spread": 1.0,
     "dec_home_open": 2.1,
     "dec_home": 1.92,
     "dec_away_open": 1.76,
@@ -938,7 +890,7 @@
    }
   },
   "PHI@LAC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 8.5,
    "spread": 9.5,
    "open_total": 219.5,
@@ -962,27 +914,27 @@
    }
   },
   "MEM@LAL": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -2.5,
-   "spread": -2.5,
+   "spread": 1.5,
    "open_total": 220.5,
-   "total": 222.5,
+   "total": 220.5,
    "ml_home_open": -137.0,
-   "ml_home": -131.0,
+   "ml_home": 100.0,
    "ml_away_open": 116.0,
-   "ml_away": 111.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -118.0,
+   "spread_odds_home": -111.0,
+   "spread_odds_away": -109.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -1.0,
+    "spread": 1.0,
     "dec_home_open": 1.73,
-    "dec_home": 1.79,
+    "dec_home": 2.04,
     "dec_away_open": 2.14,
-    "dec_away": 2.06
+    "dec_away": 1.8
    }
   },
   "OKC@HOU": {
@@ -1055,6 +1007,30 @@
     "dec_home": 2.26,
     "dec_away_open": 1.72,
     "dec_away": 1.66
+   }
+  },
+  "POR@DET": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -3.0,
+    "spread": -1.5,
+    "dec_home_open": 1.65,
+    "dec_home": 1.83,
+    "dec_away_open": 2.28,
+    "dec_away": 2.0
+   }
+  },
+  "ATL@SAS": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -5.0,
+    "spread": -4.5,
+    "dec_home_open": 1.42,
+    "dec_home": 1.52,
+    "dec_away_open": 2.95,
+    "dec_away": 2.58
    }
   }
  }
