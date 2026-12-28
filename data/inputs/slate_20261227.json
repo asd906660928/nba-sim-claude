@@ -324,12 +324,6 @@
   },
   {
    "team": "GS",
-   "player": "Stephen Curry",
-   "status": "Probable",
-   "note": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
-  },
-  {
-   "team": "GS",
    "player": "Moses Moody",
    "status": "Out",
    "note": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during pr"
@@ -385,8 +379,8 @@
   {
    "team": "LAC",
    "player": "Baba Miller",
-   "status": "Questionable",
-   "note": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports."
+   "status": "Out",
+   "note": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
   },
   {
    "team": "LAC",
@@ -431,28 +425,16 @@
    "note": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times"
   },
   {
-   "team": "LAL",
-   "player": "Austin Reaves",
-   "status": "Questionable",
-   "note": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
-  },
-  {
    "team": "MEM",
-   "player": "Scotty Pippen Jr.",
+   "player": "Kris Murray",
    "status": "Questionable",
-   "note": "Pippen (back) is listed as questionable for Sunday's game against the Lakers."
+   "note": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
   },
   {
    "team": "MEM",
    "player": "Quinten Post",
    "status": "Out",
    "note": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-  },
-  {
-   "team": "MEM",
-   "player": "Kris Murray",
-   "status": "Questionable",
-   "note": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
   },
   {
    "team": "MEM",
@@ -525,12 +507,6 @@
    "player": "Donte DiVincenzo",
    "status": "Out",
    "note": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
-  },
-  {
-   "team": "MIN",
-   "player": "Jonathan Kuminga",
-   "status": "Questionable",
-   "note": "Kuminga (foot) is questionable for Sunday's game against Golden State."
   },
   {
    "team": "MIN",
@@ -660,15 +636,15 @@
   },
   {
    "team": "PHI",
-   "player": "LeBron James",
-   "status": "Out",
-   "note": "James (back) has been ruled out for Sunday's game against the Clippers."
+   "player": "Joel Embiid",
+   "status": "Questionable",
+   "note": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
   },
   {
    "team": "PHI",
-   "player": "Joel Embiid",
-   "status": "Questionable",
-   "note": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
+   "player": "LeBron James",
+   "status": "Out",
+   "note": "James (back) has been ruled out for Sunday's game against the Clippers."
   },
   {
    "team": "PHI",
@@ -798,6 +774,12 @@
   },
   {
    "team": "UTAH",
+   "player": "Josh Okogie",
+   "status": "Day-To-Day",
+   "note": "Okogie will not return to Sunday's game against the Kings due to a back injury."
+  },
+  {
+   "team": "UTAH",
    "player": "Jusuf Nurkic",
    "status": "Out",
    "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
@@ -813,6 +795,12 @@
    "player": "Darryn Peterson",
    "status": "Out",
    "note": "Peterson (adductor) will be re-evaluated in one week."
+  },
+  {
+   "team": "WSH",
+   "player": "Will Riley",
+   "status": "Day-To-Day",
+   "note": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
   },
   {
    "team": "WSH",
@@ -841,100 +829,76 @@
  ],
  "roster_moves": [],
  "odds": {
-  "IND@DEN": {
-   "book": "DraftKings",
-   "open_spread": -8.5,
-   "spread": -12.5,
-   "open_total": 230.5,
-   "total": 231.5,
-   "ml_home_open": -387.0,
-   "ml_home": -521.0,
-   "ml_away_open": 306.0,
-   "ml_away": 395.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -8.0,
-    "spread": -11.5,
-    "dec_home_open": 1.25,
-    "dec_home": 1.19,
-    "dec_away_open": 4.1,
-    "dec_away": 4.9
-   }
-  },
   "MIN@GSW": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 2.5,
    "spread": -1.5,
    "open_total": 223.5,
    "total": 229.5,
    "ml_home_open": 116.0,
-   "ml_home": -108.0,
+   "ml_home": -109.0,
    "ml_away_open": -138.0,
-   "ml_away": -109.0,
+   "ml_away": -108.0,
    "spread_odds_home": 100.0,
-   "spread_odds_away": -120.0,
-   "over_odds": -109.0,
+   "spread_odds_away": -121.0,
+   "over_odds": -110.0,
    "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": 1.0,
+    "spread": -1.0,
     "dec_home_open": 2.1,
-    "dec_home": 1.92,
+    "dec_home": 1.87,
     "dec_away_open": 1.76,
-    "dec_away": 1.91
+    "dec_away": 1.96
    }
   },
   "PHI@LAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 8.5,
-   "spread": 9.5,
+   "spread": 10.5,
    "open_total": 219.5,
-   "total": 219.5,
+   "total": 220.5,
    "ml_home_open": 291.0,
-   "ml_home": 304.0,
+   "ml_home": 359.0,
    "ml_away_open": -366.0,
-   "ml_away": -384.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "ml_away": -465.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -114.0,
+   "over_odds": -109.0,
+   "under_odds": -111.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 8.5,
-    "spread": 9.5,
+    "spread": 10.5,
     "dec_home_open": 3.9,
-    "dec_home": 4.0,
+    "dec_home": 4.55,
     "dec_away_open": 1.27,
-    "dec_away": 1.26
+    "dec_away": 1.21
    }
   },
   "MEM@LAL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -2.5,
-   "spread": 1.5,
+   "spread": -1.5,
    "open_total": 220.5,
-   "total": 220.5,
+   "total": 223.5,
    "ml_home_open": -137.0,
-   "ml_home": 100.0,
+   "ml_home": -124.0,
    "ml_away_open": 116.0,
-   "ml_away": -118.0,
-   "spread_odds_home": -111.0,
-   "spread_odds_away": -109.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "ml_away": 105.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": 1.0,
+    "spread": -1.0,
     "dec_home_open": 1.73,
-    "dec_home": 2.04,
+    "dec_home": 1.8,
     "dec_away_open": 2.14,
-    "dec_away": 1.8
+    "dec_away": 2.04
    }
   },
   "OKC@HOU": {
@@ -1031,6 +995,18 @@
     "dec_home": 1.52,
     "dec_away_open": 2.95,
     "dec_away": 2.58
+   }
+  },
+  "IND@DEN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -8.0,
+    "spread": -11.5,
+    "dec_home_open": 1.25,
+    "dec_home": 1.19,
+    "dec_away_open": 4.1,
+    "dec_away": 4.9
    }
   }
  }
