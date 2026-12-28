@@ -50,33 +50,33 @@
  "injuries": [
   {
    "team": "ATL",
-   "player": "Corey Kispert",
+   "player": "Jalen Johnson",
    "status": "Out",
-   "note": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+   "note": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
+  },
+  {
+   "team": "ATL",
+   "player": "Corey Kispert",
+   "status": "Questionable",
+   "note": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
+  },
+  {
+   "team": "ATL",
+   "player": "CJ McCollum",
+   "status": "Questionable",
+   "note": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
+  },
+  {
+   "team": "ATL",
+   "player": "Mouhamed Gueye",
+   "status": "Out",
+   "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday."
   },
   {
    "team": "ATL",
    "player": "Aaron Wiggins",
    "status": "Out",
    "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Loc"
-  },
-  {
-   "team": "ATL",
-   "player": "Mouhamed Gueye",
-   "status": "Out",
-   "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
-  },
-  {
-   "team": "ATL",
-   "player": "CJ McCollum",
-   "status": "Out",
-   "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in app"
-  },
-  {
-   "team": "ATL",
-   "player": "Jalen Johnson",
-   "status": "Out",
-   "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' off"
   },
   {
    "team": "ATL",
@@ -98,21 +98,21 @@
   },
   {
    "team": "CHA",
+   "player": "Moussa Diabate",
+   "status": "Probable",
+   "note": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
+  },
+  {
+   "team": "CHA",
    "player": "Coby White",
-   "status": "Day-To-Day",
-   "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+   "status": "Out",
+   "note": "White (groin) won't play Tuesday against the Magic."
   },
   {
    "team": "CHA",
    "player": "Naz Reid",
-   "status": "Out",
-   "note": "Reid (knee) has been ruled out for Sunday's game against the Heat."
-  },
-  {
-   "team": "CHA",
-   "player": "Moussa Diabate",
-   "status": "Out",
-   "note": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
+   "status": "Probable",
+   "note": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
   },
   {
    "team": "CHA",
@@ -122,9 +122,9 @@
   },
   {
    "team": "CHI",
-   "player": "Patrick Williams",
-   "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
+   "player": "Nic Claxton",
+   "status": "Questionable",
+   "note": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks."
   },
   {
    "team": "CHI",
@@ -146,21 +146,27 @@
   },
   {
    "team": "DAL",
-   "player": "Dereck Lively II",
+   "player": "Tobi Lawal",
    "status": "Out",
-   "note": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
+   "note": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
   },
   {
    "team": "DAL",
-   "player": "Tobi Lawal",
-   "status": "Day-To-Day",
-   "note": "Lawal (ankle) is out for Saturday's game against the Suns."
+   "player": "P.J. Washington",
+   "status": "Out",
+   "note": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat."
   },
   {
    "team": "DAL",
    "player": "Kyrie Irving",
    "status": "Out",
-   "note": "Irving (knee) has been ruled out for Saturday's game against the Suns."
+   "note": "Irving (left knee injury management) is out for Tuesday's game against the Heat."
+  },
+  {
+   "team": "DAL",
+   "player": "Dereck Lively II",
+   "status": "Out",
+   "note": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
   },
   {
    "team": "DAL",
@@ -169,34 +175,22 @@
    "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
   },
   {
-   "team": "DAL",
-   "player": "P.J. Washington",
-   "status": "Out",
-   "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
-  },
-  {
    "team": "DEN",
-   "player": "Rui Hachimura",
+   "player": "Trevon Brazile",
    "status": "Out",
-   "note": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports."
+   "note": "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
   },
   {
    "team": "DEN",
    "player": "Spencer Jones",
    "status": "Out",
-   "note": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
+   "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
   },
   {
    "team": "DEN",
-   "player": "Trevon Brazile",
-   "status": "Out",
-   "note": "Brazile (thumb) is out for Sunday's game against the Pacers."
-  },
-  {
-   "team": "DEN",
-   "player": "DeMar DeRozan",
-   "status": "Out",
-   "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN repor"
+   "player": "Rui Hachimura",
+   "status": "Doubtful",
+   "note": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
   },
   {
    "team": "DET",
@@ -206,15 +200,15 @@
   },
   {
    "team": "DET",
-   "player": "Taurean Prince",
-   "status": "Out",
-   "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
-  },
-  {
-   "team": "DET",
    "player": "John Collins",
    "status": "Out",
    "note": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+  },
+  {
+   "team": "DET",
+   "player": "Taurean Prince",
+   "status": "Out",
+   "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
   },
   {
    "team": "DET",
@@ -272,21 +266,15 @@
   },
   {
    "team": "IND",
-   "player": "Johnny Furphy",
-   "status": "Out",
-   "note": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
-  },
-  {
-   "team": "IND",
-   "player": "Aaron Nesmith",
-   "status": "Out",
-   "note": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
+   "player": "Jarace Walker",
+   "status": "Questionable",
+   "note": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
   },
   {
    "team": "IND",
    "player": "Pascal Siakam",
-   "status": "Out",
-   "note": "Siakam (personal) has been ruled out for Sunday's game at Denver."
+   "status": "Questionable",
+   "note": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
   },
   {
    "team": "IND",
@@ -308,27 +296,21 @@
   },
   {
    "team": "LAC",
-   "player": "Baba Miller",
-   "status": "Out",
-   "note": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
-  },
-  {
-   "team": "LAC",
    "player": "Isaiah Jackson",
-   "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
+   "status": "Questionable",
+   "note": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
   },
   {
    "team": "LAC",
-   "player": "Brandon Ingram",
-   "status": "Out",
-   "note": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
+   "player": "Baba Miller",
+   "status": "Questionable",
+   "note": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
   },
   {
    "team": "LAC",
    "player": "Darius Garland",
-   "status": "Out",
-   "note": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
+   "status": "Questionable",
+   "note": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
   },
   {
    "team": "LAC",
@@ -345,7 +327,7 @@
   {
    "team": "LAL",
    "player": "Cameron Carr",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
@@ -357,7 +339,7 @@
   {
    "team": "MEM",
    "player": "Kris Murray",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray (back) is out for Sunday's game against the Lakers."
   },
   {
@@ -398,21 +380,15 @@
   },
   {
    "team": "MIL",
-   "player": "Kyle Kuzma",
-   "status": "Out",
-   "note": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
-  },
-  {
-   "team": "MIL",
-   "player": "Ousmane Dieng",
-   "status": "Out",
-   "note": "Dieng (finger) won't play in Sunday's game against the Magic."
-  },
-  {
-   "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "status": "Out",
-   "note": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
+   "note": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
+  },
+  {
+   "team": "MIL",
+   "player": "Kyle Kuzma",
+   "status": "Out",
+   "note": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
   },
   {
    "team": "MIL",
@@ -423,44 +399,44 @@
   {
    "team": "MIN",
    "player": "Jonathan Kuminga",
-   "status": "Day-To-Day",
-   "note": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
-  },
-  {
-   "team": "MIN",
-   "player": "Terrence Shannon Jr.",
    "status": "Out",
-   "note": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
-  },
-  {
-   "team": "MIN",
-   "player": "Bones Hyland",
-   "status": "Out",
-   "note": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
-  },
-  {
-   "team": "MIN",
-   "player": "Donte DiVincenzo",
-   "status": "Out",
-   "note": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
-  },
-  {
-   "team": "MIN",
-   "player": "Jaylen Clark",
-   "status": "Out",
-   "note": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors."
+   "note": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
   },
   {
    "team": "MIN",
    "player": "Joan Beringer",
    "status": "Out",
-   "note": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
+   "note": "Beringer (knee) has been ruled out for Monday's game at Denver."
+  },
+  {
+   "team": "MIN",
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "note": "Clark (hamstring) has been ruled out for Monday's game at Denver."
+  },
+  {
+   "team": "MIN",
+   "player": "Terrence Shannon Jr.",
+   "status": "Out",
+   "note": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
+  },
+  {
+   "team": "MIN",
+   "player": "Bones Hyland",
+   "status": "Out",
+   "note": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets."
   },
   {
    "team": "MIN",
    "player": "Anthony Edwards",
    "status": "Out",
    "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "NY",
+   "player": "Tyler Nickel",
+   "status": "Day-To-Day",
+   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 "
   },
   {
    "team": "NY",
@@ -530,21 +506,27 @@
   },
   {
    "team": "ORL",
-   "player": "Jase Richardson",
+   "player": "Jonathan Isaac",
    "status": "Out",
-   "note": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
+   "note": "Isaac (knee) is out for Tuesday's game against Charlotte."
+  },
+  {
+   "team": "ORL",
+   "player": "Paolo Banchero",
+   "status": "Out",
+   "note": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
+  },
+  {
+   "team": "ORL",
+   "player": "Jase Richardson",
+   "status": "Questionable",
+   "note": "Richardson (concussion) is questionable for Tuesday's game against the Hornets."
   },
   {
    "team": "ORL",
    "player": "Franz Wagner",
    "status": "Out",
    "note": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip R"
-  },
-  {
-   "team": "ORL",
-   "player": "Paolo Banchero",
-   "status": "Out",
-   "note": "Banchero (ankle) has been ruled out for Monday's game against the Kings."
   },
   {
    "team": "ORL",
@@ -557,12 +539,6 @@
    "player": "Noah Penda",
    "status": "Out",
    "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland."
-  },
-  {
-   "team": "ORL",
-   "player": "Jonathan Isaac",
-   "status": "Out",
-   "note": "Isaac (knee) won't play Wednesday versus the Cavs."
   },
   {
    "team": "ORL",
@@ -602,15 +578,15 @@
   },
   {
    "team": "POR",
-   "player": "Donovan Clingan",
-   "status": "Day-To-Day",
-   "note": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
-  },
-  {
-   "team": "POR",
    "player": "Robert Williams III",
    "status": "Out",
    "note": "Williams (rest) has been ruled out for Sunday's game against Detroit."
+  },
+  {
+   "team": "POR",
+   "player": "Donovan Clingan",
+   "status": "Day-To-Day",
+   "note": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
   },
   {
    "team": "POR",
@@ -651,14 +627,14 @@
   {
    "team": "SA",
    "player": "Jordan McLaughlin",
-   "status": "Out",
-   "note": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
+   "status": "Questionable",
+   "note": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
   },
   {
    "team": "SA",
    "player": "Victor Wembanyama",
-   "status": "Out",
-   "note": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+   "status": "Questionable",
+   "note": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
   },
   {
    "team": "SA",
@@ -686,6 +662,18 @@
   },
   {
    "team": "TOR",
+   "player": "Scottie Barnes",
+   "status": "Out",
+   "note": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-eval"
+  },
+  {
+   "team": "TOR",
+   "player": "Nate Bittle",
+   "status": "Probable",
+   "note": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans."
+  },
+  {
+   "team": "TOR",
    "player": "Jamison Battle",
    "status": "Questionable",
    "note": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official si"
@@ -698,27 +686,21 @@
   },
   {
    "team": "TOR",
-   "player": "Scottie Barnes",
-   "status": "Out",
-   "note": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site repor"
-  },
-  {
-   "team": "TOR",
    "player": "Kawhi Leonard",
    "status": "Out",
    "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swel"
   },
   {
    "team": "UTAH",
-   "player": "Josh Okogie",
-   "status": "Day-To-Day",
-   "note": "Okogie will not return to Sunday's game against the Kings due to a back injury."
-  },
-  {
-   "team": "UTAH",
    "player": "Jusuf Nurkic",
    "status": "Out",
    "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+  },
+  {
+   "team": "UTAH",
+   "player": "Josh Okogie",
+   "status": "Day-To-Day",
+   "note": "Okogie will not return to Sunday's game against the Kings due to a back injury."
   },
   {
    "team": "UTAH",
@@ -734,6 +716,12 @@
   },
   {
    "team": "WSH",
+   "player": "Kyshawn George",
+   "status": "Out",
+   "note": "George (groin) has been ruled out for Sunday's game at Cleveland."
+  },
+  {
+   "team": "WSH",
    "player": "Will Riley",
    "status": "Day-To-Day",
    "note": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
@@ -743,12 +731,6 @@
    "player": "Tristan Vukcevic",
    "status": "Out",
    "note": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-  },
-  {
-   "team": "WSH",
-   "player": "Kyshawn George",
-   "status": "Out",
-   "note": "George (groin) has been ruled out for Sunday's game at Cleveland."
   },
   {
    "team": "WSH",
@@ -772,45 +754,45 @@
    "open_total": 223.5,
    "total": 223.5,
    "ml_home_open": -236.0,
-   "ml_home": -184.0,
+   "ml_home": -179.0,
    "ml_away_open": 195.0,
-   "ml_away": 155.0,
-   "spread_odds_home": -110.0,
-   "spread_odds_away": -110.0,
-   "over_odds": -111.0,
-   "under_odds": -109.0,
+   "ml_away": 150.0,
+   "spread_odds_home": -104.0,
+   "spread_odds_away": -116.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -6.5,
-    "spread": -4.5,
+    "spread": -3.5,
     "dec_home_open": 1.45,
-    "dec_home": 1.55,
+    "dec_home": 1.56,
     "dec_away_open": 2.82,
-    "dec_away": 2.5
+    "dec_away": 2.48
    }
   },
   "CLE@BOS": {
    "book": "Draft Kings",
    "open_spread": -10.5,
-   "spread": -10.5,
+   "spread": -9.5,
    "open_total": 222.5,
    "total": 221.5,
    "ml_home_open": -416.0,
    "ml_home": -405.0,
    "ml_away_open": 326.0,
    "ml_away": 319.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "spread_odds_home": -114.0,
+   "spread_odds_away": -106.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -10.5,
-    "spread": -9.5,
+    "spread": -10.5,
     "dec_home_open": 1.23,
-    "dec_home": 1.24,
+    "dec_home": 1.25,
     "dec_away_open": 4.3,
-    "dec_away": 4.2
+    "dec_away": 4.1
    }
   },
   "GSW@PHX": {
@@ -830,7 +812,7 @@
    "nba": {
     "book": "Caliente",
     "open_spread": -9.5,
-    "spread": -9.5,
+    "spread": -8.5,
     "dec_home_open": 1.3,
     "dec_home": 1.27,
     "dec_away_open": 3.65,
@@ -840,25 +822,25 @@
   "MIN@DEN": {
    "book": "Draft Kings",
    "open_spread": -5.5,
-   "spread": -5.5,
+   "spread": -6.5,
    "open_total": 230.5,
-   "total": 231.5,
+   "total": 230.5,
    "ml_home_open": -203.0,
-   "ml_home": -216.0,
+   "ml_home": -228.0,
    "ml_away_open": 169.0,
-   "ml_away": 180.0,
+   "ml_away": 189.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -5.0,
-    "spread": -5.5,
+    "spread": -6.0,
     "dec_home_open": 1.51,
-    "dec_home": 1.45,
+    "dec_home": 1.43,
     "dec_away_open": 2.62,
-    "dec_away": 2.8
+    "dec_away": 2.9
    }
   }
  }
