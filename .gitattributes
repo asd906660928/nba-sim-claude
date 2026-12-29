@@ -1,0 +1,2 @@
+# Append-only benchmark lines: merged row by row (scripts/merge_lines_hist.py, registered in scripts/commit_state.sh).
+data/raw/lines_hist.csv merge=lines-hist
