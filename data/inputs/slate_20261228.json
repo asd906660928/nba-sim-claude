@@ -176,6 +176,12 @@
   },
   {
    "team": "DEN",
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "note": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+  },
+  {
+   "team": "DEN",
    "player": "Trevon Brazile",
    "status": "Out",
    "note": "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
@@ -185,12 +191,6 @@
    "player": "Spencer Jones",
    "status": "Out",
    "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
-  },
-  {
-   "team": "DEN",
-   "player": "Rui Hachimura",
-   "status": "Doubtful",
-   "note": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
   },
   {
    "team": "DET",
@@ -326,15 +326,15 @@
   },
   {
    "team": "LAL",
-   "player": "Cameron Carr",
-   "status": "Out",
-   "note": "Carr (hip) is out for Tuesday's game against the Rockets."
+   "player": "Luka Doncic",
+   "status": "Questionable",
+   "note": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets."
   },
   {
    "team": "LAL",
-   "player": "Luka Doncic",
+   "player": "Cameron Carr",
    "status": "Out",
-   "note": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times"
+   "note": "Carr (hip) is out for Tuesday's game against the Rockets."
   },
   {
    "team": "MEM",
@@ -530,9 +530,15 @@
   },
   {
    "team": "PHI",
+   "player": "Joel Embiid",
+   "status": "Questionable",
+   "note": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
+  },
+  {
+   "team": "PHI",
    "player": "LeBron James",
-   "status": "Out",
-   "note": "James (back) has been ruled out for Sunday's game against the Clippers."
+   "status": "Questionable",
+   "note": "James (back) is listed as questionable for Tuesday's game against the Kings."
   },
   {
    "team": "PHI",
@@ -560,21 +566,15 @@
   },
   {
    "team": "POR",
-   "player": "Robert Williams III",
-   "status": "Out",
-   "note": "Williams (rest) has been ruled out for Sunday's game against Detroit."
-  },
-  {
-   "team": "POR",
    "player": "Donovan Clingan",
-   "status": "Day-To-Day",
-   "note": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
+   "status": "Questionable",
+   "note": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
   },
   {
    "team": "POR",
    "player": "Damian Lillard",
-   "status": "Out",
-   "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same c"
+   "status": "Questionable",
+   "note": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
   },
   {
    "team": "POR",
@@ -717,30 +717,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "GSW@PHX": {
-   "book": "DraftKings",
-   "open_spread": -8.5,
-   "spread": -8.5,
-   "open_total": 218.5,
-   "total": 219.5,
-   "ml_home_open": -365.0,
-   "ml_home": -345.0,
-   "ml_away_open": 291.0,
-   "ml_away": 277.0,
-   "spread_odds_home": -117.0,
-   "spread_odds_away": -104.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -9.5,
-    "spread": -9.0,
-    "dec_home_open": 1.3,
-    "dec_home": 1.29,
-    "dec_away_open": 3.65,
-    "dec_away": 3.7
-   }
-  },
   "MIN@DEN": {
    "book": "DraftKings",
    "open_spread": -5.5,
@@ -753,16 +729,16 @@
    "ml_away": 206.0,
    "spread_odds_home": -113.0,
    "spread_odds_away": -107.0,
-   "over_odds": -106.0,
-   "under_odds": -114.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -5.0,
     "spread": -6.5,
     "dec_home_open": 1.51,
-    "dec_home": 1.41,
+    "dec_home": 1.39,
     "dec_away_open": 2.62,
-    "dec_away": 2.98
+    "dec_away": 3.05
    }
   },
   "NOP@TOR": {
@@ -787,6 +763,18 @@
     "dec_home": 1.26,
     "dec_away_open": 4.3,
     "dec_away": 4.0
+   }
+  },
+  "GSW@PHX": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -9.5,
+    "spread": -8.5,
+    "dec_home_open": 1.3,
+    "dec_home": 1.3,
+    "dec_away_open": 3.65,
+    "dec_away": 3.65
    }
   }
  }
