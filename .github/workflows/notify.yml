@@ -1,0 +1,42 @@
+# Send a Telegram message by hand: a connection test, or yesterday's review / today's simulation again.
+# The daily pushes themselves are sent by the `auto` workflow (notify.py). Needs the repository secrets
+# TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Sends only; it records nothing and commits nothing.
+name: notify
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "test = 连通测试；review = 复盘；sim = 当天模拟"
+        type: choice
+        options: [test, review, sim]
+        default: test
+      date:
+        description: "日期 YYYY-MM-DD（留空 = review 取昨天、sim 取今天，美东）"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - name: Send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KIND: ${{ inputs.kind }}
+          DATE: ${{ inputs.date }}
+        run: |
+          args=(notify --kind "$KIND")
+          [ -n "$DATE" ] && args+=(--date "$DATE")
+          python run.py "${args[@]}"

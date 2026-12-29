@@ -587,6 +587,11 @@ def cmd_fetch(args):
     fetch_data.build_inputs(args.date, log=log)
 
 
+def cmd_notify(args):
+    import notify
+    notify.cmd_notify(args)
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -607,6 +612,8 @@ def main():
     a = sp.add_parser("pit-backtest"); a.add_argument("--start"); a.add_argument("--end")
     a.add_argument("--nsim", type=int, default=1500); a.add_argument("--recal-every", type=int, default=7)
     a = sp.add_parser("report"); a.add_argument("--date", required=True)
+    a = sp.add_parser("notify"); a.add_argument("--kind", choices=["test", "review", "sim"], default="test")
+    a.add_argument("--date")
     a = sp.add_parser("private-ledger"); a.add_argument("--bets", required=True); a.add_argument("--ledger", required=True)
     a = sp.add_parser("bet"); a.add_argument("action", choices=["add", "remove", "list", "settle"])
     a.add_argument("--date"); a.add_argument("--game", help="AWAY@HOME"); a.add_argument("--market", default="spread")
@@ -618,7 +625,7 @@ def main():
     {"init": cmd_init, "predict": cmd_predict, "results": cmd_results, "export": cmd_export, "fetch": cmd_fetch,
      "split": cmd_split, "manifest": cmd_manifest, "market-backtest": cmd_market_backtest, "bet": cmd_bet,
      "auto": cmd_auto, "pit-sync": cmd_pit_sync, "pit-backtest": cmd_pit_backtest, "report": cmd_report,
-     "private-ledger": cmd_private_ledger}[args.cmd](args)
+     "private-ledger": cmd_private_ledger, "notify": cmd_notify}[args.cmd](args)
 
 
 if __name__ == "__main__":
