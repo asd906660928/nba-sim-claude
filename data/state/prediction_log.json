@@ -9318,7 +9318,7 @@
     ],
     "sd_margin": 13.6,
     "model_version": 11,
-    "created_utc": "2026-12-29T02:24:08+00:00",
+    "created_utc": "2026-12-29T03:23:54+00:00",
     "gid": "0022600461",
     "tip_utc": "2026-12-29T03:30:00Z",
     "run_type": "refresh",
@@ -9346,9 +9346,9 @@
      "model_total_edge_open": -8.5,
      "spread_vs_model": "against_model",
      "total_vs_model": null,
-     "market_shift_since_prev": 1.0,
-     "model_shift_since_prev": -0.7,
-     "prev_utc": "2026-12-28T15:24:30+00:00"
+     "market_shift_since_prev": 0.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-29T02:24:08+00:00"
     },
     "blend": {
      "mean_home": 116.1,
@@ -9378,6 +9378,15 @@
       "run_type": "main",
       "spread": -5.5,
       "total_line": 231.5
+     },
+     {
+      "mean_home": 112.0,
+      "mean_away": 110.0,
+      "p_home": 0.5685,
+      "created_utc": "2026-12-29T02:24:08+00:00",
+      "run_type": "refresh",
+      "spread": -6.5,
+      "total_line": 230.5
      }
     ]
    }
