@@ -607,6 +607,1202 @@
     "Eric Dalen",
     "Chelisa Painter"
    ]
+  },
+  {
+   "gid": "0022600400",
+   "date": "2026-12-20",
+   "home": "BKN",
+   "away": "WAS",
+   "hpts": 105,
+   "apts": 102,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 16,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 19,
+   "refs": [
+    "Karl Lane",
+    "Brian Forte",
+    "Dannica Baroody"
+   ]
+  },
+  {
+   "gid": "0022600401",
+   "date": "2026-12-20",
+   "home": "TOR",
+   "away": "HOU",
+   "hpts": 108,
+   "apts": 106,
+   "hposs": 102,
+   "aposs": 100,
+   "hfta": 25,
+   "afta": 19,
+   "hpf": 20,
+   "apf": 24,
+   "refs": [
+    "Tony Brothers",
+    "Jonathan Sterling",
+    "Brandon Adair"
+   ]
+  },
+  {
+   "gid": "0022600402",
+   "date": "2026-12-20",
+   "home": "MEM",
+   "away": "PHX",
+   "hpts": 96,
+   "apts": 105,
+   "hposs": 98,
+   "aposs": 94,
+   "hfta": 16,
+   "afta": 19,
+   "hpf": 18,
+   "apf": 16,
+   "refs": [
+    "James Williams",
+    "Robert Hussey",
+    "Simone Jelks"
+   ]
+  },
+  {
+   "gid": "0022600403",
+   "date": "2026-12-20",
+   "home": "CLE",
+   "away": "UTA",
+   "hpts": 119,
+   "apts": 115,
+   "hposs": 100,
+   "aposs": 101,
+   "hfta": 30,
+   "afta": 26,
+   "hpf": 21,
+   "apf": 22,
+   "refs": [
+    "Ben Taylor",
+    "Dedric Taylor",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600404",
+   "date": "2026-12-20",
+   "home": "MIA",
+   "away": "SAC",
+   "hpts": 119,
+   "apts": 107,
+   "hposs": 104,
+   "aposs": 102,
+   "hfta": 37,
+   "afta": 15,
+   "hpf": 11,
+   "apf": 27,
+   "refs": [
+    "Bill Kennedy",
+    "Ray Acosta",
+    "Suyash Mehta"
+   ]
+  },
+  {
+   "gid": "0022600405",
+   "date": "2026-12-20",
+   "home": "ATL",
+   "away": "OKC",
+   "hpts": 110,
+   "apts": 120,
+   "hposs": 100,
+   "aposs": 95,
+   "hfta": 16,
+   "afta": 28,
+   "hpf": 28,
+   "apf": 18,
+   "refs": [
+    "Scott Foster",
+    "CJ Washington",
+    "Nate Cearley"
+   ]
+  },
+  {
+   "gid": "0022600406",
+   "date": "2026-12-20",
+   "home": "NOP",
+   "away": "SAS",
+   "hpts": 96,
+   "apts": 109,
+   "hposs": 101,
+   "aposs": 102,
+   "hfta": 24,
+   "afta": 27,
+   "hpf": 22,
+   "apf": 18,
+   "refs": [
+    "Nick Buchert",
+    "Natalie Sago",
+    "Phenizee Ransom"
+   ]
+  },
+  {
+   "gid": "0022600407",
+   "date": "2026-12-20",
+   "home": "BOS",
+   "away": "DET",
+   "hpts": 118,
+   "apts": 115,
+   "hposs": 102,
+   "aposs": 103,
+   "hfta": 24,
+   "afta": 20,
+   "hpf": 18,
+   "apf": 23,
+   "refs": [
+    "Sean Wright",
+    "Mousa Dagher",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600408",
+   "date": "2026-12-20",
+   "home": "MIL",
+   "away": "GSW",
+   "hpts": 101,
+   "apts": 116,
+   "hposs": 100,
+   "aposs": 102,
+   "hfta": 17,
+   "afta": 27,
+   "hpf": 21,
+   "apf": 16,
+   "refs": [
+    "Courtney Kirkland",
+    "Ashley Moyer-Gleich",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600409",
+   "date": "2026-12-20",
+   "home": "LAC",
+   "away": "IND",
+   "hpts": 124,
+   "apts": 132,
+   "hposs": 100,
+   "aposs": 99,
+   "hfta": 17,
+   "afta": 25,
+   "hpf": 19,
+   "apf": 15,
+   "refs": [
+    "Tre Maddox",
+    "John Butler",
+    "J.T. Orr"
+   ]
+  },
+  {
+   "gid": "0022600410",
+   "date": "2026-12-21",
+   "home": "CHA",
+   "away": "PHI",
+   "hpts": 107,
+   "apts": 96,
+   "hposs": 96,
+   "aposs": 90,
+   "hfta": 17,
+   "afta": 26,
+   "hpf": 23,
+   "apf": 21,
+   "refs": [
+    "Scott Foster",
+    "Jonathan Sterling",
+    "Nate Cearley"
+   ]
+  },
+  {
+   "gid": "0022600411",
+   "date": "2026-12-21",
+   "home": "CLE",
+   "away": "NYK",
+   "hpts": 107,
+   "apts": 100,
+   "hposs": 95,
+   "aposs": 95,
+   "hfta": 15,
+   "afta": 15,
+   "hpf": 11,
+   "apf": 16,
+   "refs": [
+    "Marc Davis",
+    "Mousa Dagher",
+    "Biniam Maru"
+   ]
+  },
+  {
+   "gid": "0022600412",
+   "date": "2026-12-21",
+   "home": "ORL",
+   "away": "SAC",
+   "hpts": 136,
+   "apts": 103,
+   "hposs": 104,
+   "aposs": 106,
+   "hfta": 39,
+   "afta": 28,
+   "hpf": 20,
+   "apf": 24,
+   "refs": [
+    "Mitchell Ervin",
+    "Nick Buchert",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600413",
+   "date": "2026-12-21",
+   "home": "BKN",
+   "away": "POR",
+   "hpts": 112,
+   "apts": 95,
+   "hposs": 104,
+   "aposs": 104,
+   "hfta": 32,
+   "afta": 25,
+   "hpf": 25,
+   "apf": 23,
+   "refs": [
+    "Mark Lindsay",
+    "Nate Green",
+    "JD Ralls"
+   ]
+  },
+  {
+   "gid": "0022600414",
+   "date": "2026-12-21",
+   "home": "MIA",
+   "away": "CHI",
+   "hpts": 128,
+   "apts": 122,
+   "hposs": 108,
+   "aposs": 109,
+   "hfta": 39,
+   "afta": 26,
+   "hpf": 20,
+   "apf": 30,
+   "refs": [
+    "Curtis Blair",
+    "Che Flores",
+    "Phenizee Ransom"
+   ]
+  },
+  {
+   "gid": "0022600415",
+   "date": "2026-12-21",
+   "home": "MIN",
+   "away": "PHX",
+   "hpts": 113,
+   "apts": 119,
+   "hposs": 99,
+   "aposs": 102,
+   "hfta": 30,
+   "afta": 36,
+   "hpf": 28,
+   "apf": 25,
+   "refs": [
+    "Josh Tiven",
+    "Eric Dalen",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600416",
+   "date": "2026-12-21",
+   "home": "NOP",
+   "away": "MEM",
+   "hpts": 90,
+   "apts": 102,
+   "hposs": 106,
+   "aposs": 102,
+   "hfta": 16,
+   "afta": 19,
+   "hpf": 20,
+   "apf": 18,
+   "refs": [
+    "James Capers",
+    "Sean Corbin",
+    "Brandon Schwab"
+   ]
+  },
+  {
+   "gid": "0022600417",
+   "date": "2026-12-21",
+   "home": "SAS",
+   "away": "MIL",
+   "hpts": 118,
+   "apts": 103,
+   "hposs": 100,
+   "aposs": 99,
+   "hfta": 19,
+   "afta": 19,
+   "hpf": 17,
+   "apf": 16,
+   "refs": [
+    "Ed Malloy",
+    "Brent Barnaky",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600418",
+   "date": "2026-12-21",
+   "home": "LAL",
+   "away": "IND",
+   "hpts": 109,
+   "apts": 108,
+   "hposs": 98,
+   "aposs": 98,
+   "hfta": 24,
+   "afta": 23,
+   "hpf": 20,
+   "apf": 20,
+   "refs": [
+    "Kevin Cutler",
+    "Jason Goldenberg",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "gid": "0022600419",
+   "date": "2026-12-21",
+   "home": "LAC",
+   "away": "DEN",
+   "hpts": 88,
+   "apts": 126,
+   "hposs": 107,
+   "aposs": 104,
+   "hfta": 23,
+   "afta": 26,
+   "hpf": 24,
+   "apf": 21,
+   "refs": [
+    "JB DeRosa",
+    "Jacyn Goble",
+    "Rodney Mott"
+   ]
+  },
+  {
+   "gid": "0022600420",
+   "date": "2026-12-22",
+   "home": "WAS",
+   "away": "TOR",
+   "hpts": 109,
+   "apts": 102,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 24,
+   "afta": 24,
+   "hpf": 23,
+   "apf": 20,
+   "refs": [
+    "Bill Kennedy",
+    "CJ Washington",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600421",
+   "date": "2026-12-22",
+   "home": "OKC",
+   "away": "DET",
+   "hpts": 117,
+   "apts": 127,
+   "hposs": 95,
+   "aposs": 93,
+   "hfta": 21,
+   "afta": 16,
+   "hpf": 16,
+   "apf": 18,
+   "refs": [
+    "James Williams",
+    "Natalie Sago",
+    "Klajdi Mulla"
+   ]
+  },
+  {
+   "gid": "0022600422",
+   "date": "2026-12-22",
+   "home": "GSW",
+   "away": "DAL",
+   "hpts": 118,
+   "apts": 128,
+   "hposs": 99,
+   "aposs": 97,
+   "hfta": 16,
+   "afta": 22,
+   "hpf": 19,
+   "apf": 12,
+   "refs": [
+    "JB DeRosa",
+    "John Butler",
+    "J.T. Orr"
+   ]
+  },
+  {
+   "gid": "0022600423",
+   "date": "2026-12-23",
+   "home": "ATL",
+   "away": "DET",
+   "hpts": 129,
+   "apts": 102,
+   "hposs": 97,
+   "aposs": 100,
+   "hfta": 34,
+   "afta": 21,
+   "hpf": 20,
+   "apf": 22,
+   "refs": [
+    "Nick Buchert",
+    "Phenizee Ransom",
+    "Brandon Schwab"
+   ]
+  },
+  {
+   "gid": "0022600424",
+   "date": "2026-12-23",
+   "home": "ORL",
+   "away": "CHA",
+   "hpts": 114,
+   "apts": 129,
+   "hposs": 94,
+   "aposs": 94,
+   "hfta": 30,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 21,
+   "refs": [
+    "Brent Barnaky",
+    "Eric Lewis",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600425",
+   "date": "2026-12-23",
+   "home": "WAS",
+   "away": "CLE",
+   "hpts": 112,
+   "apts": 125,
+   "hposs": 100,
+   "aposs": 98,
+   "hfta": 21,
+   "afta": 30,
+   "hpf": 20,
+   "apf": 18,
+   "refs": [
+    "Scott Foster",
+    "Marat Kogut",
+    "Gina Catanzariti"
+   ]
+  },
+  {
+   "gid": "0022600426",
+   "date": "2026-12-23",
+   "home": "BOS",
+   "away": "POR",
+   "hpts": 107,
+   "apts": 104,
+   "hposs": 110,
+   "aposs": 111,
+   "hfta": 23,
+   "afta": 18,
+   "hpf": 19,
+   "apf": 24,
+   "refs": [
+    "Marc Davis",
+    "Che Flores",
+    "Pat O'Connell"
+   ]
+  },
+  {
+   "gid": "0022600427",
+   "date": "2026-12-23",
+   "home": "BKN",
+   "away": "SAS",
+   "hpts": 90,
+   "apts": 94,
+   "hposs": 95,
+   "aposs": 91,
+   "hfta": 20,
+   "afta": 39,
+   "hpf": 33,
+   "apf": 22,
+   "refs": [
+    "Mitchell Ervin",
+    "Ray Acosta",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600428",
+   "date": "2026-12-23",
+   "home": "MIA",
+   "away": "CHI",
+   "hpts": 110,
+   "apts": 143,
+   "hposs": 104,
+   "aposs": 106,
+   "hfta": 23,
+   "afta": 25,
+   "hpf": 20,
+   "apf": 22,
+   "refs": [
+    "James Capers",
+    "Karl Lane",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600429",
+   "date": "2026-12-23",
+   "home": "NYK",
+   "away": "UTA",
+   "hpts": 114,
+   "apts": 127,
+   "hposs": 98,
+   "aposs": 102,
+   "hfta": 20,
+   "afta": 30,
+   "hpf": 25,
+   "apf": 21,
+   "refs": [
+    "Brian Forte",
+    "Nate Green",
+    "JD Ralls"
+   ]
+  },
+  {
+   "gid": "0022600430",
+   "date": "2026-12-23",
+   "home": "PHI",
+   "away": "HOU",
+   "hpts": 97,
+   "apts": 124,
+   "hposs": 98,
+   "aposs": 102,
+   "hfta": 21,
+   "afta": 31,
+   "hpf": 25,
+   "apf": 15,
+   "refs": [
+    "Josh Tiven",
+    "Eric Dalen",
+    "Sha'Rae Mitchell"
+   ]
+  },
+  {
+   "gid": "0022600431",
+   "date": "2026-12-23",
+   "home": "MEM",
+   "away": "TOR",
+   "hpts": 141,
+   "apts": 104,
+   "hposs": 98,
+   "aposs": 97,
+   "hfta": 30,
+   "afta": 26,
+   "hpf": 29,
+   "apf": 26,
+   "refs": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Brent Haskill"
+   ]
+  },
+  {
+   "gid": "0022600432",
+   "date": "2026-12-23",
+   "home": "MIL",
+   "away": "MIN",
+   "hpts": 96,
+   "apts": 104,
+   "hposs": 99,
+   "aposs": 100,
+   "hfta": 17,
+   "afta": 28,
+   "hpf": 22,
+   "apf": 17,
+   "refs": [
+    "Ben Taylor",
+    "Andy Nagy",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600433",
+   "date": "2026-12-23",
+   "home": "NOP",
+   "away": "OKC",
+   "hpts": 98,
+   "apts": 108,
+   "hposs": 94,
+   "aposs": 94,
+   "hfta": 16,
+   "afta": 12,
+   "hpf": 15,
+   "apf": 19,
+   "refs": [
+    "Curtis Blair",
+    "Mark Lindsay",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600434",
+   "date": "2026-12-23",
+   "home": "PHX",
+   "away": "IND",
+   "hpts": 82,
+   "apts": 111,
+   "hposs": 96,
+   "aposs": 97,
+   "hfta": 20,
+   "afta": 21,
+   "hpf": 19,
+   "apf": 14,
+   "refs": [
+    "Tony Brothers",
+    "Ed Malloy",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600435",
+   "date": "2026-12-23",
+   "home": "LAL",
+   "away": "DEN",
+   "hpts": 110,
+   "apts": 132,
+   "hposs": 104,
+   "aposs": 104,
+   "hfta": 26,
+   "afta": 18,
+   "hpf": 23,
+   "apf": 25,
+   "refs": [
+    "Justin Van Duyne",
+    "Tre Maddox",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "gid": "0022600436",
+   "date": "2026-12-23",
+   "home": "SAC",
+   "away": "DAL",
+   "hpts": 111,
+   "apts": 117,
+   "hposs": 101,
+   "aposs": 99,
+   "hfta": 16,
+   "afta": 38,
+   "hpf": 30,
+   "apf": 19,
+   "refs": [
+    "Jacyn Goble",
+    "Jason Goldenberg",
+    "Rodney Mott"
+   ]
+  },
+  {
+   "gid": "0022600437",
+   "date": "2026-12-23",
+   "home": "LAC",
+   "away": "GSW",
+   "hpts": 114,
+   "apts": 109,
+   "hposs": 101,
+   "aposs": 102,
+   "hfta": 21,
+   "afta": 24,
+   "hpf": 21,
+   "apf": 20,
+   "refs": [
+    "Kevin Cutler",
+    "Robert Hussey",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "gid": "0022600010",
+   "date": "2026-12-25",
+   "home": "NYK",
+   "away": "SAS",
+   "hpts": 91,
+   "apts": 93,
+   "hposs": 96,
+   "aposs": 100,
+   "hfta": 17,
+   "afta": 33,
+   "hpf": 30,
+   "apf": 19,
+   "refs": [
+    "James Capers",
+    "Karl Lane",
+    "Sha'Rae Mitchell"
+   ]
+  },
+  {
+   "gid": "0022600011",
+   "date": "2026-12-25",
+   "home": "BOS",
+   "away": "MIA",
+   "hpts": 131,
+   "apts": 85,
+   "hposs": 103,
+   "aposs": 102,
+   "hfta": 17,
+   "afta": 22,
+   "hpf": 15,
+   "apf": 14,
+   "refs": [
+    "Josh Tiven",
+    "Marat Kogut",
+    "Nate Green"
+   ]
+  },
+  {
+   "gid": "0022600012",
+   "date": "2026-12-25",
+   "home": "LAL",
+   "away": "PHI",
+   "hpts": 104,
+   "apts": 126,
+   "hposs": 98,
+   "aposs": 101,
+   "hfta": 30,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 19,
+   "refs": [
+    "Tony Brothers",
+    "Natalie Sago",
+    "Robert Hussey"
+   ]
+  },
+  {
+   "gid": "0022600013",
+   "date": "2026-12-25",
+   "home": "MIN",
+   "away": "OKC",
+   "hpts": 107,
+   "apts": 114,
+   "hposs": 100,
+   "aposs": 101,
+   "hfta": 18,
+   "afta": 21,
+   "hpf": 17,
+   "apf": 15,
+   "refs": [
+    "Marc Davis",
+    "Ray Acosta",
+    "John Butler"
+   ]
+  },
+  {
+   "gid": "0022600014",
+   "date": "2026-12-25",
+   "home": "GSW",
+   "away": "DEN",
+   "hpts": 108,
+   "apts": 116,
+   "hposs": 102,
+   "aposs": 97,
+   "hfta": 24,
+   "afta": 24,
+   "hpf": 18,
+   "apf": 20,
+   "refs": [
+    "Sean Wright",
+    "Ed Malloy",
+    "Jason Goldenberg"
+   ]
+  },
+  {
+   "gid": "0022600438",
+   "date": "2026-12-26",
+   "home": "WAS",
+   "away": "POR",
+   "hpts": 123,
+   "apts": 113,
+   "hposs": 108,
+   "aposs": 112,
+   "hfta": 31,
+   "afta": 24,
+   "hpf": 23,
+   "apf": 23,
+   "refs": [
+    "Mitchell Ervin",
+    "Eric Dalen",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600439",
+   "date": "2026-12-26",
+   "home": "ATL",
+   "away": "CHA",
+   "hpts": 107,
+   "apts": 111,
+   "hposs": 95,
+   "aposs": 94,
+   "hfta": 10,
+   "afta": 17,
+   "hpf": 18,
+   "apf": 13,
+   "refs": [
+    "Curtis Blair",
+    "Gediminas Petraitis",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600440",
+   "date": "2026-12-26",
+   "home": "UTA",
+   "away": "IND",
+   "hpts": 114,
+   "apts": 118,
+   "hposs": 103,
+   "aposs": 101,
+   "hfta": 20,
+   "afta": 34,
+   "hpf": 23,
+   "apf": 21,
+   "refs": [
+    "Tyler Ford",
+    "Brandon Schwab",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "gid": "0022600441",
+   "date": "2026-12-26",
+   "home": "BKN",
+   "away": "NOP",
+   "hpts": 113,
+   "apts": 110,
+   "hposs": 96,
+   "aposs": 96,
+   "hfta": 33,
+   "afta": 42,
+   "hpf": 28,
+   "apf": 27,
+   "refs": [
+    "Nick Buchert",
+    "Marat Kogut",
+    "Biniam Maru"
+   ]
+  },
+  {
+   "gid": "0022600442",
+   "date": "2026-12-26",
+   "home": "ORL",
+   "away": "TOR",
+   "hpts": 94,
+   "apts": 84,
+   "hposs": 101,
+   "aposs": 100,
+   "hfta": 20,
+   "afta": 17,
+   "hpf": 19,
+   "apf": 16,
+   "refs": [
+    "Justin Van Duyne",
+    "Andy Nagy",
+    "J.T. Orr"
+   ]
+  },
+  {
+   "gid": "0022600443",
+   "date": "2026-12-26",
+   "home": "CHI",
+   "away": "DET",
+   "hpts": 106,
+   "apts": 115,
+   "hposs": 96,
+   "aposs": 99,
+   "hfta": 34,
+   "afta": 25,
+   "hpf": 21,
+   "apf": 30,
+   "refs": [
+    "Mark Lindsay",
+    "Eric Lewis",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600444",
+   "date": "2026-12-26",
+   "home": "DAL",
+   "away": "PHX",
+   "hpts": 117,
+   "apts": 109,
+   "hposs": 93,
+   "aposs": 90,
+   "hfta": 31,
+   "afta": 16,
+   "hpf": 15,
+   "apf": 27,
+   "refs": [
+    "Ben Taylor",
+    "Jonathan Sterling",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600445",
+   "date": "2026-12-26",
+   "home": "LAC",
+   "away": "MEM",
+   "hpts": 100,
+   "apts": 122,
+   "hposs": 100,
+   "aposs": 107,
+   "hfta": 41,
+   "afta": 29,
+   "hpf": 23,
+   "apf": 28,
+   "refs": [
+    "Bill Kennedy",
+    "Ashley Moyer-Gleich",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "gid": "0022600446",
+   "date": "2026-12-27",
+   "home": "HOU",
+   "away": "OKC",
+   "hpts": 102,
+   "apts": 119,
+   "hposs": 96,
+   "aposs": 102,
+   "hfta": 38,
+   "afta": 22,
+   "hpf": 24,
+   "apf": 27,
+   "refs": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "gid": "0022600447",
+   "date": "2026-12-27",
+   "home": "CLE",
+   "away": "WAS",
+   "hpts": 123,
+   "apts": 104,
+   "hposs": 102,
+   "aposs": 106,
+   "hfta": 22,
+   "afta": 9,
+   "hpf": 13,
+   "apf": 22,
+   "refs": [
+    "Brent Barnaky",
+    "Sean Corbin",
+    "Simone Jelks"
+   ]
+  },
+  {
+   "gid": "0022600448",
+   "date": "2026-12-27",
+   "home": "MIA",
+   "away": "CHA",
+   "hpts": 123,
+   "apts": 129,
+   "hposs": 93,
+   "aposs": 96,
+   "hfta": 30,
+   "afta": 32,
+   "hpf": 26,
+   "apf": 19,
+   "refs": [
+    "Justin Van Duyne",
+    "Andy Nagy",
+    "J.T. Orr"
+   ]
+  },
+  {
+   "gid": "0022600449",
+   "date": "2026-12-27",
+   "home": "NYK",
+   "away": "BKN",
+   "hpts": 115,
+   "apts": 106,
+   "hposs": 94,
+   "aposs": 100,
+   "hfta": 20,
+   "afta": 21,
+   "hpf": 22,
+   "apf": 24,
+   "refs": [
+    "Curtis Blair",
+    "John Butler",
+    "Tyler Ricks"
+   ]
+  },
+  {
+   "gid": "0022600450",
+   "date": "2026-12-27",
+   "home": "ORL",
+   "away": "MIL",
+   "hpts": 113,
+   "apts": 92,
+   "hposs": 93,
+   "aposs": 96,
+   "hfta": 21,
+   "afta": 26,
+   "hpf": 17,
+   "apf": 23,
+   "refs": [
+    "Jacyn Goble",
+    "Sha'Rae Mitchell",
+    "Dannica Baroody"
+   ]
+  },
+  {
+   "gid": "0022600451",
+   "date": "2026-12-27",
+   "home": "SAC",
+   "away": "UTA",
+   "hpts": 117,
+   "apts": 122,
+   "hposs": 97,
+   "aposs": 98,
+   "hfta": 29,
+   "afta": 19,
+   "hpf": 23,
+   "apf": 17,
+   "refs": [
+    "Ed Malloy",
+    "Tre Maddox",
+    "Nate Cearley"
+   ]
+  },
+  {
+   "gid": "0022600452",
+   "date": "2026-12-27",
+   "home": "DET",
+   "away": "POR",
+   "hpts": 104,
+   "apts": 97,
+   "hposs": 100,
+   "aposs": 105,
+   "hfta": 26,
+   "afta": 29,
+   "hpf": 24,
+   "apf": 21,
+   "refs": [
+    "JB DeRosa",
+    "Ray Acosta",
+    "Suyash Mehta"
+   ]
+  },
+  {
+   "gid": "0022600453",
+   "date": "2026-12-27",
+   "home": "SAS",
+   "away": "ATL",
+   "hpts": 132,
+   "apts": 96,
+   "hposs": 99,
+   "aposs": 97,
+   "hfta": 24,
+   "afta": 27,
+   "hpf": 18,
+   "apf": 18,
+   "refs": [
+    "Scott Foster",
+    "Jonathan Sterling",
+    "Brandon Adair"
+   ]
+  },
+  {
+   "gid": "0022600454",
+   "date": "2026-12-27",
+   "home": "DEN",
+   "away": "IND",
+   "hpts": 125,
+   "apts": 102,
+   "hposs": 102,
+   "aposs": 99,
+   "hfta": 27,
+   "afta": 18,
+   "hpf": 20,
+   "apf": 19,
+   "refs": [
+    "Kevin Cutler",
+    "Robert Hussey"
+   ]
+  },
+  {
+   "gid": "0022600455",
+   "date": "2026-12-27",
+   "home": "GSW",
+   "away": "MIN",
+   "hpts": 105,
+   "apts": 104,
+   "hposs": 102,
+   "aposs": 105,
+   "hfta": 20,
+   "afta": 19,
+   "hpf": 16,
+   "apf": 17,
+   "refs": [
+    "James Williams",
+    "Natalie Sago",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600456",
+   "date": "2026-12-27",
+   "home": "LAC",
+   "away": "PHI",
+   "hpts": 117,
+   "apts": 119,
+   "hposs": 103,
+   "aposs": 101,
+   "hfta": 24,
+   "afta": 15,
+   "hpf": 18,
+   "apf": 21,
+   "refs": [
+    "Brian Forte",
+    "Jason Goldenberg",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "gid": "0022600457",
+   "date": "2026-12-27",
+   "home": "LAL",
+   "away": "MEM",
+   "hpts": 110,
+   "apts": 98,
+   "hposs": 95,
+   "aposs": 95,
+   "hfta": 24,
+   "afta": 28,
+   "hpf": 24,
+   "apf": 20,
+   "refs": [
+    "Sean Wright",
+    "Mousa Dagher",
+    "John Conley"
+   ]
   }
  ]
 }
