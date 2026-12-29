@@ -38,12 +38,18 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Plan
         id: plan
+        env:   # only whether they are set matters here: it decides if a Telegram push is due
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python run.py auto --plan
       - name: Restore dashboard data
         if: steps.plan.outputs.idle != 'true'
         run: bash scripts/restore_dashboard.sh
       - name: Run due steps
         if: steps.plan.outputs.idle != 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python run.py auto
       - name: Commit state
         if: steps.plan.outputs.idle != 'true'

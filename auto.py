@@ -9,6 +9,8 @@ every 30 minutes and this module decides, from the US-Eastern clock and each gam
   refresh   a game tips off within the next 100 minutes and it has not   -> refresh injuries + lines, re-predict that game
             been refreshed in the last 35 minutes                           (two runs normally land 60-90 and 20-40 min
                                                                             before tip; a late runner still lands in time)
+  notify    Telegram configured and yesterday's review or today's        -> send it (notify.py), after the steps above
+            simulation (first tip within 100 minutes) not sent yet
 
 Every step is idempotent; predictions are locked at tip-off, so a late run can never touch a game already under way.
 `python run.py auto --plan` prints the plan without doing anything (used by the workflow to skip idle runs early).
@@ -99,7 +101,9 @@ def plan(now_utc=None, sched_games=None, results_status=None, log=print):
             continue
         out["refresh"].append(key)
     out["games_today"] = len(games)
-    out["idle"] = not (out["postgame"] or out["main"] or out["refresh"])
+    import notify as NT
+    out["notify"] = NT.due(now_utc, upcoming_tips=[tp for _, tp in upcoming])
+    out["idle"] = not (out["postgame"] or out["main"] or out["refresh"] or out["notify"])
     return out
 
 
@@ -136,7 +140,8 @@ def execute(p, nsim=4000, log=print):
     if did:
         R.cmd_export(Namespace())
         RP.write_daily(t, did, log)
-    return did
+    import notify as NT                 # last, so the messages carry this run's results and refreshed predictions
+    return did + NT.send_due(log=log)
 
 
 def cmd_auto(args):
