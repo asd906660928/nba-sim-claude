@@ -1803,6 +1803,82 @@
     "Mousa Dagher",
     "John Conley"
    ]
+  },
+  {
+   "gid": "0022600458",
+   "date": "2026-12-28",
+   "home": "TOR",
+   "away": "NOP",
+   "hpts": 108,
+   "apts": 95,
+   "hposs": 103,
+   "aposs": 96,
+   "hfta": 25,
+   "afta": 21,
+   "hpf": 23,
+   "apf": 26,
+   "refs": [
+    "James Capers",
+    "John Butler",
+    "Eric Lewis"
+   ]
+  },
+  {
+   "gid": "0022600459",
+   "date": "2026-12-28",
+   "home": "BOS",
+   "away": "CLE",
+   "hpts": 134,
+   "apts": 120,
+   "hposs": 105,
+   "aposs": 101,
+   "hfta": 29,
+   "afta": 33,
+   "hpf": 18,
+   "apf": 21,
+   "refs": [
+    "Mitchell Ervin",
+    "Karl Lane",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600460",
+   "date": "2026-12-28",
+   "home": "PHX",
+   "away": "GSW",
+   "hpts": 110,
+   "apts": 107,
+   "hposs": 101,
+   "aposs": 99,
+   "hfta": 18,
+   "afta": 24,
+   "hpf": 20,
+   "apf": 15,
+   "refs": [
+    "Tyler Ford",
+    "Ashley Moyer-Gleich",
+    "John Conley"
+   ]
+  },
+  {
+   "gid": "0022600461",
+   "date": "2026-12-28",
+   "home": "DEN",
+   "away": "MIN",
+   "hpts": 101,
+   "apts": 113,
+   "hposs": 104,
+   "aposs": 108,
+   "hfta": 18,
+   "afta": 18,
+   "hpf": 14,
+   "apf": 16,
+   "refs": [
+    "Nick Buchert",
+    "Nate Green",
+    "Brandon Adair"
+   ]
   }
  ]
 }
