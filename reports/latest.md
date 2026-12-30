@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-29
 
-更新时间：12-29 19:24（美东）；本次运行：refresh MIA@DAL,SAS@MEM,MIL@OKC
+更新时间：12-29 20:24（美东）；本次运行：refresh BKN@POR,PHI@SAC
 
 ## 赛果对比（2026-12-28）
 
@@ -25,8 +25,8 @@
 | MIA@DAL | 20:00 | 113.3-118.3 | 62.2% | +5.0 / 231.6 | 主+1.5→+2.5 / 230.5→230.5 | 116-115（主胜 48.1%） |
 | SAS@MEM | 20:00 | 108.8-104.6 | 39.1% | -4.3 / 213.4 | 主+5.5→+6.5 / 217.5→217.5 | 112-106（主胜 32.3%） |
 | MIL@OKC | 20:00 | 105.8-116.7 | 76.7% | +10.9 / 222.4 | 主-12.5→-12.5 / 224.5→226.5 | 106-118（主胜 83.2%） |
-| BKN@POR | 22:00 | 107.8-112.9 | 62.4% | +5.0 / 220.7 | 主-6.5→-8.5 / 222.5→221.5 | 108-114（主胜 66.4%） |
-| PHI@SAC | 22:00 | 113.9-107.6 | 34.0% | -6.3 / 221.5 | 主+8.5→+9.5 / 226.5→228.5 | 116-108（主胜 26.9%） |
+| BKN@POR | 22:00 | 107.1-113.9 | 66.5% | +6.7 / 221.0 | 主-6.5→-9.5 / 222.5→223.5 | 108-114（主胜 68.0%） |
+| PHI@SAC | 22:00 | 114.7-108.2 | 32.8% | -6.5 / 222.9 | 主+8.5→+8.5 / 226.5→226.5 | 116-108（主胜 27.5%） |
 | HOU@LAL | 22:30 | 115.2-113.3 | 44.4% | -1.8 / 228.5 | 主+1.5→+3.5 / 225.5→226.5 | 114-112（主胜 42.2%） |
 
 ## 盘口走势
@@ -37,12 +37,12 @@
 - **MIA@DAL**：让分 主+1.5 → 主+2.5，向热火移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 230.5 → 230.5，基本没动；独赢去水后主胜率 50.9% → 45.7%；模型相对初盘更看好独行侠 6.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣
 - **SAS@MEM**：让分 主+5.5 → 主+6.5，向马刺移动 1 分；总分 217.5 → 217.5，基本没动；独赢去水后主胜率 36.3% → 31.5%；模型相对初盘更看好灰熊 1.2 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；与上次模拟相比，模型分差变化 -2.7（伤病名单更新）
 - **MIL@OKC**：让分 主-12.5 → 主-12.5，基本没动；总分 224.5 → 226.5，升 2 分；独赢去水后主胜率 82.5% → 83.1%；模型相对初盘更看好雄鹿 1.6 分；总分朝模型的反方向走
-- **BKN@POR**：让分 主-6.5 → 主-8.5，向开拓者移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 221.5，降 1 分；独赢去水后主胜率 67.8% → 73.5%；模型相对初盘更看好篮网 1.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
-- **PHI@SAC**：让分 主+8.5 → 主+9.5，向76人移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 226.5 → 228.5，升 2 分；独赢去水后主胜率 26.2% → 23.3%；模型相对初盘更看好国王 2.2 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
+- **BKN@POR**：让分 主-6.5 → 主-9.5，向开拓者移动 3 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 223.5，升 1 分；独赢去水后主胜率 67.8% → 75.2%；模型和初盘的分差判断基本一致；总分朝模型的反方向走；与上次模拟相比，模型分差变化 +1.7（伤病名单更新）
+- **PHI@SAC**：让分 主+8.5 → 主+8.5，基本没动；总分 226.5 → 226.5，基本没动；独赢去水后主胜率 26.2% → 24.9%；模型相对初盘更看好国王 2.0 分
 - **HOU@LAL**：让分 主+1.5 → 主+3.5，向火箭移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 225.5 → 226.5，升 1 分；独赢去水后主胜率 46.6% → 42.9%；模型和初盘的分差判断基本一致；总分走向和模型一致
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 54.1%（60/111）；走势与模型反向时，模型那边命中 47.9%（23/48）。样本还小。
 
-伤停：Jalen Smith（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Coby White（Out）、Darius Garland（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Kyrie Irving（Out）、P.J. Washington（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Ty Jerome（Out）、Kris Murray（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Nolan Traore（Out）、Keegan Murray（Out）、Leaky Black（Out）
+伤停：Jalen Smith（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Coby White（Out）、Darius Garland（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Kyrie Irving（Out）、P.J. Washington（Out）、De'Aaron Fox（Out）、Keldon Johnson（Out）、Ty Jerome（Out）、Kris Murray（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Nolan Traore（Out）、Jaylen Brown（Out）、Keegan Murray（Out）、Leaky Black（Out）
 
 ## 账本
 
