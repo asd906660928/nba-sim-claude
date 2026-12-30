@@ -1879,6 +1879,177 @@
     "Nate Green",
     "Brandon Adair"
    ]
+  },
+  {
+   "gid": "0022600462",
+   "date": "2026-12-29",
+   "home": "ATL",
+   "away": "CHI",
+   "hpts": 112,
+   "apts": 111,
+   "hposs": 109,
+   "aposs": 113,
+   "hfta": 23,
+   "afta": 18,
+   "hpf": 20,
+   "apf": 22,
+   "refs": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Matt Kallio"
+   ]
+  },
+  {
+   "gid": "0022600463",
+   "date": "2026-12-29",
+   "home": "CHA",
+   "away": "ORL",
+   "hpts": 102,
+   "apts": 79,
+   "hposs": 93,
+   "aposs": 92,
+   "hfta": 15,
+   "afta": 25,
+   "hpf": 21,
+   "apf": 22,
+   "refs": [
+    "Marc Davis",
+    "Eric Dalen",
+    "Bianiam Maru"
+   ]
+  },
+  {
+   "gid": "0022600464",
+   "date": "2026-12-29",
+   "home": "IND",
+   "away": "LAC",
+   "hpts": 120,
+   "apts": 118,
+   "hposs": 97,
+   "aposs": 102,
+   "hfta": 20,
+   "afta": 22,
+   "hpf": 20,
+   "apf": 19,
+   "refs": [
+    "Curtis Blair",
+    "Sean Corbin",
+    "Evan Scott"
+   ]
+  },
+  {
+   "gid": "0022600465",
+   "date": "2026-12-29",
+   "home": "DAL",
+   "away": "MIA",
+   "hpts": 115,
+   "apts": 99,
+   "hposs": 99,
+   "aposs": 95,
+   "hfta": 27,
+   "afta": 22,
+   "hpf": 23,
+   "apf": 26,
+   "refs": [
+    "Sean Wright",
+    "Sha'Rae Mitchell",
+    "Dannica Baroody"
+   ]
+  },
+  {
+   "gid": "0022600466",
+   "date": "2026-12-29",
+   "home": "MEM",
+   "away": "SAS",
+   "hpts": 104,
+   "apts": 123,
+   "hposs": 93,
+   "aposs": 96,
+   "hfta": 35,
+   "afta": 23,
+   "hpf": 18,
+   "apf": 23,
+   "refs": [
+    "JB DeRosa",
+    "Andy Nagy",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "gid": "0022600467",
+   "date": "2026-12-29",
+   "home": "OKC",
+   "away": "MIL",
+   "hpts": 116,
+   "apts": 104,
+   "hposs": 95,
+   "aposs": 93,
+   "hfta": 22,
+   "afta": 19,
+   "hpf": 14,
+   "apf": 23,
+   "refs": [
+    "Justin Van Duyne",
+    "Kevin Cutler",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600468",
+   "date": "2026-12-29",
+   "home": "POR",
+   "away": "BKN",
+   "hpts": 132,
+   "apts": 118,
+   "hposs": 98,
+   "aposs": 101,
+   "hfta": 20,
+   "afta": 21,
+   "hpf": 25,
+   "apf": 17,
+   "refs": [
+    "Ed Malloy",
+    "Bill Kennedy",
+    "Jenna Reneau"
+   ]
+  },
+  {
+   "gid": "0022600469",
+   "date": "2026-12-29",
+   "home": "SAC",
+   "away": "PHI",
+   "hpts": 85,
+   "apts": 128,
+   "hposs": 111,
+   "aposs": 105,
+   "hfta": 18,
+   "afta": 28,
+   "hpf": 17,
+   "apf": 16,
+   "refs": [
+    "James Williams",
+    "Che Flores",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "gid": "0022600470",
+   "date": "2026-12-29",
+   "home": "LAL",
+   "away": "HOU",
+   "hpts": 131,
+   "apts": 113,
+   "hposs": 100,
+   "aposs": 100,
+   "hfta": 25,
+   "afta": 26,
+   "hpf": 23,
+   "apf": 25,
+   "refs": [
+    "Tyler Ford",
+    "Brian Forte",
+    "Jenna Schroeder"
+   ]
   }
  ]
 }

@@ -10359,7 +10359,7 @@
     "gid": "0022600470",
     "tip_utc": "2026-12-30T03:30:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 1.5,
      "spread": 1.5,
@@ -10425,7 +10425,8 @@
       "spread": 2.5,
       "total_line": 224.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-30T11:24:16+00:00"
    }
   }
  }
