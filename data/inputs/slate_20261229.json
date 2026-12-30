@@ -262,8 +262,8 @@
   {
    "team": "GS",
    "player": "Anthony Davis",
-   "status": "Day-To-Day",
-   "note": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unp"
+   "status": "Out",
+   "note": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
   },
   {
    "team": "GS",
@@ -351,15 +351,15 @@
   },
   {
    "team": "MEM",
-   "player": "Quinten Post",
+   "player": "Kris Murray",
    "status": "Out",
-   "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
+   "note": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
   },
   {
    "team": "MEM",
-   "player": "Kris Murray",
-   "status": "Questionable",
-   "note": "Murray (back) is questionable for Tuesday's game versus the Spurs."
+   "player": "Quinten Post",
+   "status": "Out",
+   "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
   },
   {
    "team": "MEM",
@@ -633,18 +633,6 @@
   },
   {
    "team": "SA",
-   "player": "Jordan McLaughlin",
-   "status": "Questionable",
-   "note": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
-  },
-  {
-   "team": "SA",
-   "player": "Victor Wembanyama",
-   "status": "Questionable",
-   "note": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
-  },
-  {
-   "team": "SA",
    "player": "Maliq Brown",
    "status": "Day-To-Day",
    "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102"
@@ -701,13 +689,7 @@
    "team": "UTAH",
    "player": "Jusuf Nurkic",
    "status": "Out",
-   "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
-  },
-  {
-   "team": "UTAH",
-   "player": "Josh Okogie",
-   "status": "Day-To-Day",
-   "note": "Okogie will not return to Sunday's game against the Kings due to a back injury."
+   "note": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
   },
   {
    "team": "UTAH",
@@ -772,78 +754,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "CHI@ATL": {
-   "book": "DraftKings",
-   "open_spread": -4.5,
-   "spread": -5.5,
-   "open_total": 231.5,
-   "total": 234.5,
-   "ml_home_open": -190.0,
-   "ml_home": -216.0,
-   "ml_away_open": 159.0,
-   "ml_away": 180.0,
-   "spread_odds_home": -115.0,
-   "spread_odds_away": -105.0,
-   "over_odds": -106.0,
-   "under_odds": -114.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -5.0,
-    "spread": -6.5,
-    "dec_home_open": 1.52,
-    "dec_home": 1.45,
-    "dec_away_open": 2.58,
-    "dec_away": 2.8
-   }
-  },
-  "ORL@CHA": {
-   "book": "DraftKings",
-   "open_spread": 1.5,
-   "spread": -1.5,
-   "open_total": 205.5,
-   "total": 204.5,
-   "ml_home_open": -107.0,
-   "ml_home": -117.0,
-   "ml_away_open": -110.0,
-   "ml_away": -101.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -1.5,
-    "spread": -1.5,
-    "dec_home_open": 1.91,
-    "dec_home": 1.87,
-    "dec_away_open": 1.92,
-    "dec_away": 1.96
-   }
-  },
-  "LAC@IND": {
-   "book": "DraftKings",
-   "open_spread": -6.5,
-   "spread": -9.5,
-   "open_total": 224.5,
-   "total": 220.5,
-   "ml_home_open": -264.0,
-   "ml_home": -373.0,
-   "ml_away_open": 217.0,
-   "ml_away": 296.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -7.5,
-    "spread": -8.5,
-    "dec_home_open": 1.37,
-    "dec_home": 1.27,
-    "dec_away_open": 3.15,
-    "dec_away": 3.9
-   }
-  },
   "MIA@DAL": {
    "book": "DraftKings",
    "open_spread": 1.5,
@@ -871,25 +781,25 @@
   "SAS@MEM": {
    "book": "DraftKings",
    "open_spread": 5.5,
-   "spread": 4.5,
+   "spread": 6.5,
    "open_total": 217.5,
-   "total": 218.5,
+   "total": 217.5,
    "ml_home_open": 165.0,
-   "ml_home": 154.0,
+   "ml_home": 205.0,
    "ml_away_open": -197.0,
-   "ml_away": -184.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -248.0,
+   "spread_odds_home": -118.0,
+   "spread_odds_away": -103.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 5.5,
-    "spread": 3.5,
+    "spread": 5.5,
     "dec_home_open": 2.64,
-    "dec_home": 2.54,
+    "dec_home": 3.05,
     "dec_away_open": 1.5,
-    "dec_away": 1.54
+    "dec_away": 1.39
    }
   },
   "MIL@OKC": {
@@ -899,21 +809,21 @@
    "open_total": 224.5,
    "total": 226.5,
    "ml_home_open": -610.0,
-   "ml_home": -620.0,
+   "ml_home": -640.0,
    "ml_away_open": 450.0,
-   "ml_away": 454.0,
+   "ml_away": 468.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -11.5,
     "spread": -12.5,
     "dec_home_open": 1.16,
-    "dec_home": 1.16,
+    "dec_home": 1.15,
     "dec_away_open": 5.5,
-    "dec_away": 5.5
+    "dec_away": 5.7
    }
   },
   "BKN@POR": {
@@ -967,25 +877,61 @@
   "HOU@LAL": {
    "book": "DraftKings",
    "open_spread": 1.5,
-   "spread": 1.5,
+   "spread": 3.5,
    "open_total": 225.5,
-   "total": 224.5,
+   "total": 223.5,
    "ml_home_open": 106.0,
-   "ml_home": 109.0,
+   "ml_home": 125.0,
    "ml_away_open": -125.0,
-   "ml_away": -129.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "ml_away": -148.0,
+   "spread_odds_home": -116.0,
+   "spread_odds_away": -104.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.0,
     "spread": 2.5,
     "dec_home_open": 2.04,
-    "dec_home": 2.1,
+    "dec_home": 2.22,
     "dec_away_open": 1.8,
-    "dec_away": 1.76
+    "dec_away": 1.68
+   }
+  },
+  "CHI@ATL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -5.0,
+    "spread": -6.5,
+    "dec_home_open": 1.52,
+    "dec_home": 1.45,
+    "dec_away_open": 2.58,
+    "dec_away": 2.8
+   }
+  },
+  "ORL@CHA": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -1.5,
+    "spread": -1.5,
+    "dec_home_open": 1.91,
+    "dec_home": 1.87,
+    "dec_away_open": 1.92,
+    "dec_away": 1.96
+   }
+  },
+  "LAC@IND": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -7.5,
+    "spread": -8.5,
+    "dec_home_open": 1.37,
+    "dec_home": 1.28,
+    "dec_away_open": 3.15,
+    "dec_away": 3.8
    }
   }
  }
