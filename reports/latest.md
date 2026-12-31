@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-30
 
-更新时间：12-30 20:24（美东）；本次运行：refresh PHI@PHX,NYK@UTA,HOU@GSW
+更新时间：12-30 21:24（美东）；本次运行：refresh HOU@GSW
 
 ## 赛果对比（2026-12-29）
 
@@ -29,7 +29,7 @@
 | BOS@CHI | 20:00 | 118.1-107.6 | 22.5% | -10.5 / 225.7 | 主+11.5→+12.5 / 225.5→225.5 | 119-107（主胜 20.2%） |
 | PHI@PHX | 21:00 | 110.0-111.4 | 53.9% | +1.4 / 221.5 | 主-4.5→-3.5 / 219.5→221.5 | 108-112（主胜 62.0%） |
 | NYK@UTA | 21:00 | 109.2-107.3 | 44.7% | -1.9 / 216.5 | 主+4.5→+5.5 / 226.5→224.5 | 114-110（主胜 39.6%） |
-| HOU@GSW | 22:00 | 113.8-109.4 | 36.9% | -4.5 / 223.2 | 主+6.5→+4.5 / 219.5→220.5 | 113-107（主胜 33.4%） |
+| HOU@GSW | 22:00 | 113.3-109.8 | 38.9% | -3.5 / 223.1 | 主+6.5→+4.5 / 219.5→219.5 | 113-107（主胜 32.4%） |
 
 ## 盘口走势
 
@@ -38,10 +38,10 @@
 - **BOS@CHI**：让分 主+11.5 → 主+12.5，向凯尔特人移动 1 分；NBA 官方赔率源的让分朝相反方向走，两家不一致，信号偏弱；总分 225.5 → 225.5，基本没动；独赢去水后主胜率 18.0% → 17.6%；模型相对初盘更看好公牛 1.0 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣
 - **PHI@PHX**：让分 主-4.5 → 主-3.5，向76人移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 219.5 → 221.5，升 2 分；独赢去水后主胜率 59.7% → 60.0%；模型相对初盘更看好76人 3.1 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
 - **NYK@UTA**：让分 主+4.5 → 主+5.5，向尼克斯移动 1 分；总分 226.5 → 224.5，降 2 分；独赢去水后主胜率 37.2% → 34.7%；模型相对初盘更看好爵士 2.6 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致；与上次模拟相比，模型分差变化 -1.6（伤病名单更新）
-- **HOU@GSW**：让分 主+6.5 → 主+4.5，向勇士移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 219.5 → 220.5，升 1 分；独赢去水后主胜率 28.6% → 37.7%；模型相对初盘更看好勇士 2.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致；与上次模拟相比，模型分差变化 -1.6（伤病名单更新）
+- **HOU@GSW**：让分 主+6.5 → 主+4.5，向勇士移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 219.5 → 219.5，基本没动；独赢去水后主胜率 28.6% → 37.7%；模型相对初盘更看好勇士 3.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；与上次模拟相比，模型分差变化 +1.0（伤病名单更新）
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 53.8%（63/117）；走势与模型反向时，模型那边命中 49.0%（25/51）。样本还小。
 
-伤停：Michael Porter Jr.（Out）、Saddiq Bey（Out）、John Collins（Out）、Cade Cunningham（Out）、Kyshawn George（Out）、Will Riley（Out）、Immanuel Quickley（Out）、Scottie Barnes（Out）、Jalen Smith（Out）、LeBron James（Out）、Joel Embiid（Out）、Dillon Brooks（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Jusuf Nurkić（Out）、Jaxson Hayes（Out）、Josh Green（Out）、Darryn Peterson（Out）、Kevin Durant（Out）、Fred VanVleet（Out）、Stephen Curry（Out）、Gary Payton II（Out）、De'Anthony Melton（Out）
+伤停：Michael Porter Jr.（Out）、Saddiq Bey（Out）、John Collins（Out）、Cade Cunningham（Out）、Kyshawn George（Out）、Will Riley（Out）、Immanuel Quickley（Out）、Scottie Barnes（Out）、Jalen Smith（Out）、LeBron James（Out）、Joel Embiid（Out）、Dillon Brooks（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Jusuf Nurkić（Out）、Jaxson Hayes（Out）、Josh Green（Out）、Darryn Peterson（Out）、Kevin Durant（Out）、Fred VanVleet（Out）、Tari Eason（Out）、Stephen Curry（Out）、Gary Payton II（Out）、De'Anthony Melton（Out）
 
 ## 账本
 

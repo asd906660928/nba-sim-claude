@@ -10821,7 +10821,7 @@
     "gid": "0022600474",
     "tip_utc": "2026-12-31T02:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": -4.5,
      "spread": -3.5,
@@ -10887,7 +10887,8 @@
       "spread": -3.5,
       "total_line": 221.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-31T02:24:06+00:00"
    },
    "NYK@UTA": {
     "home": "UTA",
@@ -10935,7 +10936,7 @@
     "gid": "0022600475",
     "tip_utc": "2026-12-31T02:00:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 4.5,
      "spread": 5.5,
@@ -11001,51 +11002,52 @@
       "spread": 5.5,
       "total_line": 224.5
      }
-    ]
+    ],
+    "locked_utc": "2026-12-31T02:24:06+00:00"
    },
    "HOU@GSW": {
     "home": "GSW",
     "away": "HOU",
-    "mean_home": 109.4,
-    "mean_away": 113.8,
-    "margin": -4.5,
-    "total": 223.2,
-    "p_home": 0.3694,
-    "p_home_raw": 0.3648,
+    "mean_home": 109.8,
+    "mean_away": 113.3,
+    "margin": -3.5,
+    "total": 223.1,
+    "p_home": 0.3887,
+    "p_home_raw": 0.3847,
     "pace": 99.7,
     "team_stats": [
      {
       "poss": 99.7,
-      "fga": 86.0,
-      "fgm": 38.6,
-      "fg3a": 37.5,
-      "fg3m": 12.7,
+      "fga": 86.4,
+      "fgm": 38.8,
+      "fg3a": 37.8,
+      "fg3m": 12.8,
       "fta": 25.6,
       "ftm": 19.4,
-      "oreb": 15.1,
-      "tov": 16.1,
-      "pf": 20.1,
-      "pts": 109.4,
+      "oreb": 15.3,
+      "tov": 16.0,
+      "pf": 20.3,
+      "pts": 109.8,
       "trans": 14.2
      },
      {
-      "poss": 99.6,
-      "fga": 89.3,
-      "fgm": 41.9,
-      "fg3a": 36.6,
+      "poss": 99.7,
+      "fga": 89.2,
+      "fgm": 41.6,
+      "fg3a": 36.7,
       "fg3m": 12.9,
-      "fta": 22.8,
+      "fta": 23.0,
       "ftm": 17.2,
-      "oreb": 15.3,
+      "oreb": 15.4,
       "tov": 14.4,
       "pf": 22.2,
-      "pts": 113.8,
-      "trans": 16.2
+      "pts": 113.3,
+      "trans": 16.1
      }
     ],
-    "sd_margin": 13.3,
+    "sd_margin": 13.4,
     "model_version": 13,
-    "created_utc": "2026-12-31T01:24:12+00:00",
+    "created_utc": "2026-12-31T02:24:06+00:00",
     "gid": "0022600476",
     "tip_utc": "2026-12-31T03:00:00Z",
     "run_type": "refresh",
@@ -11054,47 +11056,47 @@
      "open_spread": 6.5,
      "spread": 4.5,
      "open_total": 219.5,
-     "total": 220.5,
+     "total": 219.5,
      "p_home_open": 0.2858,
      "p_home": 0.3766,
-     "spread_odds_home": -108.0,
-     "spread_odds_away": -112.0,
-     "over_odds": -105.0,
-     "under_odds": -115.0
+     "spread_odds_home": -111.0,
+     "spread_odds_away": -109.0,
+     "over_odds": -110.0,
+     "under_odds": -110.0
     },
     "movement": {
      "spread_move": -2.0,
-     "total_move": 1.0,
+     "total_move": 0.0,
      "p_home_open": 0.2858,
      "p_home": 0.3766,
-     "nba_move": -2.0,
+     "nba_move": -3.5,
      "books_agree": "same",
-     "model_edge_open": 2.0,
-     "model_total_edge_open": 3.7,
+     "model_edge_open": 3.0,
+     "model_total_edge_open": 3.6,
      "spread_vs_model": "with_model",
-     "total_vs_model": "with_model",
-     "market_shift_since_prev": 3.0,
-     "model_shift_since_prev": -1.6,
-     "prev_utc": "2026-12-30T15:24:15+00:00"
+     "total_vs_model": null,
+     "market_shift_since_prev": 0.0,
+     "model_shift_since_prev": 1.0,
+     "prev_utc": "2026-12-31T01:24:12+00:00"
     },
     "blend": {
-     "mean_home": 107.2,
-     "mean_away": 113.1,
-     "margin": -5.8,
-     "total": 220.3,
-     "p_home": 0.334,
-     "p_cover_open": 0.5085,
-     "p_over_open": 0.505,
-     "p_cover_cur": 0.4505,
-     "p_over_cur": 0.486,
+     "mean_home": 106.9,
+     "mean_away": 113.0,
+     "margin": -6.0,
+     "total": 219.9,
+     "p_home": 0.3242,
+     "p_cover_open": 0.4945,
+     "p_over_open": 0.4958,
+     "p_cover_cur": 0.4365,
+     "p_over_cur": 0.4958,
      "w_margin": 0.135,
      "w_total": 0.32
     },
     "vs_market": {
-     "p_cover_open": 0.5457,
+     "p_cover_open": 0.5667,
      "p_over_open": 0.5707,
-     "p_cover_cur": 0.4865,
-     "p_over_cur": 0.5487
+     "p_cover_cur": 0.5082,
+     "p_over_cur": 0.5707
     },
     "revisions": [
      {
@@ -11105,6 +11107,15 @@
       "run_type": "main",
       "spread": 7.5,
       "total_line": 221.5
+     },
+     {
+      "mean_home": 109.4,
+      "mean_away": 113.8,
+      "p_home": 0.3694,
+      "created_utc": "2026-12-31T01:24:12+00:00",
+      "run_type": "refresh",
+      "spread": 4.5,
+      "total_line": 220.5
      }
     ]
    }

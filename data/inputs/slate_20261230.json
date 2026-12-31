@@ -228,27 +228,21 @@
   },
   {
    "team": "GS",
+   "player": "Stephen Curry",
+   "status": "Out",
+   "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's "
+  },
+  {
+   "team": "GS",
    "player": "Gary Payton II",
    "status": "Out",
    "note": "Payton (knee) is out for Wednesday's game against the Rockets."
   },
   {
    "team": "GS",
-   "player": "Will Richard",
-   "status": "Questionable",
-   "note": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
-  },
-  {
-   "team": "GS",
    "player": "De'Anthony Melton",
    "status": "Out",
    "note": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
-  },
-  {
-   "team": "GS",
-   "player": "Stephen Curry",
-   "status": "Out",
-   "note": "Curry (knee) has been ruled out for Wednesday's game against Houston."
   },
   {
    "team": "GS",
@@ -265,8 +259,8 @@
   {
    "team": "HOU",
    "player": "Tari Eason",
-   "status": "Questionable",
-   "note": "Eason (thigh) is questionable to play Wednesday against the Warriors."
+   "status": "Out",
+   "note": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle repor"
   },
   {
    "team": "HOU",
@@ -462,15 +456,15 @@
   },
   {
    "team": "NY",
-   "player": "Mohamed Diawara",
+   "player": "Miles McBride",
    "status": "Out",
-   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
+   "note": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The "
   },
   {
    "team": "NY",
-   "player": "Miles McBride",
+   "player": "Mohamed Diawara",
    "status": "Out",
-   "note": "McBride (groin) is out for Wednesday's game against the Jazz."
+   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
   },
   {
    "team": "NY",
@@ -757,72 +751,24 @@
  ],
  "roster_moves": [],
  "odds": {
-  "PHI@PHX": {
-   "book": "DraftKings",
-   "open_spread": -4.5,
-   "spread": -3.5,
-   "open_total": 219.5,
-   "total": 221.5,
-   "ml_home_open": -164.0,
-   "ml_home": -167.0,
-   "ml_away_open": 138.0,
-   "ml_away": 140.0,
-   "spread_odds_home": -115.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -109.0,
-   "under_odds": -111.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -5.0,
-    "spread": -4.5,
-    "dec_home_open": 1.6,
-    "dec_home": 1.6,
-    "dec_away_open": 2.38,
-    "dec_away": 2.38
-   }
-  },
-  "NYK@UTA": {
-   "book": "DraftKings",
-   "open_spread": 4.5,
-   "spread": 5.5,
-   "open_total": 226.5,
-   "total": 224.5,
-   "ml_home_open": 158.0,
-   "ml_home": 177.0,
-   "ml_away_open": -189.0,
-   "ml_away": -213.0,
-   "spread_odds_home": -112.0,
-   "spread_odds_away": -108.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 5.5,
-    "spread": 5.5,
-    "dec_home_open": 2.58,
-    "dec_home": 2.8,
-    "dec_away_open": 1.52,
-    "dec_away": 1.45
-   }
-  },
   "HOU@GSW": {
    "book": "DraftKings",
    "open_spread": 6.5,
    "spread": 4.5,
    "open_total": 219.5,
-   "total": 220.5,
+   "total": 219.5,
    "ml_home_open": 236.0,
    "ml_home": 155.0,
    "ml_away_open": -290.0,
    "ml_away": -185.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "spread_odds_home": -111.0,
+   "spread_odds_away": -109.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 7.5,
-    "spread": 5.5,
+    "spread": 4.0,
     "dec_home_open": 3.35,
     "dec_home": 2.52,
     "dec_away_open": 1.34,
@@ -863,6 +809,30 @@
     "dec_home": 5.4,
     "dec_away_open": 1.17,
     "dec_away": 1.16
+   }
+  },
+  "PHI@PHX": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -5.0,
+    "spread": -4.0,
+    "dec_home_open": 1.6,
+    "dec_home": 1.6,
+    "dec_away_open": 2.38,
+    "dec_away": 2.38
+   }
+  },
+  "NYK@UTA": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 5.5,
+    "spread": 6.5,
+    "dec_home_open": 2.58,
+    "dec_home": 2.96,
+    "dec_away_open": 1.52,
+    "dec_away": 1.41
    }
   }
  }
