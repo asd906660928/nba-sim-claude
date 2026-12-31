@@ -279,6 +279,12 @@
   },
   {
    "team": "GS",
+   "player": "Brandin Podziemski",
+   "status": "Out",
+   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ES"
+  },
+  {
+   "team": "GS",
    "player": "Gary Payton II",
    "status": "Day-To-Day",
    "note": "Payton (knee) is out for Wednesday's game against the Rockets."
@@ -294,12 +300,6 @@
    "player": "Stephen Curry",
    "status": "Day-To-Day",
    "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's "
-  },
-  {
-   "team": "GS",
-   "player": "Brandin Podziemski",
-   "status": "Day-To-Day",
-   "note": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists"
   },
   {
    "team": "GS",
@@ -729,6 +729,12 @@
   },
   {
    "team": "TOR",
+   "player": "Jakob Poeltl",
+   "status": "Questionable",
+   "note": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
+  },
+  {
+   "team": "TOR",
    "player": "Immanuel Quickley",
    "status": "Questionable",
    "note": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
@@ -790,20 +796,26 @@
   {
    "team": "WSH",
    "player": "Will Riley",
+   "status": "Questionable",
+   "note": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+  },
+  {
+   "team": "WSH",
+   "player": "Alex Sarr",
+   "status": "Questionable",
+   "note": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
+  },
+  {
+   "team": "WSH",
+   "player": "Kyshawn George",
    "status": "Out",
-   "note": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+   "note": "George (right groin strain) is out for Friday's game against the Spurs."
   },
   {
    "team": "WSH",
    "player": "Draymond Green",
    "status": "Out",
    "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charani"
-  },
-  {
-   "team": "WSH",
-   "player": "Kyshawn George",
-   "status": "Out",
-   "note": "George (groin) has been ruled out for Wednesday's game against Toronto."
   },
   {
    "team": "WSH",
@@ -845,13 +857,13 @@
    "open_total": 225.5,
    "total": 224.5,
    "ml_home_open": 159.0,
-   "ml_home": 164.0,
+   "ml_home": 170.0,
    "ml_away_open": -191.0,
-   "ml_away": -197.0,
+   "ml_away": -204.0,
    "spread_odds_home": -114.0,
    "spread_odds_away": -106.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
@@ -874,12 +886,12 @@
    "ml_away": -566.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -115.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 12.0,
-    "spread": 11.5,
+    "spread": 10.0,
     "dec_home_open": 5.5,
     "dec_home": 5.25,
     "dec_away_open": 1.16,
@@ -917,9 +929,9 @@
    "open_total": 212.5,
    "total": 211.5,
    "ml_home_open": 111.0,
-   "ml_home": -122.0,
+   "ml_home": -130.0,
    "ml_away_open": -131.0,
-   "ml_away": 103.0,
+   "ml_away": 110.0,
    "spread_odds_home": -112.0,
    "spread_odds_away": -108.0,
    "over_odds": -112.0,
@@ -927,11 +939,11 @@
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": -1.5,
+    "spread": -2.5,
     "dec_home_open": 2.1,
-    "dec_home": 1.8,
+    "dec_home": 1.77,
     "dec_away_open": 1.76,
-    "dec_away": 2.04
+    "dec_away": 2.08
    }
   },
   "SAS@CHA": {
