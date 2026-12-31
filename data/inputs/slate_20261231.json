@@ -440,6 +440,12 @@
    "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
   },
   {
+   "team": "MIA",
+   "player": "Tim Hardaway Jr.",
+   "status": "Day-To-Day",
+   "note": "Hardaway ended with 13 points (4-7 FG, 3-5 3Pt, 2-4 FT), two rebounds and one assist across 10 minutes during Wednesday'"
+  },
+  {
    "team": "MIL",
    "player": "Ryan Rollins",
    "status": "Out",
@@ -712,8 +718,8 @@
   {
    "team": "TOR",
    "player": "Immanuel Quickley",
-   "status": "Day-To-Day",
-   "note": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
+   "status": "Questionable",
+   "note": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
   },
   {
    "team": "TOR",
@@ -789,12 +795,6 @@
   },
   {
    "team": "WSH",
-   "player": "Felix Okpara",
-   "status": "Available",
-   "note": "Okpara (illness) is available for Friday's game against Toronto."
-  },
-  {
-   "team": "WSH",
    "player": "Kristaps Porzingis",
    "status": "Out",
    "note": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Dav"
@@ -826,30 +826,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "SAS@CHA": {
-   "book": "DraftKings",
-   "open_spread": 9.5,
-   "spread": 8.5,
-   "open_total": 209.5,
-   "total": 205.5,
-   "ml_home_open": 290.0,
-   "ml_home": 295.0,
-   "ml_away_open": -364.0,
-   "ml_away": -372.0,
-   "spread_odds_home": -105.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 9.0,
-    "spread": 8.0,
-    "dec_home_open": 3.85,
-    "dec_home": 3.85,
-    "dec_away_open": 1.27,
-    "dec_away": 1.27
-   }
-  },
   "MIL@ATL": {
    "book": "DraftKings",
    "open_spread": -9.5,
@@ -925,15 +901,15 @@
   "DEN@MIN": {
    "book": "DraftKings",
    "open_spread": 1.5,
-   "spread": 2.5,
+   "spread": 1.5,
    "open_total": 228.5,
    "total": 230.5,
    "ml_home_open": 103.0,
-   "ml_home": 110.0,
+   "ml_home": 105.0,
    "ml_away_open": -122.0,
-   "ml_away": -130.0,
-   "spread_odds_home": -117.0,
-   "spread_odds_away": -103.0,
+   "ml_away": -125.0,
+   "spread_odds_home": -105.0,
+   "spread_odds_away": -115.0,
    "over_odds": -112.0,
    "under_odds": -108.0,
    "nba": {
@@ -941,9 +917,9 @@
     "open_spread": 1.5,
     "spread": 2.0,
     "dec_home_open": 2.0,
-    "dec_home": 2.1,
+    "dec_home": 2.05,
     "dec_away_open": 1.83,
-    "dec_away": 1.76
+    "dec_away": 1.79
    }
   },
   "BKN@SAC": {
@@ -1011,7 +987,7 @@
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -2.5,
+    "spread": -1.5,
     "dec_home_open": 1.72,
     "dec_home": 1.76,
     "dec_away_open": 2.15,
@@ -1040,6 +1016,18 @@
     "dec_home": 2.14,
     "dec_away_open": 1.76,
     "dec_away": 1.73
+   }
+  },
+  "SAS@CHA": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 9.0,
+    "spread": 9.5,
+    "dec_home_open": 3.85,
+    "dec_home": 3.8,
+    "dec_away_open": 1.27,
+    "dec_away": 1.28
    }
   }
  }
