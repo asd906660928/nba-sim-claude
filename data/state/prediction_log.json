@@ -11164,34 +11164,37 @@
     ],
     "sd_margin": 13.2,
     "model_version": 14,
-    "created_utc": "2026-12-31T15:24:03+00:00",
+    "created_utc": "2026-12-31T16:24:18+00:00",
     "gid": "0022600477",
     "tip_utc": "2026-12-31T18:00:00Z",
-    "run_type": "main",
+    "run_type": "refresh",
     "locked": false,
     "market": {
      "open_spread": 9.5,
-     "spread": 9.5,
+     "spread": 8.5,
      "open_total": 209.5,
-     "total": 206.5,
+     "total": 205.5,
      "p_home_open": 0.2463,
      "p_home": 0.2483,
-     "spread_odds_home": -117.0,
-     "spread_odds_away": -103.0,
-     "over_odds": -105.0,
-     "under_odds": -115.0
+     "spread_odds_home": -103.0,
+     "spread_odds_away": -118.0,
+     "over_odds": -110.0,
+     "under_odds": -110.0
     },
     "movement": {
-     "spread_move": 0.0,
-     "total_move": -3.0,
+     "spread_move": -1.0,
+     "total_move": -4.0,
      "p_home_open": 0.2463,
      "p_home": 0.2483,
      "nba_move": 0.0,
-     "books_agree": "same",
+     "books_agree": "partial",
      "model_edge_open": 0.9,
      "model_total_edge_open": -2.8,
-     "spread_vs_model": null,
-     "total_vs_model": "with_model"
+     "spread_vs_model": "with_model",
+     "total_vs_model": "with_model",
+     "market_shift_since_prev": 1.0,
+     "model_shift_since_prev": 0.0,
+     "prev_utc": "2026-12-31T15:24:03+00:00"
     },
     "blend": {
      "mean_home": 99.8,
@@ -11201,17 +11204,28 @@
      "p_home": 0.2432,
      "p_cover_open": 0.5142,
      "p_over_open": 0.47,
-     "p_cover_cur": 0.5142,
-     "p_over_cur": 0.5413,
+     "p_cover_cur": 0.4632,
+     "p_over_cur": 0.5617,
      "w_margin": 0.13,
      "w_total": 0.326
     },
     "vs_market": {
      "p_cover_open": 0.5138,
      "p_over_open": 0.4268,
-     "p_cover_cur": 0.5138,
-     "p_over_cur": 0.499
-    }
+     "p_cover_cur": 0.468,
+     "p_over_cur": 0.5188
+    },
+    "revisions": [
+     {
+      "mean_home": 99.1,
+      "mean_away": 107.7,
+      "p_home": 0.2599,
+      "created_utc": "2026-12-31T15:24:03+00:00",
+      "run_type": "main",
+      "spread": 9.5,
+      "total_line": 206.5
+     }
+    ]
    },
    "MIL@ATL": {
     "home": "ATL",
