@@ -105,6 +105,12 @@
  "injuries": [
   {
    "team": "ATL",
+   "player": "Jock Landale",
+   "status": "Out",
+   "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+  },
+  {
+   "team": "ATL",
    "player": "Mouhamed Gueye",
    "status": "Out",
    "note": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
@@ -189,6 +195,12 @@
   },
   {
    "team": "DAL",
+   "player": "Kyrie Irving",
+   "status": "Out",
+   "note": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
+  },
+  {
+   "team": "DAL",
    "player": "Cooper Flagg",
    "status": "Day-To-Day",
    "note": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc"
@@ -210,12 +222,6 @@
    "player": "P.J. Washington",
    "status": "Out",
    "note": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat."
-  },
-  {
-   "team": "DAL",
-   "player": "Kyrie Irving",
-   "status": "Out",
-   "note": "Irving (left knee injury management) is out for Tuesday's game against the Heat."
   },
   {
    "team": "DAL",
@@ -333,21 +339,15 @@
   },
   {
    "team": "IND",
-   "player": "T.J. McConnell",
-   "status": "Questionable",
-   "note": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic."
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "note": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the sam"
   },
   {
    "team": "IND",
    "player": "Tyrese Haliburton",
    "status": "Out",
    "note": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
-  },
-  {
-   "team": "IND",
-   "player": "Quenton Jackson",
-   "status": "Out",
-   "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
   },
   {
    "team": "IND",
@@ -358,14 +358,8 @@
   {
    "team": "LAC",
    "player": "Baba Miller",
-   "status": "Questionable",
-   "note": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers."
-  },
-  {
-   "team": "LAC",
-   "player": "Keaton Wagler",
-   "status": "Questionable",
-   "note": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of E"
+   "status": "Out",
+   "note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio"
   },
   {
    "team": "LAC",
@@ -442,8 +436,8 @@
   {
    "team": "MIA",
    "player": "Tim Hardaway Jr.",
-   "status": "Day-To-Day",
-   "note": "Hardaway ended with 13 points (4-7 FG, 3-5 3Pt, 2-4 FT), two rebounds and one assist across 10 minutes during Wednesday'"
+   "status": "Questionable",
+   "note": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
   },
   {
    "team": "MIL",
@@ -507,15 +501,21 @@
   },
   {
    "team": "NO",
-   "player": "Michael Porter Jr.",
+   "player": "Zion Williamson",
    "status": "Out",
-   "note": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+   "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
   },
   {
    "team": "NO",
    "player": "Saddiq Bey",
-   "status": "Out",
-   "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+   "status": "Questionable",
+   "note": "Bey (illness) is questionable for Thursday's game against the Lakers."
+  },
+  {
+   "team": "NO",
+   "player": "Michael Porter Jr.",
+   "status": "Questionable",
+   "note": "Porter (illness) is questionable for Thursday's game against the Lakers."
   },
   {
    "team": "NY",
@@ -663,6 +663,12 @@
   },
   {
    "team": "SAC",
+   "player": "De'Andre Hunter",
+   "status": "Out",
+   "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
+  },
+  {
+   "team": "SAC",
    "player": "Leaky Black",
    "status": "Out",
    "note": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
@@ -672,18 +678,6 @@
    "player": "Gabe Vincent",
    "status": "Out",
    "note": "Vincent (knee) is on the inactive list for Thursday's game against the Nets."
-  },
-  {
-   "team": "SAC",
-   "player": "De'Andre Hunter",
-   "status": "Questionable",
-   "note": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
-  },
-  {
-   "team": "SAC",
-   "player": "Keegan Murray",
-   "status": "Questionable",
-   "note": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
   },
   {
    "team": "SAC",
@@ -827,7 +821,7 @@
  "roster_moves": [],
  "odds": {
   "MIL@ATL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -9.5,
    "spread": -10.5,
    "open_total": 228.5,
@@ -851,7 +845,7 @@
    }
   },
   "LAC@CLE": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -11.5,
    "spread": -11.5,
    "open_total": 229.5,
@@ -875,19 +869,19 @@
    }
   },
   "ORL@IND": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -2.5,
-   "spread": -2.5,
+   "spread": -1.5,
    "open_total": 219.5,
-   "total": 217.5,
+   "total": 216.5,
    "ml_home_open": -139.0,
-   "ml_home": -129.0,
+   "ml_home": -125.0,
    "ml_away_open": 117.0,
-   "ml_away": 109.0,
-   "spread_odds_home": -103.0,
-   "spread_odds_away": -118.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "ml_away": 105.0,
+   "spread_odds_home": -115.0,
+   "spread_odds_away": -105.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.0,
@@ -899,7 +893,7 @@
    }
   },
   "DEN@MIN": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 1.5,
    "spread": 1.5,
    "open_total": 228.5,
@@ -923,7 +917,7 @@
    }
   },
   "BKN@SAC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 4.5,
    "spread": 4.5,
    "open_total": 225.5,
@@ -947,43 +941,43 @@
    }
   },
   "LAL@NOP": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 12.5,
-   "spread": 10.5,
+   "spread": 11.5,
    "open_total": 227.5,
-   "total": 226.5,
+   "total": 224.5,
    "ml_home_open": 447.0,
-   "ml_home": 406.0,
+   "ml_home": 424.0,
    "ml_away_open": -610.0,
-   "ml_away": -537.0,
-   "spread_odds_home": -110.0,
-   "spread_odds_away": -110.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "ml_away": -566.0,
+   "spread_odds_home": -117.0,
+   "spread_odds_away": -103.0,
+   "over_odds": -114.0,
+   "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 12.0,
-    "spread": 10.0,
+    "spread": 11.5,
     "dec_home_open": 5.5,
-    "dec_home": 5.1,
+    "dec_home": 5.25,
     "dec_away_open": 1.16,
-    "dec_away": 1.18
+    "dec_away": 1.17
    }
   },
   "MIA@OKC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -1.5,
    "spread": -2.5,
    "open_total": 230.5,
-   "total": 227.5,
+   "total": 226.5,
    "ml_home_open": -126.0,
    "ml_home": -130.0,
    "ml_away_open": 106.0,
    "ml_away": 110.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -114.0,
-   "over_odds": -109.0,
-   "under_odds": -110.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
@@ -995,7 +989,7 @@
    }
   },
   "NYK@PHX": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 2.5,
    "spread": 2.5,
    "open_total": 212.5,
