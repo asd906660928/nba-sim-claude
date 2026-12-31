@@ -1,6 +1,6 @@
 # NBA 模拟日报 2026-12-31
 
-更新时间：12-31 15:24（美东）；本次运行：refresh DEN@MIN
+更新时间：12-31 16:23（美东）；本次运行：refresh BKN@SAC
 
 ## 赛果对比（2026-12-30）
 
@@ -26,7 +26,7 @@
 | LAC@CLE | 15:00 | 113.2-119.9 | 71.1% | +6.7 / 233.2 | 主-11.5→-11.5 / 229.5→229.5 | 110-121（主胜 79.8%） |
 | ORL@IND | 15:00 | 103.6-108.5 | 65.0% | +5.0 / 212.1 | 主-2.5→-1.5 / 219.5→216.5 | 107-110（主胜 59.3%） |
 | DEN@MIN | 16:00 | 109.1-112.8 | 59.9% | +3.8 / 221.9 | 主+1.5→+1.5 / 228.5→229.5 | 114-113（主胜 45.9%） |
-| BKN@SAC | 18:00 | 112.7-109.8 | 40.8% | -2.9 / 222.5 | 主+4.5→+4.5 / 225.5→224.5 | 114-110（主胜 36.6%） |
+| BKN@SAC | 18:00 | 112.0-109.3 | 41.3% | -2.7 / 221.4 | 主+4.5→+5.5 / 225.5→224.5 | 114-110（主胜 37.8%） |
 | LAL@NOP | 20:00 | 117.8-106.7 | 20.5% | -11.2 / 224.5 | 主+12.5→+11.5 / 227.5→226.5 | 119-107（主胜 19.6%） |
 | MIA@OKC | 20:00 | 110.5-116.0 | 67.2% | +5.5 / 226.6 | 主-1.5→-2.5 / 230.5→228.5 | 114-115（主胜 56.1%） |
 | NYK@PHX | 21:00 | 103.8-105.4 | 55.0% | +1.6 / 209.2 | 主+2.5→+2.5 / 212.5→213.5 | 107-105（主胜 46.2%） |
@@ -38,13 +38,13 @@
 - **LAC@CLE**：让分 主-11.5 → 主-11.5，基本没动；总分 229.5 → 229.5，基本没动；独赢去水后主胜率 81.0% → 81.0%；模型相对初盘更看好快船 4.8 分；与上次模拟相比，模型分差变化 +0.6（伤病名单更新）
 - **ORL@IND**：让分 主-2.5 → 主-1.5，向魔术移动 1 分；总分 219.5 → 216.5，降 3 分；独赢去水后主胜率 55.8% → 53.2%；模型相对初盘更看好步行者 2.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
 - **DEN@MIN**：让分 主+1.5 → 主+1.5，基本没动；总分 228.5 → 229.5，升 1 分；独赢去水后主胜率 47.3% → 46.8%；模型相对初盘更看好森林狼 5.3 分；总分朝模型的反方向走
-- **BKN@SAC**：让分 主+4.5 → 主+4.5，基本没动；总分 225.5 → 224.5，降 1 分；独赢去水后主胜率 37.0% → 36.4%；模型相对初盘更看好国王 1.6 分；总分走向和模型一致
+- **BKN@SAC**：让分 主+4.5 → 主+5.5，向篮网移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 225.5 → 224.5，降 1 分；独赢去水后主胜率 37.0% → 36.4%；模型相对初盘更看好国王 1.8 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分走向和模型一致
 - **LAL@NOP**：让分 主+12.5 → 主+11.5，向鹈鹕移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 227.5 → 226.5，降 1 分；独赢去水后主胜率 17.5% → 18.4%；模型相对初盘更看好鹈鹕 1.3 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
 - **MIA@OKC**：让分 主-1.5 → 主-2.5，向雷霆移动 1 分；NBA 官方赔率源的让分朝相反方向走，两家不一致，信号偏弱；总分 230.5 → 228.5，降 2 分；独赢去水后主胜率 53.5% → 54.9%；模型相对初盘更看好雷霆 4.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
 - **NYK@PHX**：让分 主+2.5 → 主+2.5，基本没动；总分 212.5 → 213.5，升 1 分；独赢去水后主胜率 45.5% → 44.9%；模型相对初盘更看好太阳 4.1 分；总分朝模型的反方向走
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 53.7%（66/123）；走势与模型反向时，模型那边命中 49.1%（26/53）。样本还小。
 
-伤停：De'Aaron Fox（Out）、Keldon Johnson（Out）、Coby White（Out）、Grant Williams（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Jock Landale（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Baba Miller（Out）、Jaylon Tyson（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Derrick Jones Jr.（Out）、Rui Hachimura（Out）、Trevon Brazile（Out）、Spencer Jones（Out）、Anthony Edwards（Out）、Jonathan Kuminga（Out）、Bones Hyland（Out）、Terrence Shannon Jr（Out）、Joan Beringer（Out）、Nolan Traore（Out）、Gabe Vincent（Out）、Leaky Black（Out）、Michael Porter Jr.（Out）、Saddiq Bey（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Dillon Brooks（Out）
+伤停：De'Aaron Fox（Out）、Keldon Johnson（Out）、Coby White（Out）、Grant Williams（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Jock Landale（Out）、Jalen Johnson（Out）、Aaron Wiggins（Out）、Baba Miller（Out）、Jaylon Tyson（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、Tyrese Haliburton（Out）、Quenton Jackson（Out）、Derrick Jones Jr.（Out）、Rui Hachimura（Out）、Trevon Brazile（Out）、Spencer Jones（Out）、Anthony Edwards（Out）、Jonathan Kuminga（Out）、Bones Hyland（Out）、Terrence Shannon Jr（Out）、Joan Beringer（Out）、Nolan Traore（Out）、Gabe Vincent（Out）、De'Andre Hunter（Out）、Leaky Black（Out）、Michael Porter Jr.（Out）、Saddiq Bey（Out）、Chet Holmgren（Out）、Jalen Williams（Out）、Ajay Mitchell（Out）、Miles McBride（Out）、Mohamed Diawara（Out）、Dillon Brooks（Out）
 
 ## 账本
 

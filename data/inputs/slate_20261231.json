@@ -520,8 +520,8 @@
   {
    "team": "NY",
    "player": "Landry Shamet",
-   "status": "Available",
-   "note": "Shamet (calf) is available for Wednesday's game at Utah."
+   "status": "Out",
+   "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
   },
   {
    "team": "NY",
@@ -838,32 +838,8 @@
  ],
  "roster_moves": [],
  "odds": {
-  "DEN@MIN": {
-   "book": "Draft Kings",
-   "open_spread": 1.5,
-   "spread": 1.5,
-   "open_total": 228.5,
-   "total": 229.5,
-   "ml_home_open": 103.0,
-   "ml_home": 105.0,
-   "ml_away_open": -122.0,
-   "ml_away": -125.0,
-   "spread_odds_home": -105.0,
-   "spread_odds_away": -115.0,
-   "over_odds": -112.0,
-   "under_odds": -107.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 1.5,
-    "spread": 2.0,
-    "dec_home_open": 2.0,
-    "dec_home": 2.08,
-    "dec_away_open": 1.83,
-    "dec_away": 1.77
-   }
-  },
   "BKN@SAC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 4.5,
    "spread": 5.5,
    "open_total": 225.5,
@@ -872,22 +848,22 @@
    "ml_home": 164.0,
    "ml_away_open": -191.0,
    "ml_away": -197.0,
-   "spread_odds_home": -117.0,
-   "spread_odds_away": -104.0,
+   "spread_odds_home": -114.0,
+   "spread_odds_away": -106.0,
    "over_odds": -108.0,
    "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 4.5,
-    "spread": 5.0,
+    "spread": 6.0,
     "dec_home_open": 2.55,
-    "dec_home": 2.62,
+    "dec_home": 2.68,
     "dec_away_open": 1.53,
-    "dec_away": 1.51
+    "dec_away": 1.49
    }
   },
   "LAL@NOP": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 12.5,
    "spread": 10.5,
    "open_total": 227.5,
@@ -911,7 +887,7 @@
    }
   },
   "MIA@OKC": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -1.5,
    "spread": -2.5,
    "open_total": 230.5,
@@ -922,8 +898,8 @@
    "ml_away": 110.0,
    "spread_odds_home": -106.0,
    "spread_odds_away": -114.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
+   "over_odds": -115.0,
+   "under_odds": -106.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
@@ -935,27 +911,27 @@
    }
   },
   "NYK@PHX": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 2.5,
    "spread": -1.5,
    "open_total": 212.5,
-   "total": 212.5,
+   "total": 211.5,
    "ml_home_open": 111.0,
-   "ml_home": -115.0,
+   "ml_home": -122.0,
    "ml_away_open": -131.0,
-   "ml_away": -103.0,
-   "spread_odds_home": -104.0,
-   "spread_odds_away": -117.0,
-   "over_odds": -109.0,
-   "under_odds": -111.0,
+   "ml_away": 103.0,
+   "spread_odds_home": -112.0,
+   "spread_odds_away": -108.0,
+   "over_odds": -112.0,
+   "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
     "spread": -1.5,
     "dec_home_open": 2.1,
-    "dec_home": 1.83,
+    "dec_home": 1.8,
     "dec_away_open": 1.76,
-    "dec_away": 2.0
+    "dec_away": 2.04
    }
   },
   "SAS@CHA": {
@@ -1004,6 +980,18 @@
     "dec_home": 1.79,
     "dec_away_open": 2.2,
     "dec_away": 2.06
+   }
+  },
+  "DEN@MIN": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 1.5,
+    "spread": 1.5,
+    "dec_home_open": 2.0,
+    "dec_home": 2.08,
+    "dec_away_open": 1.83,
+    "dec_away": 1.77
    }
   }
  }
