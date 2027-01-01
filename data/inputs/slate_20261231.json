@@ -141,6 +141,12 @@
   },
   {
    "team": "BOS",
+   "player": "Jayson Tatum",
+   "status": "Day-To-Day",
+   "note": "Tatum finished Wednesday's 115-100 win over Chicago with 24 points (6-14 FG, 2-8 3Pt, 10-13 FT), six rebounds, 10 assist"
+  },
+  {
+   "team": "BOS",
    "player": "Devin Carter",
    "status": "Day-To-Day",
    "note": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site repor"
@@ -430,8 +436,8 @@
   {
    "team": "MIA",
    "player": "Tim Hardaway Jr.",
-   "status": "Questionable",
-   "note": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+   "status": "Out",
+   "note": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
   },
   {
    "team": "MIL",
@@ -522,12 +528,6 @@
    "player": "Landry Shamet",
    "status": "Out",
    "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
-  },
-  {
-   "team": "NY",
-   "player": "Jalen Brunson",
-   "status": "Questionable",
-   "note": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
   },
   {
    "team": "NY",
@@ -753,6 +753,24 @@
   },
   {
    "team": "UTAH",
+   "player": "Ace Bailey",
+   "status": "Out",
+   "note": "Bailey logged 12 points (5-10 FG, 0-3 3Pt, 2-2 FT), four rebounds and five assists across 32 minutes in Wednesday's 115-"
+  },
+  {
+   "team": "UTAH",
+   "player": "Jaxson Hayes",
+   "status": "Out",
+   "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTAH",
+   "player": "Jusuf Nurkic",
+   "status": "Out",
+   "note": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTAH",
    "player": "Chucky Hepburn",
    "status": "Day-To-Day",
    "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
@@ -765,18 +783,6 @@
   },
   {
    "team": "UTAH",
-   "player": "Jaxson Hayes",
-   "status": "Out",
-   "note": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
-  },
-  {
-   "team": "UTAH",
-   "player": "Jusuf Nurkic",
-   "status": "Out",
-   "note": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
-  },
-  {
-   "team": "UTAH",
    "player": "Josh Green",
    "status": "Out",
    "note": "Green (ankle) was cleared to return to practice Saturday."
@@ -786,6 +792,12 @@
    "player": "Darryn Peterson",
    "status": "Out",
    "note": "Peterson (adductor) will be re-evaluated in one week."
+  },
+  {
+   "team": "WSH",
+   "player": "Draymond Green",
+   "status": "Out",
+   "note": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of"
   },
   {
    "team": "WSH",
@@ -819,12 +831,6 @@
   },
   {
    "team": "WSH",
-   "player": "Draymond Green",
-   "status": "Out",
-   "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charani"
-  },
-  {
-   "team": "WSH",
    "player": "Moses Moody",
    "status": "Out",
    "note": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.c"
@@ -845,7 +851,7 @@
  "roster_moves": [],
  "odds": {
   "LAL@NOP": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 12.5,
    "spread": 10.5,
    "open_total": 227.5,
@@ -854,22 +860,22 @@
    "ml_home": 398.0,
    "ml_away_open": -610.0,
    "ml_away": -524.0,
-   "spread_odds_home": -112.0,
-   "spread_odds_away": -108.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "spread_odds_home": -114.0,
+   "spread_odds_away": -106.0,
+   "over_odds": -108.0,
+   "under_odds": -112.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 12.0,
-    "spread": 9.5,
+    "spread": 10.0,
     "dec_home_open": 5.5,
-    "dec_home": 4.9,
+    "dec_home": 5.1,
     "dec_away_open": 1.16,
-    "dec_away": 1.19
+    "dec_away": 1.18
    }
   },
   "MIA@OKC": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -1.5,
    "spread": -2.5,
    "open_total": 230.5,
@@ -885,35 +891,35 @@
    "nba": {
     "book": "Caliente",
     "open_spread": -2.5,
-    "spread": -1.5,
+    "spread": -2.5,
     "dec_home_open": 1.72,
-    "dec_home": 1.76,
+    "dec_home": 1.73,
     "dec_away_open": 2.15,
-    "dec_away": 2.1
+    "dec_away": 2.14
    }
   },
   "NYK@PHX": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 2.5,
-   "spread": -1.5,
+   "spread": 1.5,
    "open_total": 212.5,
-   "total": 211.5,
+   "total": 214.5,
    "ml_home_open": 111.0,
-   "ml_home": -130.0,
+   "ml_home": -101.0,
    "ml_away_open": -131.0,
-   "ml_away": 110.0,
-   "spread_odds_home": -116.0,
-   "spread_odds_away": -104.0,
+   "ml_away": -117.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
    "over_odds": -112.0,
    "under_odds": -108.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": -1.5,
+    "spread": 2.0,
     "dec_home_open": 2.1,
-    "dec_home": 1.77,
+    "dec_home": 2.0,
     "dec_away_open": 1.76,
-    "dec_away": 2.08
+    "dec_away": 1.83
    }
   },
   "SAS@CHA": {
