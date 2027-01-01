@@ -74,7 +74,7 @@
    "team": "ATL",
    "player": "Jock Landale",
    "status": "Out",
-   "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+   "note": "Landale (knee) is listed as out ahead of Saturday's game against Dallas."
   },
   {
    "team": "ATL",
@@ -150,6 +150,12 @@
   },
   {
    "team": "CHI",
+   "player": "Josh Giddey",
+   "status": "Questionable",
+   "note": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers."
+  },
+  {
+   "team": "CHI",
    "player": "Tobe Awaka",
    "status": "Day-To-Day",
    "note": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons."
@@ -162,15 +168,21 @@
   },
   {
    "team": "CLE",
-   "player": "Ernest Udeh Jr.",
-   "status": "Day-To-Day",
-   "note": ""
+   "player": "Jaylon Tyson",
+   "status": "Questionable",
+   "note": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets."
   },
   {
    "team": "CLE",
-   "player": "Jaylon Tyson",
-   "status": "Out",
-   "note": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
+   "player": "Jarrett Allen",
+   "status": "Questionable",
+   "note": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets."
+  },
+  {
+   "team": "CLE",
+   "player": "Ernest Udeh Jr.",
+   "status": "Day-To-Day",
+   "note": ""
   },
   {
    "team": "CLE",
@@ -229,14 +241,14 @@
   {
    "team": "DEN",
    "player": "Derrick Jones Jr.",
-   "status": "Day-To-Day",
-   "note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
+   "status": "Out",
+   "note": "Jones (adductor) is listed as out for Saturday's game versus the Knicks."
   },
   {
    "team": "DEN",
    "player": "Rui Hachimura",
    "status": "Out",
-   "note": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com."
+   "note": "Hachimura (illness) is listed as out for Saturday's game versus New York."
   },
   {
    "team": "DEN",
@@ -367,14 +379,20 @@
   {
    "team": "LAL",
    "player": "Walker Kessler",
-   "status": "Out",
-   "note": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
+   "status": "Questionable",
+   "note": "Kessler (illness) is listed as questionable for Saturday's game in Chicago."
   },
   {
    "team": "LAL",
    "player": "Chris Manon",
    "status": "Day-To-Day",
    "note": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Mond"
+  },
+  {
+   "team": "MEM",
+   "player": "Karim Lopez",
+   "status": "Out",
+   "note": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest"
   },
   {
    "team": "MEM",
@@ -387,12 +405,6 @@
    "player": "Quinten Post",
    "status": "Out",
    "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player": "Karim Lopez",
-   "status": "Out",
-   "note": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
   },
   {
    "team": "MEM",
@@ -420,6 +432,12 @@
   },
   {
    "team": "MIA",
+   "player": "Pelle Larsson",
+   "status": "Day-To-Day",
+   "note": "Larsson will come off the bench for Thursday's game against the Thunder."
+  },
+  {
+   "team": "MIA",
    "player": "Tim Hardaway Jr.",
    "status": "Day-To-Day",
    "note": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
@@ -427,8 +445,8 @@
   {
    "team": "MIL",
    "player": "Ryan Rollins",
-   "status": "Questionable",
-   "note": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers."
+   "status": "Out",
+   "note": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia."
   },
   {
    "team": "MIL",
@@ -450,15 +468,21 @@
   },
   {
    "team": "MIN",
-   "player": "Jaylen Clark",
-   "status": "Out",
-   "note": "Clark (hamstring) is out for Thursday's game against Denver."
+   "player": "Terrence Shannon Jr.",
+   "status": "Questionable",
+   "note": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers."
   },
   {
    "team": "MIN",
    "player": "Bones Hyland",
    "status": "Out",
-   "note": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
+   "note": "Hyland (ankle) is out for Saturday's game against the Pacers."
+  },
+  {
+   "team": "MIN",
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "note": "Clark (hamstring) is out for Thursday's game against Denver."
   },
   {
    "team": "MIN",
@@ -474,33 +498,33 @@
   },
   {
    "team": "MIN",
-   "player": "Terrence Shannon Jr.",
-   "status": "Out",
-   "note": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
-  },
-  {
-   "team": "MIN",
    "player": "Anthony Edwards",
    "status": "Out",
    "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
   },
   {
    "team": "NO",
+   "player": "Herbert Jones",
+   "status": "Questionable",
+   "note": "Jones (ankle) is listed as questionable for Saturday's game against the Heat."
+  },
+  {
+   "team": "NO",
+   "player": "Saddiq Bey",
+   "status": "Probable",
+   "note": "Bey (illness) is listed as probable for Saturday's game versus Miami."
+  },
+  {
+   "team": "NO",
    "player": "Zion Williamson",
-   "status": "Day-To-Day",
-   "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
+   "status": "Probable",
+   "note": "Williamson (back) is listed as probable for Saturday's game against the Heat."
   },
   {
    "team": "NO",
    "player": "Michael Porter Jr.",
-   "status": "Out",
-   "note": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
-  },
-  {
-   "team": "NO",
-   "player": "Herbert Jones",
-   "status": "Out",
-   "note": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+   "status": "Questionable",
+   "note": "Porter (illness) is listed as questionable for Saturday's game against Miami."
   },
   {
    "team": "NY",
@@ -727,14 +751,8 @@
   {
    "team": "TOR",
    "player": "Jakob Poeltl",
-   "status": "Questionable",
-   "note": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
-  },
-  {
-   "team": "TOR",
-   "player": "Immanuel Quickley",
-   "status": "Questionable",
-   "note": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
+   "status": "Out",
+   "note": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
   },
   {
    "team": "TOR",
@@ -798,6 +816,12 @@
   },
   {
    "team": "WSH",
+   "player": "Will Riley",
+   "status": "Out",
+   "note": "Riley (head) is listed as out for Friday's game against the Spurs."
+  },
+  {
+   "team": "WSH",
    "player": "Draymond Green",
    "status": "Out",
    "note": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of"
@@ -813,12 +837,6 @@
    "player": "Kristaps Porzingis",
    "status": "Out",
    "note": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charan"
-  },
-  {
-   "team": "WSH",
-   "player": "Will Riley",
-   "status": "Questionable",
-   "note": "Riley (head) is listed as questionable for Friday's game against the Spurs."
   },
   {
    "team": "WSH",
@@ -847,30 +865,6 @@
  ],
  "roster_moves": [],
  "odds": {
-  "SAS@WAS": {
-   "book": "DraftKings",
-   "open_spread": 13.5,
-   "spread": 11.5,
-   "open_total": 218.5,
-   "total": 216.5,
-   "ml_home_open": 630.0,
-   "ml_home": 412.0,
-   "ml_away_open": -940.0,
-   "ml_away": -548.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 12.0,
-    "spread": 12.0,
-    "dec_home_open": 7.1,
-    "dec_home": 5.2,
-    "dec_away_open": 1.11,
-    "dec_away": 1.17
-   }
-  },
   "ORL@DET": {
    "book": "DraftKings",
    "open_spread": -7.5,
@@ -890,9 +884,9 @@
     "open_spread": -7.0,
     "spread": -6.0,
     "dec_home_open": 1.38,
-    "dec_home": 1.39,
+    "dec_home": 1.38,
     "dec_away_open": 3.1,
-    "dec_away": 3.05
+    "dec_away": 3.1
    }
   },
   "LAC@TOR": {
@@ -900,15 +894,15 @@
    "open_spread": -7.5,
    "spread": -9.5,
    "open_total": 217.5,
-   "total": 217.5,
+   "total": 218.5,
    "ml_home_open": -336.0,
-   "ml_home": -382.0,
+   "ml_home": -392.0,
    "ml_away_open": 270.0,
-   "ml_away": 302.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -114.0,
-   "under_odds": -106.0,
+   "ml_away": 310.0,
+   "spread_odds_home": -109.0,
+   "spread_odds_away": -111.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -8.0,
@@ -922,25 +916,25 @@
   "PHI@MIL": {
    "book": "DraftKings",
    "open_spread": 11.5,
-   "spread": 12.5,
+   "spread": 11.5,
    "open_total": 224.5,
    "total": 229.5,
    "ml_home_open": 447.0,
-   "ml_home": 411.0,
+   "ml_home": 402.0,
    "ml_away_open": -610.0,
-   "ml_away": -545.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -532.0,
+   "spread_odds_home": -110.0,
+   "spread_odds_away": -110.0,
+   "over_odds": -113.0,
+   "under_odds": -107.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 11.0,
-    "spread": 12.0,
+    "spread": 11.5,
     "dec_home_open": 5.5,
-    "dec_home": 5.2,
+    "dec_home": 5.0,
     "dec_away_open": 1.16,
-    "dec_away": 1.17
+    "dec_away": 1.18
    }
   },
   "DAL@HOU": {
@@ -950,9 +944,9 @@
    "open_total": 222.5,
    "total": 219.5,
    "ml_home_open": -1180.0,
-   "ml_home": -710.0,
+   "ml_home": -750.0,
    "ml_away_open": 740.0,
-   "ml_away": 510.0,
+   "ml_away": 532.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
    "over_odds": -110.0,
@@ -972,23 +966,35 @@
    "open_spread": 7.5,
    "spread": 8.5,
    "open_total": 223.5,
-   "total": 224.5,
+   "total": 223.5,
    "ml_home_open": 236.0,
-   "ml_home": 242.0,
+   "ml_home": 261.0,
    "ml_away_open": -290.0,
-   "ml_away": -298.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
+   "ml_away": -324.0,
+   "spread_odds_home": -109.0,
+   "spread_odds_away": -111.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 6.0,
     "spread": 8.5,
     "dec_home_open": 3.3,
-    "dec_home": 3.5,
+    "dec_home": 3.55,
     "dec_away_open": 1.35,
-    "dec_away": 1.32
+    "dec_away": 1.31
+   }
+  },
+  "SAS@WAS": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 12.0,
+    "spread": 12.0,
+    "dec_home_open": 7.1,
+    "dec_home": 5.2,
+    "dec_away_open": 1.11,
+    "dec_away": 1.17
    }
   }
  }
