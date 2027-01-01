@@ -141,15 +141,21 @@
   },
   {
    "team": "BOS",
-   "player": "Jayson Tatum",
-   "status": "Day-To-Day",
-   "note": "Tatum finished Wednesday's 115-100 win over Chicago with 24 points (6-14 FG, 2-8 3Pt, 10-13 FT), six rebounds, 10 assist"
+   "player": "Mitchell Robinson",
+   "status": "Questionable",
+   "note": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
   },
   {
    "team": "BOS",
    "player": "Devin Carter",
-   "status": "Day-To-Day",
-   "note": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site repor"
+   "status": "Doubtful",
+   "note": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+  },
+  {
+   "team": "BOS",
+   "player": "Jayson Tatum",
+   "status": "Questionable",
+   "note": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
   },
   {
    "team": "BKN",
@@ -502,26 +508,20 @@
   {
    "team": "NO",
    "player": "Herbert Jones",
-   "status": "Questionable",
-   "note": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
+   "status": "Out",
+   "note": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+  },
+  {
+   "team": "NO",
+   "player": "Michael Porter Jr.",
+   "status": "Out",
+   "note": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
   },
   {
    "team": "NO",
    "player": "Zion Williamson",
    "status": "Out",
    "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
-  },
-  {
-   "team": "NO",
-   "player": "Saddiq Bey",
-   "status": "Questionable",
-   "note": "Bey (illness) is questionable for Thursday's game against the Lakers."
-  },
-  {
-   "team": "NO",
-   "player": "Michael Porter Jr.",
-   "status": "Questionable",
-   "note": "Porter (illness) is questionable for Thursday's game against the Lakers."
   },
   {
    "team": "NY",
@@ -639,6 +639,12 @@
   },
   {
    "team": "PHX",
+   "player": "Dejounte Murray",
+   "status": "Out",
+   "note": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
+  },
+  {
+   "team": "PHX",
    "player": "Koa Peat",
    "status": "Out",
    "note": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers."
@@ -672,6 +678,12 @@
    "player": "Shaedon Sharpe",
    "status": "Out",
    "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+  },
+  {
+   "team": "SAC",
+   "player": "Domantas Sabonis",
+   "status": "Day-To-Day",
+   "note": "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Jo"
   },
   {
    "team": "SAC",
@@ -753,9 +765,15 @@
   },
   {
    "team": "UTAH",
+   "player": "Josh Green",
+   "status": "Out",
+   "note": "Green (ankle) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTAH",
    "player": "Ace Bailey",
    "status": "Out",
-   "note": "Bailey logged 12 points (5-10 FG, 0-3 3Pt, 2-2 FT), four rebounds and five assists across 32 minutes in Wednesday's 115-"
+   "note": "Bailey (hip) won't play in Friday's game against the Celtics."
   },
   {
    "team": "UTAH",
@@ -780,12 +798,6 @@
    "player": "Harrison Ingram",
    "status": "Day-To-Day",
    "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
-  },
-  {
-   "team": "UTAH",
-   "player": "Josh Green",
-   "status": "Out",
-   "note": "Green (ankle) was cleared to return to practice Saturday."
   },
   {
    "team": "UTAH",
@@ -850,72 +862,24 @@
  ],
  "roster_moves": [],
  "odds": {
-  "LAL@NOP": {
-   "book": "Draft Kings",
-   "open_spread": 12.5,
-   "spread": 10.5,
-   "open_total": 227.5,
-   "total": 226.5,
-   "ml_home_open": 447.0,
-   "ml_home": 398.0,
-   "ml_away_open": -610.0,
-   "ml_away": -524.0,
-   "spread_odds_home": -114.0,
-   "spread_odds_away": -106.0,
-   "over_odds": -108.0,
-   "under_odds": -112.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 12.0,
-    "spread": 10.0,
-    "dec_home_open": 5.5,
-    "dec_home": 5.1,
-    "dec_away_open": 1.16,
-    "dec_away": 1.18
-   }
-  },
-  "MIA@OKC": {
-   "book": "Draft Kings",
-   "open_spread": -1.5,
-   "spread": -2.5,
-   "open_total": 230.5,
-   "total": 226.5,
-   "ml_home_open": -126.0,
-   "ml_home": -130.0,
-   "ml_away_open": 106.0,
-   "ml_away": 110.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -115.0,
-   "under_odds": -106.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -2.5,
-    "spread": -2.5,
-    "dec_home_open": 1.72,
-    "dec_home": 1.73,
-    "dec_away_open": 2.15,
-    "dec_away": 2.14
-   }
-  },
   "NYK@PHX": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 2.5,
    "spread": 1.5,
    "open_total": 212.5,
    "total": 214.5,
    "ml_home_open": 111.0,
-   "ml_home": -101.0,
+   "ml_home": 101.0,
    "ml_away_open": -131.0,
-   "ml_away": -117.0,
-   "spread_odds_home": -113.0,
-   "spread_odds_away": -107.0,
-   "over_odds": -112.0,
-   "under_odds": -108.0,
+   "ml_away": -119.0,
+   "spread_odds_home": -109.0,
+   "spread_odds_away": -110.0,
+   "over_odds": -115.0,
+   "under_odds": -105.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 2.5,
-    "spread": 2.0,
+    "spread": 1.5,
     "dec_home_open": 2.1,
     "dec_home": 2.0,
     "dec_away_open": 1.76,
@@ -992,6 +956,30 @@
     "dec_home": 2.68,
     "dec_away_open": 1.53,
     "dec_away": 1.49
+   }
+  },
+  "LAL@NOP": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 12.0,
+    "spread": 11.0,
+    "dec_home_open": 5.5,
+    "dec_home": 5.5,
+    "dec_away_open": 1.16,
+    "dec_away": 1.16
+   }
+  },
+  "MIA@OKC": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -2.5,
+    "spread": -2.5,
+    "dec_home_open": 1.72,
+    "dec_home": 1.73,
+    "dec_away_open": 2.15,
+    "dec_away": 2.14
    }
   }
  }
