@@ -5,7 +5,8 @@ Two messages a day, each sent once (data/state/notify_state.json remembers what 
   review  after yesterday's results are applied (post-game step): every game's score, whether the favourite
           covered (击穿) the closing spread, over / under, the model's pre-game probabilities and the paper ledger
   sim     in the first run within SIM_LEAD_MIN of the day's first tip-off, right after that run refreshed those games:
-          every game's model score, the favourite's cover probability (pure model / blend) and the over probability
+          every game's model score, the favourite's cover probability (pure model / blend), the over probability and
+          the injury report for rotation players (from the slate that run just fetched)
 
 Needs the repository secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID (passed to the workflow as environment
 variables). Without them nothing is due and nothing is sent. A failed send is retried by the next run.
@@ -26,6 +27,11 @@ STALE_MIN = 180             # a simulation older than this before tip-off is mar
 STAR_PP = 0.08              # mark probabilities at least this far from 50% with ★
 MAX_LEN = 3900              # Telegram allows 4096 characters per message
 FOOTER = "盘口数据只用于模型评估，不构成投注建议。"
+# injury lines in the simulation push: rotation players only (season minutes per game), most minutes first
+STATUS_CN = {"Out": "缺阵", "Doubtful": "大概率缺阵", "Questionable": "出战成疑", "Day-To-Day": "每日观察",
+             "Probable": "大概率出战"}
+INJ_MIN_MPG = 12
+INJ_MAX_PER_TEAM = 5
 
 
 def _jload(p, d):
@@ -159,6 +165,56 @@ def review_text(date_iso):
     return "\n".join(head + body + tail)
 
 
+# ------------------------------------------------------------------ injuries
+def _player_mpg():
+    """{normalised name: [(team, season minutes per game)]}, from the model's player table (raw snapshot +
+    box-score updates + roster moves); players without a game this season are absent."""
+    import model as M
+    out = {}
+    for p in M.load_players().values():
+        gp = float(p.get("gp") or 0)
+        if gp > 0:
+            out.setdefault(M.norm_name(p.get("name") or ""), []).append((p.get("team"), float(p.get("min") or 0) / gp))
+    return out
+
+
+def injuries_by_team(date_iso):
+    """{team: [(player, status_cn, mpg)]} from the day's slate (refreshed before tip-off), rotation players only.
+    Long-term absentees who have not played this season are not listed: the model already plays without them.
+    None when there is no injury report or no player table, so the message says nothing rather than "no injuries"."""
+    slate = _jload(os.path.join(INPUTS, f"slate_{date_iso.replace('-', '')}.json"), {})
+    if "injuries" not in slate:
+        return None
+    rows = [i for i in slate["injuries"] or [] if i.get("status") in STATUS_CN and i.get("player")]
+    try:
+        import model as M
+        mpg = _player_mpg() if rows else {}
+    except Exception:  # noqa: BLE001  (no player table: leave the injury lines out rather than fail the push)
+        return None
+    out = {}
+    for i in rows:
+        team = M.norm_team(i.get("team") or "")
+        cands = mpg.get(M.norm_name(i["player"])) or []
+        same = [m for t, m in cands if t == team]
+        m = max(same or [m for _, m in cands] or [0.0])
+        if m >= INJ_MIN_MPG:
+            out.setdefault(team, []).append((i["player"], STATUS_CN[i["status"]], m))
+    return {t: sorted(v, key=lambda r: -r[2]) for t, v in out.items()}
+
+
+def _injury_line(inj, away, home):
+    if inj is None:
+        return []
+    parts = []
+    for team in (away, home):
+        rows = inj.get(team) or []
+        if rows:
+            shown = "、".join(f"{n} {s}（{m:.0f}分钟）" for n, s, m in rows[:INJ_MAX_PER_TEAM])
+            more = f" 等{len(rows)}人" if len(rows) > INJ_MAX_PER_TEAM else ""
+            parts.append(f"{team} {shown}{more}")
+    return ["  伤停：" + ("；".join(parts) if parts else "两队无主要伤停")]
+
+
 # ------------------------------------------------------------------ simulation (today)
 def sim_text(date_iso, now_utc=None):
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
@@ -171,6 +227,7 @@ def sim_text(date_iso, now_utc=None):
     upd = dt.datetime.fromisoformat(latest).astimezone(ET).strftime("%H:%M") if latest else "—"
     md = dt.date.fromisoformat(date_iso).strftime("%m-%d")
     out, started = [f"🏀 {md} 模拟（{len(rows)} 场，数据更新于美东 {upd}）", ""], []
+    inj = injuries_by_team(date_iso)
     for tip, key, p in rows:
         away, home = key.split("@")
         mk, vm, bl = p.get("market") or {}, p.get("vs_market") or {}, p.get("blend") or {}
@@ -203,10 +260,12 @@ def sim_text(date_iso, now_utc=None):
         mv = (p.get("movement") or {}).get("spread_vs_model")
         mv_s = {"with_model": "盘口走势与模型同向", "against_model": "盘口走势与模型反向"}.get(mv, "")
         out += [title, f"  模型 {p['mean_away']:.0f}-{p['mean_home']:.0f}（主胜 {_pc(p.get('p_home'))}）",
-                f"  {spread_s}", f"  {total_s}"] + ([f"  {mv_s}"] if mv_s else [])
+                f"  {spread_s}", f"  {total_s}"] + ([f"  {mv_s}"] if mv_s else []) + \
+               _injury_line(inj, away, home)
     if started:
         out += ([""] if len(out) > 2 else []) + started
-    out += ["", FOOTER]
+    out += [""] + ([f"伤停只列本季场均 {INJ_MIN_MPG} 分钟以上的球员，括号里是场均上场时间；本季还没出场的长期伤病不列。"]
+                   if inj is not None else []) + [FOOTER]
     return "\n".join(out)
 
 

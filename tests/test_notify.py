@@ -35,9 +35,11 @@ class NotifyTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
         self.state = os.path.join(self.tmp, "state")
+        self.inputs = os.path.join(self.tmp, "inputs")
         os.makedirs(self.state)
+        os.makedirs(self.inputs)
         self.patches = [mock.patch.object(NT, "STATE", self.state), mock.patch.object(auto, "STATE", self.state),
-                        mock.patch.dict(os.environ, ENV)]
+                        mock.patch.object(NT, "INPUTS", self.inputs), mock.patch.dict(os.environ, ENV)]
         for p in self.patches:
             p.start()
         # yesterday (ET) = 12-28: three finished games; today = 12-29: two games at 19:00 and 22:00 ET
@@ -144,6 +146,7 @@ class NotifyTest(unittest.TestCase):
     def test_sim_text(self):
         now = dt.datetime(2026, 12, 29, 22, 30, tzinfo=UTC)
         text = NT.sim_text("2026-12-29", now)
+        self.assertNotIn("伤停", text)                                     # no slate: no injury lines, no "none"
         lines = text.splitlines()
         self.assertTrue(lines[0].startswith("🏀 12-29 模拟（2 场"))
         i = lines.index("19:00 PHI@CHA")
@@ -152,6 +155,29 @@ class NotifyTest(unittest.TestCase):
         self.assertIn("22:00 DEN@LAC（未刷新）", lines)                  # simulated 8.5 h before tip-off
         later = NT.sim_text("2026-12-29", dt.datetime(2026, 12, 30, 1, 0, tzinfo=UTC))
         self.assertIn("19:00 PHI@CHA 已开赛（模型 108-107）", later)
+
+    def test_sim_injuries(self):
+        # slate uses ESPN codes (WSH-style "CHA" is the same in both); minutes per game come from the player table
+        with open(os.path.join(self.inputs, "slate_20261229.json"), "w") as f:
+            json.dump({"date": "2026-12-29", "games": [], "injuries": [
+                {"team": "PHI", "player": "Joel Embiid", "status": "Out", "note": ""},
+                {"team": "PHI", "player": "Tyrese Maxey", "status": "Questionable", "note": ""},
+                {"team": "PHI", "player": "Deep Bench", "status": "Out", "note": ""},       # 5 min: not listed
+                {"team": "PHI", "player": "Season Long", "status": "Out", "note": ""},      # no game this season
+                {"team": "CHA", "player": "LaMelo Ball", "status": "Day-To-Day", "note": ""},
+                {"team": "GS", "player": "Steph Curry", "status": "Out", "note": ""},       # not in today's games
+            ]}, f)
+        mpg = {"joelembiid": [("PHI", 31.6)], "tyresemaxey": [("PHI", 37.2)], "deepbench": [("PHI", 5.0)],
+               "lameloball": [("CHA", 30.4)], "stephcurry": [("GSW", 32.0)]}
+        with mock.patch.object(NT, "_player_mpg", return_value=mpg):
+            self.assertIn("GSW", NT.injuries_by_team("2026-12-29"))            # ESPN code GS -> GSW
+            lines = NT.sim_text("2026-12-29", dt.datetime(2026, 12, 29, 22, 30, tzinfo=UTC)).splitlines()
+        i = lines.index("19:00 PHI@CHA")
+        inj = next(l for l in lines[i:] if "伤停：" in l)
+        self.assertEqual(inj.strip(), "伤停：PHI Tyrese Maxey 出战成疑（37分钟）、Joel Embiid 缺阵（32分钟）；"
+                                      "CHA LaMelo Ball 每日观察（30分钟）")
+        j = lines.index("22:00 DEN@LAC（未刷新）")
+        self.assertIn("伤停：两队无主要伤停", [l.strip() for l in lines[j + 1:j + 7]])
 
     def test_chunks_split_on_lines(self):
         text = "\n".join("x" * 50 for _ in range(200))
