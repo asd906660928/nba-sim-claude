@@ -150,11 +150,42 @@ class NotifyTest(unittest.TestCase):
         lines = text.splitlines()
         self.assertTrue(lines[0].startswith("🏀 12-29 模拟（2 场"))
         i = lines.index("19:00 PHI@CHA")
-        # away favourite PHI -1.5: P(PHI covers) = 1 - P(CHA +1.5 covers) = 40 %, ★ (10 pp from 50 %)
-        self.assertIn("热门 PHI -1.5（初盘 PHI -2.5）击穿 模型 40%★ / 融合 50%", lines[i + 2])
+        # away favourite PHI -1.5: P(PHI covers) = 1 - P(CHA +1.5 covers) = 40 %; no odds stored -> the line is 50 %
+        self.assertEqual([l.strip() for l in lines[i + 2:i + 6]], [
+            "热门 PHI -1.5（初盘 PHI -2.5）",
+            "击穿：盘口 50%（无赔率，按 50%）｜模型按 -1.5 算 40% / 融合 50%",
+            "偏离 -10pp，还没有同等偏离的历史记录",
+            "判断：没有证据表明盘口偏了"])
         self.assertIn("22:00 DEN@LAC（未刷新）", lines)                  # simulated 8.5 h before tip-off
         later = NT.sim_text("2026-12-29", dt.datetime(2026, 12, 30, 1, 0, tzinfo=UTC))
         self.assertIn("19:00 PHI@CHA 已开赛（模型 108-107）", later)
+
+    def test_market_verdict(self):
+        # spread odds: CHA +1.5 at -120, PHI -1.5 at +100 -> no-vig P(CHA covers) = 0.5455 / (0.5455 + 0.5) = 52.2 %,
+        # so the line gives PHI 47.8 %; the model gives PHI 40 % -> 8 pp under the line
+        log = self.read("prediction_log.json")
+        log["dates"]["2026-12-29"]["PHI@CHA"]["market"].update(spread_odds_home=-120, spread_odds_away=100)
+        self.write("prediction_log.json", log)
+        self.assertAlmostEqual(NT._devig(-120, 100), 0.5455 / 1.0455, places=3)
+
+        def block():
+            lines = NT.sim_text("2026-12-29", dt.datetime(2026, 12, 29, 22, 30, tzinfo=UTC)).splitlines()
+            i = lines.index("19:00 PHI@CHA")
+            return [l.strip() for l in lines[i + 3:i + 6]]
+
+        # past calls 8-12 pp from 50 %: the model's side came in 40/50 in the back-test, but only 9/20 live
+        rows = lambda k, n: [dict(p_cover_open=0.60, cover_open=1)] * k + [dict(p_cover_open=0.60, cover_open=-1)] * (n - k)
+        self.write("backtest_pit.json", {"rows": rows(40, 50)})
+        cal_log = self.read("calibration_log.json")
+        cal_log["days"].append({"date": "2026-12-20", "games": rows(9, 20)})
+        self.write("calibration_log.json", cal_log)
+        self.assertEqual(block(), ["击穿：盘口 48%（赔率去水）｜模型按 -1.5 算 40% / 融合 50%",
+                                   "偏离 -8pp，历史上同等偏离时模型那边赢盘 80%（回测 50 场）、45%（实盘 20 场）",
+                                   "判断：没有证据表明盘口偏了"])
+        # live record agrees (16/20): both lower bounds above 50 % -> the line is called off, against PHI
+        cal_log["days"][-1]["games"] = rows(16, 20)
+        self.write("calibration_log.json", cal_log)
+        self.assertEqual(block()[2], "判断：盘口可能高估 PHI 击穿")
 
     def test_sim_injuries(self):
         # slate uses ESPN codes (WSH-style "CHA" is the same in both); minutes per game come from the player table
@@ -177,7 +208,7 @@ class NotifyTest(unittest.TestCase):
         self.assertEqual(inj.strip(), "伤停：PHI Tyrese Maxey 出战成疑（37分钟）、Joel Embiid 缺阵（32分钟）；"
                                       "CHA LaMelo Ball 每日观察（30分钟）")
         j = lines.index("22:00 DEN@LAC（未刷新）")
-        self.assertIn("伤停：两队无主要伤停", [l.strip() for l in lines[j + 1:j + 7]])
+        self.assertIn("伤停：两队无主要伤停", [l.strip() for l in lines[j + 1:j + 10]])
 
     def test_chunks_split_on_lines(self):
         text = "\n".join("x" * 50 for _ in range(200))

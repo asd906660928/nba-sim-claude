@@ -5,8 +5,11 @@ Two messages a day, each sent once (data/state/notify_state.json remembers what 
   review  after yesterday's results are applied (post-game step): every game's score, whether the favourite
           covered (击穿) the closing spread, over / under, the model's pre-game probabilities and the paper ledger
   sim     in the first run within SIM_LEAD_MIN of the day's first tip-off, right after that run refreshed those games:
-          every game's model score, the favourite's cover probability (pure model / blend), the over probability and
-          the injury report for rotation players (from the slate that run just fetched)
+          every game's model score; for the spread and the total, the line's own probability (odds with the margin
+          removed) next to the model's at that same line (pure model / blend), how far apart they are, how past calls
+          that far from the line came in (back-test and live), and a verdict: the line is called off only when both
+          records clearly favour the model; plus the injury report for rotation players (from the slate that run
+          just fetched)
 
 Needs the repository secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID (passed to the workflow as environment
 variables). Without them nothing is due and nothing is sent. A failed send is retried by the next run.
@@ -24,7 +27,9 @@ INPUTS = os.path.join(ROOT, "data", "inputs")
 ET = ZoneInfo("America/New_York")
 SIM_LEAD_MIN = 100          # same as auto.REFRESH_WINDOW_MIN: the run that refreshes the first games also sends
 STALE_MIN = 180             # a simulation older than this before tip-off is marked 未刷新
-STAR_PP = 0.08              # mark probabilities at least this far from 50% with ★
+# market vs model: past games are grouped by how far the model's probability was from the line's
+AGREE_PP = 0.04             # closer than this, the model agrees with the line
+DEV_BUCKETS = [(0.0, 0.04), (0.04, 0.08), (0.08, 0.12), (0.12, 0.20), (0.20, 1.01)]
 MAX_LEN = 3900              # Telegram allows 4096 characters per message
 FOOTER = "盘口数据只用于模型评估，不构成投注建议。"
 # injury lines in the simulation push: rotation players only (season minutes per game), most minutes first
@@ -54,10 +59,6 @@ def configured():
 # ------------------------------------------------------------------ formatting helpers
 def _pc(p):
     return "—" if p is None else f"{p * 100:.0f}%"
-
-
-def _star(p):
-    return "★" if p is not None and abs(p - 0.5) >= STAR_PP else ""
 
 
 def _line(x):
@@ -215,6 +216,60 @@ def _injury_line(inj, away, home):
     return ["  伤停：" + ("；".join(parts) if parts else "两队无主要伤停")]
 
 
+# ------------------------------------------------------------------ market vs model
+def _devig(odds_a, odds_b):
+    """P(side a) from two American odds with the bookmaker's margin removed; None without odds."""
+    if odds_a is None or odds_b is None:
+        return None
+    imp = [100 / (o + 100) if o > 0 else -o / (-o + 100) for o in (odds_a, odds_b)]
+    return imp[0] / (imp[0] + imp[1])
+
+
+def _wilson_lo(k, n, z=1.96):
+    if n == 0:
+        return 0.0
+    p = k / n
+    return (p + z * z / (2 * n) - z * ((p * (1 - p) + z * z / (4 * n)) / n) ** 0.5) / (1 + z * z / n)
+
+
+def market_history():
+    """Past model calls at the opening line, as (model probability, 1 if that outcome happened else 0):
+    {"spread"|"total": {"回测": [...], "实盘": [...]}}. 回测 = leak-free back-test (data/state/backtest_pit.json),
+    实盘 = the live record since the model went live (calibration_log). Pushes are left out. The lines were about
+    -110 both ways, so the market's probability then was about 50%."""
+    pit = _jload(os.path.join(STATE, "backtest_pit.json"), {}).get("rows") or []
+    live = [g for d in _jload(os.path.join(STATE, "calibration_log.json"), {"days": []})["days"] for g in d["games"]]
+    out = {}
+    for market, pk, rk in (("spread", "p_cover_open", "cover_open"), ("total", "p_over_open", "over_open")):
+        out[market] = {src: [(g[pk], 1 if g[rk] == 1 else 0) for g in rows
+                             if g.get(pk) is not None and g.get(rk) in (1, -1)]
+                       for src, rows in (("回测", pit), ("实盘", live))}
+    return out
+
+
+def _judge(p_model, p_market, hist, what, over_s, under_s):
+    """(deviation line, verdict) for one market. `what` is 赢盘 / 兑现; over_s / under_s say which way the line errs.
+    The line is called off only when, in both the back-test and the live record, past games with a deviation this
+    large saw the model's side come in clearly more than half the time (95% lower bound above 50%)."""
+    if p_model is None:
+        return None, "模型没有这一项"
+    mkt = 0.5 if p_market is None else p_market
+    d = round((p_model - mkt) * 100)          # grouped by the deviation as shown, in whole percentage points
+    dev_s = f"偏离 {d:+d}pp" if d else "偏离 0pp"
+    if abs(d) / 100 < AGREE_PP:
+        return None, f"模型与盘口基本一致（{dev_s}）"
+    lo, hi = next(b for b in DEV_BUCKETS if b[0] <= abs(d) / 100 < b[1])
+    rec, evidence = [], True
+    for src in ("回测", "实盘"):
+        sel = [(p, y) for p, y in hist.get(src, []) if lo <= abs(p - 0.5) < hi]
+        k, n = sum((p > 0.5) == (y == 1) for p, y in sel), len(sel)
+        if n:
+            rec.append(f"{k / n * 100:.0f}%（{src} {n} 场）")
+        evidence = evidence and n > 0 and _wilson_lo(k, n) > 0.5
+    line = f"{dev_s}，历史上同等偏离时模型那边{what} " + "、".join(rec) if rec else f"{dev_s}，还没有同等偏离的历史记录"
+    return line, ((under_s if d > 0 else over_s) if evidence else "没有证据表明盘口偏了")
+
+
 # ------------------------------------------------------------------ simulation (today)
 def sim_text(date_iso, now_utc=None):
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
@@ -228,6 +283,7 @@ def sim_text(date_iso, now_utc=None):
     md = dt.date.fromisoformat(date_iso).strftime("%m-%d")
     out, started = [f"🏀 {md} 模拟（{len(rows)} 场，数据更新于美东 {upd}）", ""], []
     inj = injuries_by_team(date_iso)
+    hist = market_history()
     for tip, key, p in rows:
         away, home = key.split("@")
         mk, vm, bl = p.get("market") or {}, p.get("vs_market") or {}, p.get("blend") or {}
@@ -241,30 +297,47 @@ def sim_text(date_iso, now_utc=None):
             started.append(f"{tip_s} {key} 已开赛（模型 {p['mean_away']:.0f}-{p['mean_home']:.0f}）")
             continue
         sp, osp = mk.get("spread"), mk.get("open_spread")
+        p_home_mkt = _devig(mk.get("spread_odds_home"), mk.get("spread_odds_away"))
+        odds_s = "赔率去水" if p_home_mkt is not None else "无赔率，按 50%"
         fav, need = _fav(sp, away, home)
         pm, pb = _fav_cover_p(vm.get("p_cover_cur"), sp), _fav_cover_p(bl.get("p_cover_cur"), sp)
-        if fav:
-            ofav, oneed = _fav(osp, away, home)
-            open_s = f"{ofav} -{oneed:g}" if ofav else ("平手" if osp is not None else "—")
-            spread_s = f"热门 {fav} -{need:g}（初盘 {open_s}）击穿 模型 {_pc(pm)}{_star(pm)} / 融合 {_pc(pb)}{_star(pb)}"
-        elif sp is not None:
-            spread_s = f"平手盘 主队赢盘 模型 {_pc(pm)}{_star(pm)} / 融合 {_pc(pb)}{_star(pb)}"
+        pk = _fav_cover_p(p_home_mkt, sp)
+        if sp is None:
+            spread_lines = ["让分：暂无盘口"]
         else:
-            spread_s = "让分：暂无盘口"
+            if fav:
+                ofav, oneed = _fav(osp, away, home)
+                open_s = f"{ofav} -{oneed:g}" if ofav else ("平手" if osp is not None else "—")
+                head, side, at = f"热门 {fav} -{need:g}（初盘 {open_s}）", "击穿", f"-{need:g}"
+                off = (f"盘口可能高估 {fav} 击穿", f"盘口可能低估 {fav} 击穿")
+            else:
+                head, side, at = f"平手盘（主队 {home}）", "主队赢盘", "平手盘"
+                off = (f"盘口可能高估 {home} 赢盘", f"盘口可能低估 {home} 赢盘")
+            dev_l, verdict = _judge(pm, pk, hist["spread"], "赢盘", *off)
+            spread_lines = [head, f"{side}：盘口 {_pc(pk if pk is not None else 0.5)}（{odds_s}）｜"
+                                  f"模型按 {at} 算 {_pc(pm)} / 融合 {_pc(pb)}"] + \
+                           ([dev_l] if dev_l else []) + [f"判断：{verdict}"]
         tt, ot = mk.get("total"), mk.get("open_total")
         po, pbo = vm.get("p_over_cur"), bl.get("p_over_cur")
-        total_s = (f"总分 {tt:g}（初盘 {ot:g}）大分 模型 {_pc(po)}{_star(po)} / 融合 {_pc(pbo)}{_star(pbo)}"
-                   if tt is not None and ot is not None else
-                   f"总分 {tt:g} 大分 模型 {_pc(po)}{_star(po)} / 融合 {_pc(pbo)}{_star(pbo)}" if tt is not None
-                   else "总分：暂无盘口")
+        if tt is None:
+            total_lines = ["总分：暂无盘口"]
+        else:
+            p_over_mkt = _devig(mk.get("over_odds"), mk.get("under_odds"))
+            dev_l, verdict = _judge(po, p_over_mkt, hist["total"], "兑现", "盘口可能高估大分", "盘口可能低估大分")
+            open_t = f"（初盘 {ot:g}）" if ot is not None else ""
+            total_lines = [f"总分 {tt:g}{open_t}｜大分：盘口 {_pc(p_over_mkt if p_over_mkt is not None else 0.5)}｜"
+                           f"模型 {_pc(po)} / 融合 {_pc(pbo)}",
+                           f"大小判断：{verdict}" + (f"｜{dev_l}" if dev_l else "")]
         mv = (p.get("movement") or {}).get("spread_vs_model")
         mv_s = {"with_model": "盘口走势与模型同向", "against_model": "盘口走势与模型反向"}.get(mv, "")
-        out += [title, f"  模型 {p['mean_away']:.0f}-{p['mean_home']:.0f}（主胜 {_pc(p.get('p_home'))}）",
-                f"  {spread_s}", f"  {total_s}"] + ([f"  {mv_s}"] if mv_s else []) + \
+        out += [title, f"  模型 {p['mean_away']:.0f}-{p['mean_home']:.0f}（主胜 {_pc(p.get('p_home'))}）"] + \
+               [f"  {x}" for x in spread_lines + total_lines] + ([f"  {mv_s}"] if mv_s else []) + \
                _injury_line(inj, away, home)
     if started:
         out += ([""] if len(out) > 2 else []) + started
-    out += [""] + ([f"伤停只列本季场均 {INJ_MIN_MPG} 分钟以上的球员，括号里是场均上场时间；本季还没出场的长期伤病不列。"]
+    out += ["", "盘口概率由赔率去掉抽水得出；模型按盘口当前的让分和总分模拟。历史来自零泄漏回测（每天只用当天以前的数据）"
+                "和实盘记录；同等偏离在回测和实盘里模型那边都明显超过一半时，才判断盘口可能偏了。"] + \
+           ([f"伤停只列本季场均 {INJ_MIN_MPG} 分钟以上的球员，括号里是场均上场时间；本季还没出场的长期伤病不列。"]
                    if inj is not None else []) + [FOOTER]
     return "\n".join(out)
 
