@@ -822,12 +822,6 @@
   },
   {
    "team": "WSH",
-   "player": "Alex Sarr",
-   "status": "Questionable",
-   "note": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
-  },
-  {
-   "team": "WSH",
    "player": "Kyshawn George",
    "status": "Out",
    "note": "George (right groin strain) is out for Friday's game against the Spurs."
@@ -856,15 +850,15 @@
   "SAS@WAS": {
    "book": "DraftKings",
    "open_spread": 13.5,
-   "spread": 12.5,
+   "spread": 11.5,
    "open_total": 218.5,
    "total": 216.5,
    "ml_home_open": 630.0,
-   "ml_home": 404.0,
+   "ml_home": 412.0,
    "ml_away_open": -940.0,
-   "ml_away": -534.0,
-   "spread_odds_home": -116.0,
-   "spread_odds_away": -104.0,
+   "ml_away": -548.0,
+   "spread_odds_home": -108.0,
+   "spread_odds_away": -112.0,
    "over_odds": -107.0,
    "under_odds": -113.0,
    "nba": {
