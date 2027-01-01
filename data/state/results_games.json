@@ -2164,6 +2164,177 @@
     "Brandon Schwab",
     "JD Ralls"
    ]
+  },
+  {
+   "gid": "0022600477",
+   "date": "2026-12-31",
+   "home": "CHA",
+   "away": "SAS",
+   "hpts": 93,
+   "apts": 115,
+   "hposs": 93,
+   "aposs": 93,
+   "hfta": 18,
+   "afta": 25,
+   "hpf": 21,
+   "apf": 18,
+   "refs": [
+    "Zach Zarba",
+    "Kevin Cutler",
+    "Robert Hussey"
+   ]
+  },
+  {
+   "gid": "0022600478",
+   "date": "2026-12-31",
+   "home": "ATL",
+   "away": "MIL",
+   "hpts": 128,
+   "apts": 111,
+   "hposs": 101,
+   "aposs": 103,
+   "hfta": 13,
+   "afta": 15,
+   "hpf": 14,
+   "apf": 16,
+   "refs": [
+    "Kevin Scott",
+    "Andy Nagy",
+    "Chelisa Painter"
+   ]
+  },
+  {
+   "gid": "0022600479",
+   "date": "2026-12-31",
+   "home": "CLE",
+   "away": "LAC",
+   "hpts": 135,
+   "apts": 123,
+   "hposs": 102,
+   "aposs": 103,
+   "hfta": 24,
+   "afta": 27,
+   "hpf": 24,
+   "apf": 17,
+   "refs": [
+    "Ray Acosta",
+    "Eric Dalen",
+    "Brent Haskill"
+   ]
+  },
+  {
+   "gid": "0022600480",
+   "date": "2026-12-31",
+   "home": "IND",
+   "away": "ORL",
+   "hpts": 110,
+   "apts": 135,
+   "hposs": 102,
+   "aposs": 103,
+   "hfta": 23,
+   "afta": 22,
+   "hpf": 23,
+   "apf": 21,
+   "refs": [
+    "Josh Tiven",
+    "Eric Lewis",
+    "Tyler Ricks"
+   ]
+  },
+  {
+   "gid": "0022600481",
+   "date": "2026-12-31",
+   "home": "MIN",
+   "away": "DEN",
+   "hpts": 114,
+   "apts": 123,
+   "hposs": 110,
+   "aposs": 103,
+   "hfta": 24,
+   "afta": 33,
+   "hpf": 25,
+   "apf": 20,
+   "refs": [
+    "James Capers",
+    "Sha'Rae Mitchell",
+    "Matt Myers"
+   ]
+  },
+  {
+   "gid": "0022600482",
+   "date": "2026-12-31",
+   "home": "SAC",
+   "away": "BKN",
+   "hpts": 105,
+   "apts": 129,
+   "hposs": 98,
+   "aposs": 103,
+   "hfta": 18,
+   "afta": 20,
+   "hpf": 19,
+   "apf": 19,
+   "refs": [
+    "Tyler Ford",
+    "Brian Forte",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "gid": "0022600483",
+   "date": "2026-12-31",
+   "home": "NOP",
+   "away": "LAL",
+   "hpts": 111,
+   "apts": 116,
+   "hposs": 102,
+   "aposs": 104,
+   "hfta": 28,
+   "afta": 29,
+   "hpf": 23,
+   "apf": 23,
+   "refs": [
+    "JB DeRosa",
+    "Jacyn Goble",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "gid": "0022600484",
+   "date": "2026-12-31",
+   "home": "OKC",
+   "away": "MIA",
+   "hpts": 114,
+   "apts": 109,
+   "hposs": 99,
+   "aposs": 97,
+   "hfta": 28,
+   "afta": 30,
+   "hpf": 21,
+   "apf": 27,
+   "refs": [
+    "Mitchell Ervin",
+    "Bill Kennedy",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "gid": "0022600485",
+   "date": "2026-12-31",
+   "home": "PHX",
+   "away": "NYK",
+   "hpts": 121,
+   "apts": 102,
+   "hposs": 93,
+   "aposs": 92,
+   "hfta": 23,
+   "afta": 30,
+   "hpf": 24,
+   "apf": 21,
+   "refs": [
+    "Justin Van Duyne",
+    "Brandon Schwab",
+    "Dannica Baroody"
+   ]
   }
  ]
 }
