@@ -636,12 +636,6 @@
   },
   {
    "team": "PHX",
-   "player": "Dejounte Murray",
-   "status": "Day-To-Day",
-   "note": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
-  },
-  {
-   "team": "PHX",
    "player": "Koa Peat",
    "status": "Out",
    "note": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers."
@@ -679,8 +673,8 @@
   {
    "team": "SAC",
    "player": "De'Andre Hunter",
-   "status": "Day-To-Day",
-   "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
+   "status": "Questionable",
+   "note": "Hunter (hip) is listed as questionable for Saturday's game against the Suns."
   },
   {
    "team": "SAC",
@@ -853,80 +847,8 @@
  ],
  "roster_moves": [],
  "odds": {
-  "ORL@DET": {
-   "book": "Draft Kings",
-   "open_spread": -7.5,
-   "spread": -6.5,
-   "open_total": 210.5,
-   "total": 213.5,
-   "ml_home_open": -260.0,
-   "ml_home": -259.0,
-   "ml_away_open": 214.0,
-   "ml_away": 212.0,
-   "spread_odds_home": -112.0,
-   "spread_odds_away": -108.0,
-   "over_odds": -107.0,
-   "under_odds": -113.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -7.0,
-    "spread": -6.0,
-    "dec_home_open": 1.38,
-    "dec_home": 1.38,
-    "dec_away_open": 3.1,
-    "dec_away": 3.1
-   }
-  },
-  "LAC@TOR": {
-   "book": "Draft Kings",
-   "open_spread": -7.5,
-   "spread": -9.5,
-   "open_total": 217.5,
-   "total": 219.5,
-   "ml_home_open": -336.0,
-   "ml_home": -392.0,
-   "ml_away_open": 270.0,
-   "ml_away": 310.0,
-   "spread_odds_home": -109.0,
-   "spread_odds_away": -111.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -8.0,
-    "spread": -9.5,
-    "dec_home_open": 1.28,
-    "dec_home": 1.26,
-    "dec_away_open": 3.8,
-    "dec_away": 4.0
-   }
-  },
-  "PHI@MIL": {
-   "book": "Draft Kings",
-   "open_spread": 11.5,
-   "spread": 11.5,
-   "open_total": 224.5,
-   "total": 230.5,
-   "ml_home_open": 447.0,
-   "ml_home": 402.0,
-   "ml_away_open": -610.0,
-   "ml_away": -532.0,
-   "spread_odds_home": -106.0,
-   "spread_odds_away": -114.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": 11.0,
-    "spread": 12.5,
-    "dec_home_open": 5.5,
-    "dec_home": 5.0,
-    "dec_away_open": 1.16,
-    "dec_away": 1.18
-   }
-  },
   "DAL@HOU": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": -16.5,
    "spread": -13.5,
    "open_total": 222.5,
@@ -935,10 +857,10 @@
    "ml_home": -750.0,
    "ml_away_open": 740.0,
    "ml_away": 530.0,
-   "spread_odds_home": -108.0,
-   "spread_odds_away": -112.0,
-   "over_odds": -105.0,
-   "under_odds": -115.0,
+   "spread_odds_home": -113.0,
+   "spread_odds_away": -107.0,
+   "over_odds": -110.0,
+   "under_odds": -110.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -15.5,
@@ -950,15 +872,15 @@
    }
   },
   "BOS@UTA": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "open_spread": 7.5,
    "spread": 8.5,
    "open_total": 223.5,
    "total": 223.5,
    "ml_home_open": 236.0,
-   "ml_home": 261.0,
+   "ml_home": 270.0,
    "ml_away_open": -290.0,
-   "ml_away": -324.0,
+   "ml_away": -336.0,
    "spread_odds_home": -109.0,
    "spread_odds_away": -111.0,
    "over_odds": -110.0,
@@ -968,9 +890,9 @@
     "open_spread": 6.0,
     "spread": 8.5,
     "dec_home_open": 3.3,
-    "dec_home": 3.55,
+    "dec_home": 3.7,
     "dec_away_open": 1.35,
-    "dec_away": 1.31
+    "dec_away": 1.29
    }
   },
   "SAS@WAS": {
@@ -983,6 +905,42 @@
     "dec_home": 5.2,
     "dec_away_open": 1.11,
     "dec_away": 1.17
+   }
+  },
+  "ORL@DET": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -7.0,
+    "spread": -6.0,
+    "dec_home_open": 1.38,
+    "dec_home": 1.38,
+    "dec_away_open": 3.1,
+    "dec_away": 3.1
+   }
+  },
+  "LAC@TOR": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -8.0,
+    "spread": -9.5,
+    "dec_home_open": 1.28,
+    "dec_home": 1.26,
+    "dec_away_open": 3.8,
+    "dec_away": 4.0
+   }
+  },
+  "PHI@MIL": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": 11.0,
+    "spread": 11.5,
+    "dec_home_open": 5.5,
+    "dec_home": 5.1,
+    "dec_away_open": 1.16,
+    "dec_away": 1.18
    }
   }
  }

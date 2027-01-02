@@ -1,6 +1,6 @@
 # NBA 模拟日报 2027-01-01
 
-更新时间：01-01 19:24（美东）；本次运行：refresh ORL@DET,LAC@TOR,PHI@MIL,DAL@HOU
+更新时间：01-01 20:24（美东）；本次运行：refresh DAL@HOU,BOS@UTA
 
 ## 赛果对比（2026-12-31）
 
@@ -29,7 +29,7 @@
 | LAC@TOR | 19:30 | 108.0-109.4 | 54.6% | +1.3 / 217.4 | 主-7.5→-9.5 / 217.5→219.5 | 106-112（主胜 68.2%） |
 | PHI@MIL | 20:00 | 117.8-108.2 | 21.6% | -9.6 / 226.1 | 主+11.5→+11.5 / 224.5→230.5 | 118-107（主胜 19.4%） |
 | DAL@HOU | 20:30 | 104.4-115.9 | 81.3% | +11.5 / 220.3 | 主-16.5→-13.5 / 222.5→219.5 | 103-118（主胜 87.5%） |
-| BOS@UTA | 21:30 | 114.2-106.3 | 27.3% | -7.9 / 220.5 | 主+7.5→+8.5 / 223.5→225.5 | 115-107（主胜 29.3%） |
+| BOS@UTA | 21:30 | 113.9-107.0 | 30.0% | -7.0 / 220.9 | 主+7.5→+8.5 / 223.5→223.5 | 114-108（主胜 33.2%） |
 
 ## 盘口走势
 
@@ -37,11 +37,11 @@
 - **ORL@DET**：让分 主-7.5 → 主-6.5，向魔术移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 210.5 → 213.5，升 3 分；独赢去水后主胜率 69.4% → 69.2%；模型相对初盘更看好活塞 3.1 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；总分朝模型的反方向走
 - **LAC@TOR**：让分 主-7.5 → 主-9.5，向猛龙移动 2 分；NBA 官方赔率源同方向移动，两家一致；总分 217.5 → 219.5，升 2 分；独赢去水后主胜率 74.0% → 76.6%；模型相对初盘更看好快船 6.2 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣
 - **PHI@MIL**：让分 主+11.5 → 主+11.5，基本没动；总分 224.5 → 230.5，升 6 分；独赢去水后主胜率 17.5% → 19.1%；模型相对初盘更看好雄鹿 1.9 分；总分走向和模型一致
-- **DAL@HOU**：让分 主-16.5 → 主-13.5，向独行侠移动 3 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 219.5，降 3 分；独赢去水后主胜率 88.6% → 84.8%；模型相对初盘更看好独行侠 5.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致；与上次模拟相比，模型分差变化 +3.0（伤病名单更新）
-- **BOS@UTA**：让分 主+7.5 → 主+8.5，向凯尔特人移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 223.5 → 225.5，升 2 分；独赢去水后主胜率 28.6% → 25.4%；模型和初盘的分差判断基本一致；总分朝模型的反方向走
+- **DAL@HOU**：让分 主-16.5 → 主-13.5，向独行侠移动 3 分；NBA 官方赔率源同方向移动，两家一致；总分 222.5 → 219.5，降 3 分；独赢去水后主胜率 88.6% → 84.8%；模型相对初盘更看好独行侠 5.0 分；让分走向和模型一致：市场后来的资金和信息与模型同向；总分走向和模型一致
+- **BOS@UTA**：让分 主+7.5 → 主+8.5，向凯尔特人移动 1 分；NBA 官方赔率源同方向移动，两家一致；总分 223.5 → 223.5，基本没动；独赢去水后主胜率 28.6% → 26.0%；模型相对初盘更看好爵士 0.5 分；让分朝模型的反方向走：市场可能掌握模型没有的信息（伤病、轮换、休息），模型这边的判断要打折扣；与上次模拟相比，模型分差变化 +0.9（伤病名单更新）
 - 历史参考：让分移动 ≥1 分时，结果落在移动方向的比例 55.3%（73/132）；走势与模型反向时，模型那边命中 46.4%（26/56）。样本还小。
 
-伤停：De'Aaron Fox（Out）、Keldon Johnson（Out）、Julian Champagnie（Out）、Stephon Castle（Out）、Kyshawn George（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、John Collins（Out）、Cade Cunningham（Out）、Darius Garland（Out）、Baba Miller（Out）、Jakob Poeltl（Out）、Scottie Barnes（Out）、Kentavious Caldwell-Pope（Out）、VJ Edgecombe（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Kyrie Irving（Out）、Caleb Martin（Out）、P.J. Washington（Out）、Daniel Gafford（Out）、Cooper Flagg（Out）、Marcus Smart（Out）、Jusuf Nurkić（Out）、Jaxson Hayes（Out）、Josh Green（Out）、Ace Bailey（Out）、Darryn Peterson（Out）
+伤停：De'Aaron Fox（Out）、Keldon Johnson（Out）、Julian Champagnie（Out）、Stephon Castle（Out）、Kyshawn George（Out）、Goga Bitadze（Out）、Franz Wagner（Out）、Paolo Banchero（Out）、John Collins（Out）、Cade Cunningham（Out）、Darius Garland（Out）、Baba Miller（Out）、Jakob Poeltl（Out）、Scottie Barnes（Out）、Kentavious Caldwell-Pope（Out）、VJ Edgecombe（Out）、Myles Turner（Out）、Kyle Kuzma（Out）、Ryan Rollins（Out）、Jaime Jaquez Jr.（Out）、Kyrie Irving（Out）、Caleb Martin（Out）、P.J. Washington（Out）、Daniel Gafford（Out）、Cooper Flagg（Out）、Marcus Smart（Out）、Jayson Tatum（Out）、Mitchell Robinson（Out）、Jusuf Nurkić（Out）、Jaxson Hayes（Out）、Josh Green（Out）、Ace Bailey（Out）、Darryn Peterson（Out）
 
 ## 账本
 
