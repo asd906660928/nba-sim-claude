@@ -132,12 +132,6 @@
   },
   {
    "team": "CHA",
-   "player": "Grant Williams",
-   "status": "Out",
-   "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
-  },
-  {
-   "team": "CHA",
    "player": "Kon Knueppel",
    "status": "Out",
    "note": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni o"
@@ -240,6 +234,12 @@
   },
   {
    "team": "DEN",
+   "player": "Kris Dunn",
+   "status": "Suspension",
+   "note": "Dunn is in the starting lineup for Thursday's game versus the Timberwolves."
+  },
+  {
+   "team": "DEN",
    "player": "Derrick Jones Jr.",
    "status": "Out",
    "note": "Jones (adductor) is listed as out for Saturday's game versus the Knicks."
@@ -282,27 +282,27 @@
   },
   {
    "team": "GS",
-   "player": "Brandin Podziemski",
+   "player": "De'Anthony Melton",
    "status": "Out",
-   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ES"
+   "note": "Melton (knee) has been ruled out for Saturday's game against Brooklyn."
   },
   {
    "team": "GS",
    "player": "Gary Payton II",
-   "status": "Day-To-Day",
-   "note": "Payton (knee) is out for Wednesday's game against the Rockets."
+   "status": "Out",
+   "note": "Payton (knee) has been ruled out for Saturday's game against the Nets."
   },
   {
    "team": "GS",
    "player": "Stephen Curry",
    "status": "Day-To-Day",
-   "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's "
+   "note": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Fr"
   },
   {
    "team": "GS",
-   "player": "De'Anthony Melton",
+   "player": "Brandin Podziemski",
    "status": "Out",
-   "note": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
+   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ES"
   },
   {
    "team": "GS",
@@ -654,6 +654,12 @@
   },
   {
    "team": "POR",
+   "player": "Ja Morant",
+   "status": "Questionable",
+   "note": "Morant (illness) is listed as questionable for Saturday's game versus Boston."
+  },
+  {
+   "team": "POR",
    "player": "Chris Youngblood",
    "status": "Day-To-Day",
    "note": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-10"
@@ -847,48 +853,24 @@
  ],
  "roster_moves": [],
  "odds": {
-  "DAL@HOU": {
-   "book": "DraftKings",
-   "open_spread": -16.5,
-   "spread": -13.5,
-   "open_total": 222.5,
-   "total": 219.5,
-   "ml_home_open": -1180.0,
-   "ml_home": -750.0,
-   "ml_away_open": 740.0,
-   "ml_away": 530.0,
-   "spread_odds_home": -113.0,
-   "spread_odds_away": -107.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
-   "nba": {
-    "book": "Caliente",
-    "open_spread": -15.5,
-    "spread": -13.5,
-    "dec_home_open": 1.09,
-    "dec_home": 1.13,
-    "dec_away_open": 7.9,
-    "dec_away": 6.2
-   }
-  },
   "BOS@UTA": {
    "book": "DraftKings",
    "open_spread": 7.5,
    "spread": 8.5,
    "open_total": 223.5,
-   "total": 223.5,
+   "total": 224.5,
    "ml_home_open": 236.0,
    "ml_home": 270.0,
    "ml_away_open": -290.0,
    "ml_away": -336.0,
    "spread_odds_home": -109.0,
    "spread_odds_away": -111.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "over_odds": -107.0,
+   "under_odds": -113.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 6.0,
-    "spread": 8.5,
+    "spread": 9.5,
     "dec_home_open": 3.3,
     "dec_home": 3.7,
     "dec_away_open": 1.35,
@@ -941,6 +923,18 @@
     "dec_home": 5.1,
     "dec_away_open": 1.16,
     "dec_away": 1.18
+   }
+  },
+  "DAL@HOU": {
+   "book": "",
+   "nba": {
+    "book": "Caliente",
+    "open_spread": -15.5,
+    "spread": -13.5,
+    "dec_home_open": 1.09,
+    "dec_home": 1.13,
+    "dec_away_open": 7.9,
+    "dec_away": 6.2
    }
   }
  }
