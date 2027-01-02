@@ -12780,7 +12780,7 @@
     "gid": "0022600491",
     "tip_utc": "2027-01-02T02:30:00Z",
     "run_type": "refresh",
-    "locked": false,
+    "locked": true,
     "market": {
      "open_spread": 7.5,
      "spread": 8.5,
@@ -12846,7 +12846,8 @@
       "spread": 8.5,
       "total_line": 223.5
      }
-    ]
+    ],
+    "locked_utc": "2027-01-02T05:54:32+00:00"
    }
   }
  }

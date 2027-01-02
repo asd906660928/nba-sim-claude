@@ -2335,6 +2335,120 @@
     "Brandon Schwab",
     "Dannica Baroody"
    ]
+  },
+  {
+   "gid": "0022600486",
+   "date": "2027-01-01",
+   "home": "WAS",
+   "away": "SAS",
+   "hpts": 101,
+   "apts": 120,
+   "hposs": 97,
+   "aposs": 97,
+   "hfta": 22,
+   "afta": 27,
+   "hpf": 20,
+   "apf": 15,
+   "refs": [
+    "Ray Acosta",
+    "Jason Goldenberg",
+    "Tyler Ricks"
+   ]
+  },
+  {
+   "gid": "0022600487",
+   "date": "2027-01-01",
+   "home": "DET",
+   "away": "ORL",
+   "hpts": 119,
+   "apts": 104,
+   "hposs": 94,
+   "aposs": 94,
+   "hfta": 18,
+   "afta": 24,
+   "hpf": 21,
+   "apf": 20,
+   "refs": [
+    "Gediminas Petraitis",
+    "Natalie Sago",
+    "Phenizee Ransom"
+   ]
+  },
+  {
+   "gid": "0022600488",
+   "date": "2027-01-01",
+   "home": "TOR",
+   "away": "LAC",
+   "hpts": 130,
+   "apts": 95,
+   "hposs": 103,
+   "aposs": 102,
+   "hfta": 27,
+   "afta": 23,
+   "hpf": 20,
+   "apf": 23,
+   "refs": [
+    "Karl Lane",
+    "Tre Maddox",
+    "Simone Jelks"
+   ]
+  },
+  {
+   "gid": "0022600489",
+   "date": "2027-01-01",
+   "home": "MIL",
+   "away": "PHI",
+   "hpts": 101,
+   "apts": 113,
+   "hposs": 93,
+   "aposs": 91,
+   "hfta": 22,
+   "afta": 29,
+   "hpf": 22,
+   "apf": 17,
+   "refs": [
+    "Marc Davis",
+    "Jonathan Sterling",
+    "Biniam Maru"
+   ]
+  },
+  {
+   "gid": "0022600490",
+   "date": "2027-01-01",
+   "home": "HOU",
+   "away": "DAL",
+   "hpts": 104,
+   "apts": 114,
+   "hposs": 96,
+   "aposs": 93,
+   "hfta": 17,
+   "afta": 29,
+   "hpf": 22,
+   "apf": 21,
+   "refs": [
+    "James Williams",
+    "Nate Green",
+    "Ashley Moyer-Gleich"
+   ]
+  },
+  {
+   "gid": "0022600491",
+   "date": "2027-01-01",
+   "home": "UTA",
+   "away": "BOS",
+   "hpts": 107,
+   "apts": 121,
+   "hposs": 98,
+   "aposs": 103,
+   "hfta": 21,
+   "afta": 24,
+   "hpf": 23,
+   "apf": 22,
+   "refs": [
+    "John Goble",
+    "John Butler",
+    "JD Ralls"
+   ]
   }
  ]
 }
