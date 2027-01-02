@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NBA 比赛模拟中心</title>
+<meta name="claude:search" content="每日 NBA 比赛模拟预测看板：逐回合蒙特卡洛模型给出每场比赛的预测比分、胜率、首发与轮换分钟、裁判尺度和一场完整的模拟实况。页面还有赛后校准记录、球员能力值表、球队战术与教练倾向、裁判数据。钢灰面板配黑白和警示红，像赛场记分台。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#fff,#1f2327);--ink:light-dark(#0d0f10,#eef1f3);--mute:light-dark(#56606a,#9aa4ad);--line:light-dark(#b9c1c8,#2f353b);--red:#e8251a;--blk:light-dark(#0d0f10,#000);--soft:light-dark(#eef1f4,#262b30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Inter Tight","Noto Sans SC",sans-serif;font-weight:700;letter-spacing:-.01em}
+h2{font-size:22px;margin:0 0 12px}h3{font-size:17px;margin:0 0 8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{color:var(--mute);font-weight:600;font-size:13px}td:first-child,th:first-child{text-align:left}
+pre,.scroll{overflow-x:auto}
+button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 12px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.mute{color:var(--mute)}.red{color:var(--red)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--blk);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:14px}
+header h1{font-size:40px;line-height:1.05;margin:0}
+header p{margin:6px 0 0;color:#b9c1c8;font-size:15px}
+#meta{font-size:14px;color:#d5dbe0;text-align:right}
+#meta b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:20px}
+nav{background:var(--blk);border-top:1px solid #2a2f34;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:#d5dbe0;text-decoration:none;padding:12px 14px;min-height:44px;display:flex;align-items:center;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+nav a[aria-current=page]{color:#fff;border-color:var(--red)}
+</style>
+<header><div class="wrap">
+  <div><h1>NBA 比赛模拟中心</h1><p>逐回合蒙特卡洛模型 · 每天赛前模拟、记录，赛后用真实赛果校准迭代</p></div>
+  <div id="meta">载入中…</div>
+</div></header>
+<nav><div class="wrap">
+  <a href="#games">比赛预测</a><a href="#calibration">校准与回测</a><a href="#ledger">账本</a><a href="#players">球员能力值</a><a href="#teams">球队与教练</a><a href="#refs">裁判</a><a href="#method">模型说明</a>
+</div></nav>
+
+<style>
+main{padding:18px 0 48px}
+.view{display:none}.view.on{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.daybar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.daybar .d{font-family:"Inter Tight",sans-serif;font-size:24px;font-weight:700;min-width:7.5em;text-align:center}
+.top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:14px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.read{background:var(--blk);color:#fff;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.read .teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:8px}
+.read .tm{font-size:20px;font-weight:700}.read .tm small{display:block;color:#9aa4ad;font-size:13px;font-weight:500}
+.read .sc{font-family:"Inter Tight",sans-serif;font-size:56px;line-height:1;font-weight:700;text-align:center;white-space:nowrap}
+.read .r{text-align:right}
+.pbar{display:flex;height:34px;border-radius:6px;overflow:hidden;font-weight:700;font-size:14px}
+.pbar span{display:flex;align-items:center;padding:0 10px;white-space:nowrap}
+.pbar .a{background:#4a535c;color:#fff}.pbar .h{background:var(--red);color:#fff;justify-content:flex-end}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kv div{background:#1d2226;border-radius:6px;padding:8px 10px}.kv b{display:block;font-family:"Inter Tight",sans-serif;font-size:20px}.kv span{font-size:12px;color:#9aa4ad}
+.act{border:2px solid var(--red);border-radius:8px;padding:8px 10px;font-weight:600}
+.strips{display:flex;flex-direction:column;gap:8px}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;width:100%;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.strip[aria-pressed=true]{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.strip .s{font-family:"Inter Tight",sans-serif;font-size:20px;font-weight:700;white-space:nowrap}
+.strip .p{font-size:13px;color:var(--mute);text-align:right;white-space:nowrap}
+.strip .h{text-align:right}
+</style>
+<main><div class="wrap">
+<section class="view" id="v-games">
+  <div class="daybar"><button id="prev" aria-label="前一天">◀</button><div class="d" id="dlabel">—</div><button id="next" aria-label="后一天">▶</button><span class="mute" id="dinfo"></span></div>
+  <div class="top"><div class="read" id="readout"><p>载入中…</p></div><div class="strips" id="strips"></div></div>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.facts{display:grid;grid-template-columns:7em minmax(0,1fr);gap:6px 12px;font-size:15px}
+.facts dt{color:var(--mute)}.facts dd{margin:0}
+.tag{display:inline-block;background:var(--soft);border-radius:4px;padding:1px 8px;margin:2px 4px 2px 0;font-size:13px}
+.hist{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:end;gap:2px;height:120px;margin-top:8px}
+.hist i{display:block;background:#4a535c;border-radius:2px 2px 0 0}.hist i.h{background:var(--red)}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.minbar{display:inline-block;height:10px;background:var(--red);border-radius:2px;vertical-align:middle;margin-right:6px}
+.st{font-weight:700}
+</style>
+
+<style>
+.mode{display:flex;gap:6px}.mode button{background:#1d2226;color:#d5dbe0;border-color:#3a4148;min-height:36px;font-size:14px}
+.mode button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#mkt td.hl,#mkt th.hl{background:var(--soft)}
+.disc{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+  <div class="card" id="mktcard" style="margin-top:14px"><h3>盘口对照 <span class="mute" style="font-weight:500;font-size:14px">以初盘为锚的融合模拟 · 盘口只用来检验和校准模型</span></h3><div class="scroll"><table id="mkt"></table></div>
+    <h3 style="margin-top:14px">盘口走势</h3><ul id="mvnotes" style="margin:4px 0 0;padding-inline-start:1.2em;font-size:15px"></ul><p class="disc" id="mvbase"></p><p class="disc" id="mktnote"></p></div>
+  <div class="grid2">
+    <div class="card"><h3>关键因素</h3><dl class="facts" id="facts"></dl></div>
+    <div class="card"><h3>分节预测与分差分布</h3><div class="scroll"><table id="qtab"></table></div><div class="hist" id="hist"></div><div class="axis"><span>客队大胜</span><span>0</span><span>主队大胜</span></div><p class="mute" id="histnote" style="font-size:13px;margin:6px 0 0"></p></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3 id="rotA">客队轮换</h3><div class="scroll"><table id="boxA"></table></div></div>
+    <div class="card"><h3 id="rotH">主队轮换</h3><div class="scroll"><table id="boxH"></table></div></div>
+  </div>
+
+<style>
+.pbpbar{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pbpbar button[aria-pressed=true]{background:var(--blk);color:#fff;border-color:var(--blk)}
+#pbp{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+#pbp div{display:grid;grid-template-columns:5.6em 4.6em minmax(0,1fr);gap:8px;padding:5px 10px;border-bottom:1px solid var(--line);font-size:14px}
+#pbp div.sc{font-weight:600}#pbp div.q{background:var(--soft);font-weight:700}
+#pbp .c{color:var(--mute);font-variant-numeric:tabular-nums}#pbp .s{font-variant-numeric:tabular-nums;font-weight:600}
+</style>
+  <div class="card" style="margin-top:14px">
+    <h3>模拟实况 <span class="mute" style="font-weight:500;font-size:14px" id="repsrc">从全部模拟里挑出比分最接近平均预测的一场，逐回合回放</span></h3>
+    <div class="scroll"><table id="repq"></table></div>
+    <div class="grid2" style="margin-top:0"><div><h3 id="repA" style="margin-top:12px"></h3><div class="scroll"><table id="repBoxA"></table></div></div><div><h3 id="repH" style="margin-top:12px"></h3><div class="scroll"><table id="repBoxH"></table></div></div></div>
+    <div class="pbpbar" id="pbpf"></div>
+    <div id="pbp"></div>
+  </div>
+</section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-family:"Inter Tight",sans-serif;font-size:30px;line-height:1.1}.kpi span{color:var(--mute);font-size:13px}
+.ok{color:#1a8a3a;font-weight:700}.bad{color:var(--red);font-weight:700}
+</style>
+<section class="view" id="v-calibration">
+  <h2>预测到底准不准</h2>
+  <div class="kpis" id="kpis"></div>
+  <p class="mute" id="btnote" style="font-size:14px"></p>
+  <div class="card" style="margin-bottom:14px" id="pitcard" hidden><h3>零泄漏滚动回测 <span class="mute" style="font-weight:500;font-size:14px">每个日期只用此前的比赛重建模型</span></h3><div class="kpis" id="pitkpis" style="margin-bottom:8px"></div><div class="scroll"><table id="pittab"></table></div><p class="disc" id="pitnote"></p></div>
+  <div class="card" style="margin-bottom:14px"><h3>模型 vs 盘口</h3><div class="kpis" id="mkpis" style="margin-bottom:8px"></div><div class="grid2" style="margin-top:0"><div class="scroll"><table id="mtab"></table></div><div class="scroll"><table id="wtab"></table></div></div><p class="disc" id="mnote"></p></div>
+  <div class="card" style="margin-bottom:14px"><h3>每日赛后校准记录</h3><div class="scroll"><table id="clog"></table></div><p class="mute" id="clognote" style="font-size:14px;margin:8px 0 0"></p></div>
+  <div class="grid2" style="margin-top:0">
+    <div class="card"><h3>当前全局参数</h3><div class="scroll"><table id="ptab"></table></div></div>
+    <div class="card"><h3>回测：最近比赛预测 vs 实际</h3><div class="scroll" style="max-height:520px;overflow:auto"><table id="bttab"></table></div></div>
+  </div>
+</section>
+
+<section class="view" id="v-ledger">
+  <h2>账本</h2>
+  <p class="mute" style="font-size:14px;margin-top:-6px">记录事后结果，不构成投注建议。每笔按当时的盘口和赔率结算，打平需要的命中率在 -110 赔率下约 52.4%。</p>
+  <div class="card" style="margin-bottom:14px"><h3>我的投注 <span class="mute" style="font-weight:500;font-size:14px">固定 5 / 10 美元，赛后自动结算</span></h3><div class="kpis" id="bkpis"></div><div class="scroll"><table id="btab"></table></div><div class="scroll" style="margin-top:10px"><table id="bmon"></table></div></div>
+  <div class="card" style="margin-bottom:14px"><h3>模型模拟账本 <span class="mute" style="font-weight:500;font-size:14px">每场按预测当时的盘口记虚拟 5 美元，从 12 月 18 日开始</span></h3><div class="scroll"><table id="ptab2"></table></div><div class="scroll" style="max-height:420px;overflow:auto;margin-top:10px"><table id="prows"></table></div></div>
+  <div class="card"><h3>盘口走势事后兑现了多少</h3><div class="scroll"><table id="mvtab"></table></div><p class="disc" id="mvtnote"></p></div>
+</section>
+
+<section class="view" id="v-players">
+  <h2>球员能力值 <span class="mute" style="font-size:15px;font-weight:500">40–99 分，按本赛季有效样本百分位换算，小样本已向联盟均值收缩</span></h2>
+  <div class="daybar"><input id="q" placeholder="搜索球员" aria-label="搜索球员" style="width:220px"><select id="tsel" aria-label="球队"></select><span class="mute" id="pinfo"></span></div>
+  <div class="card"><div class="scroll"><table id="ptable"></table></div>
+  <div class="daybar" style="margin:10px 0 0"><button id="pp">上一页</button><span id="pgl" class="mute"></span><button id="pn">下一页</button></div></div>
+</section>
+
+<section class="view" id="v-teams">
+  <h2>球队战术风格与教练倾向</h2>
+  <p class="mute" style="font-size:14px;margin-top:-6px">战术频率来自本赛季比赛的战术类型统计（占全部回合的百分比），标签由节奏、战术分布、防守允许的出手区域和轮换深度自动生成。模型修正 = 模拟无法用球员数据解释、由真实比赛校准出的每百回合进攻/防守修正。</p>
+  <div class="card"><div class="scroll"><table id="ttable" class="stack"></table></div></div>
+</section>
+
+<section class="view" id="v-refs">
+  <h2>裁判吹罚风格与尺度</h2>
+  <p class="mute" style="font-size:14px;margin-top:-6px" id="refnote"></p>
+  <div class="card"><div class="scroll"><table id="rtable"></table></div></div>
+</section>
+
+<style>
+.doc{max-width:820px}.doc p,.doc li{font-size:16px}.doc h3{margin-top:22px}
+</style>
+<section class="view" id="v-method">
+  <div class="doc">
+  <h2>模型怎么工作</h2>
+  <p>每场比赛模拟 4000 次。每一次都从跳球打到终场哨，每个回合依次决定：是否快攻、谁持球、是否失误或被抢断、谁出手、在哪个区域出手（篮下 / 中投 / 底角三分 / 弧顶三分）、是否被犯规、命中与否、助攻、封盖、前后场篮板，并同步走表。统计 4000 场的结果，得到胜率、平均比分、分差和总分分布、球员数据期望。最后挑出比分最接近平均预测的一场，做成完整的模拟实况。</p>
+  <h3>输入了哪些数据</h3>
+  <ul>
+    <li><b>球员能力</b>：本赛季分区投篮命中率与出手分布、罚球、使用率、失误率、助攻率、前后场篮板率、抢断、盖帽、犯规倾向、对位防守（被防守者命中率差值、护框），以及近 10 场状态。所有数据都按样本量向位置均值收缩，避免小样本失真。</li>
+    <li><b>球队战术</b>：节奏、快攻频率、单打 / 挡拆 / 定点 / 空切等 10 类战术频率，防守允许的篮下与三分出手比例、制造失误能力。</li>
+    <li><b>教练倾向</b>：首发和轮换由近期首发次数、近 10 场分钟和最近一场的阵容决定；轮换深度、主力负荷、垃圾时间撤主力、关键时刻派最强五人、落后时战术犯规、领先时消耗时间都写进了比赛逻辑。</li>
+    <li><b>裁判</b>：用本赛季每场比赛的裁判组、罚球数和犯规数做岭回归，同时剔除两队自身的犯规倾向，得到每位裁判的尺度和主场倾向；当天的三人裁判组按合计效应影响犯规概率。</li>
+    <li><b>伤病与状态</b>：伤病报告状态换算成出场概率（缺阵 0、存疑 50%、大概率缺阵 15%、可能出战 88%），每次模拟单独抽签决定谁出场，再重新分配分钟。另外考虑背靠背、新交易球员角色未定。</li>
+  </ul>
+  <h3>每天的流程</h3>
+  <ul>
+    <li><b>赛前</b>：拉取当天赛程、裁判安排（美东时间 9 点公布）和最新伤病，模拟每场比赛并记录到预测日志。已开赛的比赛不再改预测。</li>
+    <li><b>赛后</b>：拉取前一天的最终比分和完整技术统计，与预测对比，按误差调整：球队进攻 / 防守修正（卡尔曼式增益）、全局效率和节奏、主场优势、裁判尺度、胜率温度系数；再把球员的技术统计计入赛季数据和近期状态。每次调整都会提高模型版本号，在「校准与回测」页留下记录。</li>
+  </ul>
+  <h3>盘口对照与融合模拟</h3>
+  <p>每天收集盘口的初盘和当前盘：DraftKings 的让分、总分和独赢（经 ESPN 获取），以及 NBA 官方赔率源（cdn.nba.com，当前为 Caliente）的让分与独赢。每场比赛跑两套模拟：</p>
+  <ul>
+    <li><b>纯模型</b>：只用球员、球队、教练、裁判、伤病数据，和盘口无关，用来和盘口比较谁更准。</li>
+    <li><b>融合模拟</b>：把模型的分差、总分和初盘的让分、总分按权重混合成目标（初始为模型 35%、初盘 65%），再微调两队的命中率系数，让 4000 次模拟的平均分差和总分落到目标上，然后输出胜率、赢盘和大分概率、球员数据和模拟实况。</li>
+  </ul>
+  <p>赛后同时比较纯模型、初盘、收盘、融合四者的分差和总分误差，以及模型站在初盘哪一边的命中率。融合权重用全部赛前记录做带收缩的最小二乘重新估计：模型持续比初盘更准，权重才会上调。</p>
+  <h3>盘口走势分析</h3>
+  <p>每天赛前两次抓盘口（下午一次、开赛前约 40 分钟一次），对比初盘和当前盘：让分和总分移动了多少、DraftKings 和 NBA 官方赔率源是否同向、移动方向和模型是否一致、独赢隐含胜率怎么变、两次模拟之间模型因伤病名单更新变了多少。</p>
+  <p>盘口有没有在"诱导"投注方向，无法直接观测：没有公开数据能看到每边的投注金额，也看不到庄家的意图。能检验的是走势事后兑现了多少——历史上让分移动 1 分以上的比赛，结果有多大比例落在移动的那一边；以及模型和走势反向时，模型那边表现如何。这些比例都附 95% 区间，随比赛积累每天更新。</p>
+  <h3>校准目标</h3>
+  <p>初始化时，先把全联盟的节奏、两分 / 三分 / 罚球命中率、失误率、前场篮板率、罚球数、犯规数和主场分差对齐本赛季真实值，再对 30 支球队的进攻和防守效率做残差校准。模拟比分的波动也做了校准：落后方效率略升、领先方略降，加上每场共同的节奏与手感波动，让分差和总分的离散程度接近 NBA 实际（同一盘口下分差标准差约 13–14 分）。</p>
+  <h3>局限</h3>
+  <ul>
+    <li>回测是样本内的：球员能力值已经包含被回测的比赛，所以回测数字偏乐观，真实水平要看每天积累的赛前预测记录。</li>
+    <li>伤病状态以赛前最后一次抓取为准，赛前临时决定的出场无法预知。</li>
+    <li>新交易球员在新球队的角色未知，模型先按原分钟数的 85% 处理，首发概率也打折。</li>
+    <li>盘口回测同样是样本内的，模型在这些比赛上的优势会被高估。</li>
+    <li>这是统计模型，盘口数据只用于模型评估与对照，不构成任何投注建议。</li>
+  </ul>
+  <h3>数据来源</h3>
+  <p class="mute">NBA.com 统计与比赛数据（cdn.nba.com、stats.nba.com）、official.nba.com 裁判安排、ESPN 伤病列表与 DraftKings 盘口、NBA 官方赔率源（cdn.nba.com）。</p>
+  </div>
+</section>
+</div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>(x==null||isNaN(x))?'—':(x*100).toFixed(1)+'%';
+const hcp=x=>x==null?'—':(x>0?'+':'')+(+x).toFixed(1);
+const f1=x=>(x==null||isNaN(x))?'—':(+x).toFixed(1);
+const S={mode:'model',days:[],di:0,gi:0,pred:{},model:null,players:null,teams:null,refs:null,pf:'all',ppage:0,psort:10,pdir:-1};
+const J=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()};
+const statusCn={Active:'健康',Available:'可出战',Out:'缺阵',Doubtful:'大概率缺阵',Questionable:'出战成疑',Probable:'大概率出战','Day-To-Day':'每日观察'};
+const PT={Transition:'快攻',Isolation:'单打',PRBallHandler:'挡拆持球',PRRollman:'挡拆顺下',Postup:'背身',Spotup:'定点投篮',Handoff:'手递手',Cut:'空切',OffScreen:'绕掩护',OffRebound:'二次进攻'};
+
+function route(){
+  const h=(location.hash||'#games').slice(1);
+  const v=['games','calibration','ledger','players','teams','refs','method'].includes(h)?h:'games';
+  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+  document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(v==='players')loadPlayers();if(v==='teams')loadTeams();if(v==='refs')loadRefs();if(v==='calibration')renderCalib();if(v==='ledger')loadLedger();
+}
+addEventListener('hashchange',route);
+
+async function boot(){
+  try{
+    const [days,model]=await Promise.all([J('data/days.json'),J('data/model.json')]);
+    S.days=days.days||[];S.model=model;
+    const cal=model.calibration||[];const last=cal.length?cal[cal.length-1].cumulative:null;
+    $('meta').innerHTML=`模型版本 <b>v${esc(model.version)}</b><br>更新于 ${esc((model.updated_utc||'').replace('T',' ').slice(0,16))} UTC`+(last&&last.n?`<br>赛前预测累计 ${esc(last.n)} 场 · 命中率 ${pct(last.accuracy)}`:'<br>赛前预测记录从今天开始累积');
+    S.di=Math.max(0,S.days.length-1);
+    const want=localStorage?.getItem?.('nbaDay');if(want){const k=S.days.findIndex(d=>d.date===want);if(k>=0)S.di=k}
+  }catch(e){$('readout').innerHTML='<p>数据载入失败：'+esc(e.message)+'</p>';}
+  route();renderDay();
+}
+$('prev').onclick=()=>{if(S.di>0){S.di--;S.gi=0;renderDay()}};
+$('next').onclick=()=>{if(S.di<S.days.length-1){S.di++;S.gi=0;renderDay()}};
+
+async function renderDay(){
+  const day=S.days[S.di];if(!day){$('dlabel').textContent='暂无数据';return}
+  try{localStorage.setItem('nbaDay',day.date)}catch(e){}
+  $('dlabel').textContent=day.date;$('prev').disabled=S.di===0;$('next').disabled=S.di===S.days.length-1;
+  const done=day.games.filter(g=>g.actual).length,hit=day.games.filter(g=>g.correct===1).length;
+  $('dinfo').textContent=`${day.games.length} 场比赛`+(done?` · 已完赛 ${done} 场，猜中胜负 ${hit} 场`:' · 赛前预测');
+  $('strips').innerHTML=day.games.map((g,i)=>{const ph=g.p_home;const fav=ph>=.5?`主胜 ${pct(ph)}`:`客胜 ${pct(1-ph)}`;
+    const act=g.actual?`实际 ${esc(g.actual)} ${g.correct?'✓':'✗'}`:(g.open_spread!=null?`初盘 主${hcp(g.open_spread)} / ${f1(g.open_total)}`:'');
+    return `<button class="strip" data-i="${i}" aria-pressed="${i===S.gi}"><span><b>${esc(g.away_cn)}</b> <span class="mute">${esc(g.away)}</span></span><span class="s">${f1(g.mean_away)} – ${f1(g.mean_home)}</span><span class="h"><b>${esc(g.home_cn)}</b> <span class="mute">${esc(g.home)}</span></span><span class="p">${fav}<br>${act}</span></button>`}).join('');
+  document.querySelectorAll('.strip').forEach(b=>b.onclick=()=>{S.gi=+b.dataset.i;document.querySelectorAll('.strip').forEach(x=>x.setAttribute('aria-pressed',x===b));renderGame()});
+  if(!S.pred[day.date]){$('readout').innerHTML='<p>载入比赛模拟…</p>';try{S.pred[day.date]=await J('data/pred_'+day.date.replaceAll('-','')+'.json')}catch(e){$('readout').innerHTML='<p>载入失败</p>';return}}
+  renderGame();
+}
+
+function boxTable(rows){
+  const mx=Math.max(...rows.map(r=>r.min),1);
+  return `<thead><tr><th>球员</th><th>出场概率</th><th>预计分钟</th><th>得分</th><th>篮板</th><th>助攻</th><th>投篮</th><th>三分</th><th>罚球</th></tr></thead><tbody>`+
+  rows.filter(r=>r.min>=0.5).map(r=>`<tr><td><span class="${r.starter?'st':''}">${esc(r.name)}</span>${r.starter?' <span class="tag">首发</span>':''}${r.avail<1?` <span class="tag red">${esc(statusCn[r.status]||r.status)}</span>`:''}</td><td>${Math.round(r.avail*100)}%</td><td><span class="minbar" style="width:${Math.round(r.min/mx*60)}px"></span>${f1(r.min)}</td><td>${f1(r.pts)}</td><td>${f1(r.reb)}</td><td>${f1(r.ast)}</td><td>${esc(r.fg)}</td><td>${esc(r.fg3)}</td><td>${esc(r.ft)}</td></tr>`).join('')+'</tbody>';
+}
+function repBox(rows){
+  return `<thead><tr><th>球员</th><th>分钟</th><th>得分</th><th>篮板</th><th>助攻</th><th>投篮</th><th>三分</th><th>罚球</th><th>+/-</th></tr></thead><tbody>`+
+  rows.map(r=>`<tr><td><span class="${r.starter?'st':''}">${esc(r.name)}</span></td><td>${r.min}</td><td>${r.pts}</td><td>${r.reb}</td><td>${r.ast}</td><td>${esc(r.fg)}</td><td>${esc(r.fg3)}</td><td>${esc(r.ft)}</td><td>${r.pm>0?'+':''}${r.pm}</td></tr>`).join('')+'</tbody>';
+}
+
+function renderGame(){
+  const day=S.days[S.di],P=S.pred[day.date];if(!P)return;
+  const g0=P.games[S.gi];if(!g0)return;const ix=day.games[S.gi]||{};
+  const hasB=!!g0.blend;if(!hasB)S.mode='model';
+  const g=S.mode==='blend'?{...g0,...g0.blend,pace:g0.pace,nsim:g0.nsim,model_version:g0.model_version}:g0;
+  const ph=g.p_home,pa=1-ph;
+  const tip=g.tip_utc?new Date(g.tip_utc).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+  const m80=[g.margin_pct['10'],g.margin_pct['90']];
+  $('readout').innerHTML=(hasB?`<div class="mode" role="group" aria-label="预测口径"><button data-m="model" aria-pressed="${S.mode==='model'}">纯模型</button><button data-m="blend" aria-pressed="${S.mode==='blend'}">盘口融合</button></div>`:'')+`
+   <div class="teams"><div class="tm">${esc(g.away_cn)}<small>${esc(g.away)} · 客场${g.b2b_away?' · 背靠背':''}</small></div><div class="sc">${Math.round(g.mean_away)}<span style="color:#e8251a"> : </span>${Math.round(g.mean_home)}</div><div class="tm r">${esc(g.home_cn)}<small>${esc(g.home)} · 主场${g.b2b_home?' · 背靠背':''}</small></div></div>
+   <div class="pbar" role="img" aria-label="胜率"><span class="a" style="width:${Math.max(pa*100,12)}%">${pct(pa)}</span><span class="h" style="width:${Math.max(ph*100,12)}%">${pct(ph)}</span></div>
+   <div class="kv"><div><b>${g.margin>0?esc(g.home_cn)+' -'+f1(g.margin):esc(g.away_cn)+' -'+f1(-g.margin)}</b><span>预测让分（平均分差）</span></div><div><b>${f1(g.total)}</b><span>预测总分 · 80%区间 ${Math.round(g.total_pct['10'])}–${Math.round(g.total_pct['90'])}</span></div><div><b>${f1(g.pace)}</b><span>预计回合数 · 加时 ${pct(g.p_ot)}</span></div></div>
+   <div style="font-size:13px;color:#9aa4ad">主队分差 80% 区间 ${m80[0]>0?'+':''}${Math.round(m80[0])} 到 ${m80[1]>0?'+':''}${Math.round(m80[1])} · ${g.nsim} 次模拟 · 模型 v${esc(g.model_version)} · 开球 ${esc(tip)}</div>
+   ${ix.actual?`<div class="act">实际比分（客–主）${esc(ix.actual)} · 纯模型预测胜负${ix.correct?'正确 ✓':'错误 ✗'}</div>`:''}`;
+  document.querySelectorAll('#readout .mode button').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;renderGame()});
+  renderMarket(g0);
+  // factors
+  const crew=g.crew||{};const fm=crew.foul_mult?((crew.foul_mult-1)*100):0;
+  const outs=(lst,cn)=>lst&&lst.length?lst.map(x=>`<span class="tag">${esc(x.name)} · ${esc(statusCn[x.status]||x.status)}</span>`).join(''):'<span class="mute">无主要缺阵</span>';
+  const q=(rot)=>rot.filter(x=>x.avail>0&&x.avail<1).map(x=>`<span class="tag red">${esc(x.name)} · ${esc(statusCn[x.status]||x.status)} ${Math.round(x.avail*100)}%</span>`).join('');
+  const ch=g.coach_home||{},ca=g.coach_away||{};
+  $('facts').innerHTML=`
+   <dt>裁判组</dt><dd>${g.refs&&g.refs.length?esc(g.refs.join('、')):'<span class="mute">未公布（按联盟平均尺度）</span>'}${g.refs&&g.refs.length?`<br><span class="mute">吹罚尺度 ${fm>=0?'+':''}${fm.toFixed(1)}%（罚球量相对联盟），主场倾向 ${crew.home_diff>=0?'+':''}${f1(crew.home_diff)} 次罚球</span>`:''}</dd>
+   <dt>${esc(g.away_cn)}教练</dt><dd>${esc(ca.coach||'')} ${(ca.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</dd>
+   <dt>${esc(g.home_cn)}教练</dt><dd>${esc(ch.coach||'')} ${(ch.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</dd>
+   <dt>${esc(g.away_cn)}伤病</dt><dd>${outs(g.out_away)}${q(g.rotation_away)}</dd>
+   <dt>${esc(g.home_cn)}伤病</dt><dd>${outs(g.out_home)}${q(g.rotation_home)}</dd>
+   <dt>赛程</dt><dd>${g.b2b_home||g.b2b_away?[g.b2b_away?esc(g.away_cn)+'背靠背':'',g.b2b_home?esc(g.home_cn)+'背靠背':''].filter(Boolean).join('，'):'双方都不是背靠背'}</dd>
+   <dt>预计首发</dt><dd>${esc(g.away_cn)}：${esc(g.starters_away.join('、'))}<br>${esc(g.home_cn)}：${esc(g.starters_home.join('、'))}</dd>`;
+  // quarters
+  const qa=g.quarters[1],qh=g.quarters[0];
+  $('qtab').innerHTML=`<thead><tr><th>球队</th><th>第1节</th><th>第2节</th><th>第3节</th><th>第4节</th><th>加时</th><th>全场</th></tr></thead><tbody><tr><td>${esc(g.away_cn)}</td>${qa.map(f1).map(x=>`<td>${x}</td>`).join('')}<td><b>${f1(g.mean_away)}</b></td></tr><tr><td>${esc(g.home_cn)}</td>${qh.map(f1).map(x=>`<td>${x}</td>`).join('')}<td><b>${f1(g.mean_home)}</b></td></tr></tbody>`;
+  const hm=g.margin_hist,mx=Math.max(...hm,1);
+  $('hist').innerHTML=hm.map((v,i)=>`<i class="${i>=10?'h':''}" style="height:${Math.round(v/mx*100)}%" title="${-40+i*4}～${-36+i*4}"></i>`).join('');
+  $('histnote').textContent=`灰色：${g.away_cn}赢，红色：${g.home_cn}赢。每格 4 分，两端各合并超过 40 分的分差。`;
+  $('rotA').textContent=g.away_cn+' 预计轮换与数据';$('rotH').textContent=g.home_cn+' 预计轮换与数据';
+  $('boxA').innerHTML=boxTable(g.box_away||g0.box_away);$('boxH').innerHTML=boxTable(g.box_home||g0.box_home);
+  // representative game
+  const R=g0.rep;
+  $('repsrc').textContent=(R.source==='blend'?'取自盘口融合模拟：':'')+'从全部模拟里挑出比分最接近平均预测的一场，逐回合回放';
+  const nq=R.ot?5:4;
+  $('repq').innerHTML=`<thead><tr><th>模拟比分</th>${['第1节','第2节','第3节','第4节','加时'].slice(0,nq).map(x=>`<th>${x}</th>`).join('')}<th>全场</th></tr></thead><tbody><tr><td>${esc(g.away_cn)}</td>${R.quarters[1].slice(0,nq).map(x=>`<td>${x}</td>`).join('')}<td><b>${R.away}</b></td></tr><tr><td>${esc(g.home_cn)}</td>${R.quarters[0].slice(0,nq).map(x=>`<td>${x}</td>`).join('')}<td><b>${R.home}</b></td></tr></tbody>`;
+  $('repA').textContent=g.away_cn+' 模拟技术统计';$('repH').textContent=g.home_cn+' 模拟技术统计';
+  $('repBoxA').innerHTML=repBox(R.box_away);$('repBoxH').innerHTML=repBox(R.box_home);
+  const ps=[...new Set(R.pbp.map(l=>l.p))];
+  const fl=[['all','全部'],...ps.map(p=>[String(p),p<=4?`第${p}节`:`加时${p-4}`]),['score','只看得分'],['sub','只看换人']];
+  if(!fl.some(x=>x[0]===S.pf))S.pf='all';
+  $('pbpf').innerHTML=fl.map(([k,t])=>`<button data-f="${k}" aria-pressed="${S.pf===k}">${t}</button>`).join('');
+  document.querySelectorAll('#pbpf button').forEach(b=>b.onclick=()=>{S.pf=b.dataset.f;renderGame()});
+  const lines=R.pbp.filter(l=>S.pf==='all'||(S.pf==='score'?(l.k===1||l.k===3):S.pf==='sub'?l.k===9:String(l.p)===S.pf));
+  $('pbp').innerHTML=lines.map(l=>`<div class="${l.k===10||l.k===11?'q':(l.k===1||l.k===3)?'sc':''}"><span class="c">${l.p<=4?'Q'+l.p:'OT'+(l.p-4)} ${esc(l.c)}</span><span class="s">${esc(l.s.split('-').reverse().join('-'))}</span><span>${esc(l.t)}</span></div>`).join('');
+}
+
+function renderMarket(g){
+  const m=g.market,b=g.blend,v=g.vs_market||{};
+  if(!m){$('mktcard').hidden=true;return}
+  $('mktcard').hidden=false;
+  const n=m.nba||{};const pr=x=>x==null?'—':pct(x);
+  const row=(name,sp,to,ph,cov,ov,cls='')=>`<tr><td class="${cls}">${name}</td><td class="${cls}">${sp}</td><td class="${cls}">${to}</td><td class="${cls}">${ph}</td><td class="${cls}">${cov}</td><td class="${cls}">${ov}</td></tr>`;
+  $('mkt').innerHTML=`<thead><tr><th>来源</th><th>主队让分（−为主让）</th><th>总分</th><th>主队胜率</th><th>主队赢初盘</th><th>大于初盘总分</th></tr></thead><tbody>`+
+   row(`初盘 · ${esc(m.book||'DraftKings')}`,hcp(m.open_spread),f1(m.open_total),pr(m.p_home_open)+' <span class="mute">（独赢去水）</span>','—','—')+
+   row(`当前盘 · ${esc(m.book||'DraftKings')}`,hcp(m.spread),f1(m.total),pr(m.p_home),'—','—')+
+   (n.book?row(`NBA 官方赔率源 · ${esc(n.book)}`,`${hcp(n.open_spread)} → ${hcp(n.spread)}`,'—',`${pr(n.p_home_open)} → ${pr(n.p_home)}`,'—','—'):'')+
+   row('纯模型',hcp(-g.margin),f1(g.total),pct(g.p_home),pr(v.p_cover_open),pr(v.p_over_open))+
+   (b?row(`融合模拟 <span class="mute">（模型 ${Math.round(b.w_margin*100)}% · 初盘 ${100-Math.round(b.w_margin*100)}%）</span>`,hcp(-b.margin),f1(b.total),pct(b.p_home),pr(b.p_cover_open),pr(b.p_over_open),'hl'):'')+'</tbody>';
+  const mv=g.movement||{};
+  $('mvnotes').innerHTML=(mv.notes||[]).map(t=>`<li>${esc(t)}</li>`).join('')||'<li class="mute">暂无走势数据</li>';
+  const BR=(S.pred[S.days[S.di].date]||{}).move_base_rates;
+  $('mvbase').innerHTML=BR?brText(BR):'';
+  const dm=-g.margin-(m.open_spread??NaN),dt=g.total-(m.open_total??NaN);
+  $('mktnote').textContent=`纯模型与初盘的差距：分差 ${isNaN(dm)?'—':(Math.abs(dm).toFixed(1)+' 分（模型更看好'+(dm<0?g.home_cn:g.away_cn)+'）')}，总分 ${isNaN(dt)?'—':((dt>0?'高 ':'低 ')+Math.abs(dt).toFixed(1)+' 分')}。赢盘和大分概率按初盘计算，正好打平算一半。盘口数据只用于模型评估与对照，不构成投注建议。`;
+}
+
+function rt(x){return x&&x.n?`${pct(x.rate)}（${x.k}/${x.n}，95% 区间 ${pct(x.ci_lo)}–${pct(x.ci_hi)}）`:'样本不足'}
+function brText(B){return `历史参考（${B.n_games} 场有初盘和收盘的比赛）：让分移动 ≥${B.threshold} 分时，结果落在移动方向（相对初盘）的比例 ${rt(B.spread_follow_open)}；模型和走势反向时，模型那边相对初盘的命中率 ${rt(B.model_when_move_against)}。样本还小，区间很宽。`}
+async function loadLedger(){
+  let L;try{L=await J('data/ledger.json')}catch(e){$('btab').innerHTML='<tr><td>还没有账本数据</td></tr>';return}
+  const k=(v,t)=>`<div class="kpi"><b>${v}</b><span>${t}</span></div>`,money=x=>x==null?'—':(x<0?'−$':'$')+Math.abs(x).toFixed(2),sm=x=>x==null?'—':(x>0?'+':x<0?'−':'')+'$'+Math.abs(x).toFixed(2);
+  const A=L.bets_summary.all,mon=L.bets_summary.months,cm=new Date().toISOString().slice(0,7),M=mon[cm]||{n:0,net:0};
+  $('bkpis').innerHTML=k(A.n+(A.pending?` <span style="font-size:15px" class="mute">+${A.pending} 待结算</span>`:''),'已结算笔数')+k(`${A.w}-${A.l}-${A.p}`,'胜-负-走')+k(money(A.staked),'已结算投入')+k(`<span class="${A.net>0?'ok':A.net<0?'bad':''}">${sm(A.net)}</span>`,'累计净盈亏')+k(`<span class="${M.net>0?'ok':M.net<0?'bad':''}">${sm(M.net)}</span>`,'本月净盈亏');
+  const mk={spread:'让分',total:'大小分',ml:'独赢'},rs={win:'<span class="ok">赢</span>',loss:'<span class="bad">输</span>',push:'走盘',pending:'<span class="mute">待结算</span>'};
+  const pickTxt=b=>{const [a,h]=b.game.split('@');if(b.market==='total')return (b.pick==='over'?'大 ':'小 ')+b.line;const t=b.pick==='home'?h:a;return b.market==='ml'?t+' 独赢':t+' '+(b.line>0?'+':'')+b.line};
+  const od=x=>(x>0?'+':'')+x;
+  $('btab').innerHTML='<thead><tr><th>日期</th><th>比赛（客@主）</th><th>玩法</th><th>选择</th><th>赔率</th><th>金额</th><th>结果</th><th>比分（客–主）</th><th>盈亏</th></tr></thead><tbody>'+
+    (L.bets.length?L.bets.slice().reverse().map(b=>`<tr><td>${esc(b.date.slice(5))}</td><td>${esc(b.game)}</td><td>${mk[b.market]}</td><td>${esc(pickTxt(b))}</td><td>${od(b.odds)}</td><td>$${b.stake}</td><td>${rs[b.result]||esc(b.result)}</td><td>${esc(b.final||'')}</td><td>${b.result==='pending'?'':sm(b.net)}</td></tr>`).join(''):'<tr><td colspan="9" class="mute">还没有记录。下注后在对话里告诉我比赛、选择、盘口、赔率和金额（5 或 10 美元），我会记进来。</td></tr>')+'</tbody>';
+  $('bmon').innerHTML='<thead><tr><th>月份</th><th>笔数</th><th>胜-负-走</th><th>命中率</th><th>投入</th><th>净盈亏</th><th>回报率</th></tr></thead><tbody>'+Object.entries(mon).reverse().map(([m,x])=>`<tr><td>${m}</td><td>${x.n}</td><td>${x.w}-${x.l}-${x.p}</td><td>${pct(x.hit)}</td><td>${money(x.staked)}</td><td>${sm(x.net)}</td><td>${x.roi==null?'—':pct(x.roi)}</td></tr>`).join('')+'</tbody>';
+  const P=L.paper,row=(t,x)=>`<tr><td>${t}</td><td>${x.n}</td><td>${x.w}-${x.l}-${x.p}</td><td>${pct(x.hit)}</td><td>${x.ci_lo==null?'—':pct(x.ci_lo)+'–'+pct(x.ci_hi)}</td><td>${money(x.staked)}</td><td class="${x.net>0?'ok':x.net<0?'bad':''}">${sm(x.net)}</td><td>${x.roi==null?'—':pct(x.roi)}</td></tr>`;
+  $('ptab2').innerHTML='<thead><tr><th>类别</th><th>场次</th><th>胜-负-走</th><th>命中率</th><th>95% 区间</th><th>虚拟投入</th><th>净盈亏</th><th>回报率</th></tr></thead><tbody>'+row('让分 · 全部',P.spread)+row('让分 · 模型与盘口差 ≥3 分',P.spread_3)+row('大小分 · 全部',P.total)+row('大小分 · 差 ≥4 分',P.total_4)+row('合计',P.all)+'</tbody>';
+  $('prows').innerHTML='<thead><tr><th>日期</th><th>比赛</th><th>玩法</th><th>模型一边</th><th>赔率</th><th>差距</th><th>实际（客–主）</th><th>结果</th><th>盈亏</th></tr></thead><tbody>'+
+    (P.rows.length?P.rows.slice().reverse().map(r=>`<tr><td>${esc((r.date||'').slice(5))}</td><td>${esc(r.game)}</td><td>${mk[r.market]}</td><td>${esc(pickTxt({...r,game:r.game}))}</td><td>${od(r.odds)}</td><td>${r.edge}</td><td>${esc(r.actual||'')}</td><td>${rs[r.result]}</td><td>${sm(r.net)}</td></tr>`).join(''):'<tr><td colspan="9" class="mute">今晚的比赛打完后，明天开始出现第一批记录。</td></tr>')+'</tbody>';
+  const B=L.move_base_rates,B2=L.move_base_rates_2,tr=(t,a,b)=>`<tr><td>${t}</td><td style="white-space:normal">${rt(a)}</td><td style="white-space:normal">${rt(b)}</td></tr>`;
+  $('mvtab').innerHTML='<thead><tr><th>情形</th><th>移动 ≥1 分</th><th>移动 ≥2 分</th></tr></thead><tbody>'+
+    tr('让分：结果落在移动方向（相对初盘）',B.spread_follow_open,B2.spread_follow_open)+tr('让分：结果落在移动方向（相对收盘）',B.spread_follow_close,B2.spread_follow_close)+
+    tr('模型与走势同向：模型那边相对初盘命中',B.model_when_move_with,B2.model_when_move_with)+tr('模型与走势反向：模型那边相对初盘命中',B.model_when_move_against,B2.model_when_move_against)+
+    tr('总分：结果落在移动方向（相对初盘）',B.total_follow_open,B2.total_follow_open)+tr('总分：结果落在移动方向（相对收盘）',B.total_follow_close,B2.total_follow_close)+'</tbody>';
+  $('mvtnote').textContent=`基于 ${B.n_games} 场有初盘、收盘和赛果的比赛（12/6 起，DraftKings）。"相对初盘"高于 50% 说明走势里有真实信息；"相对收盘"接近 50% 说明收盘价已经把信息吃进去了。12/6–12/16 的模型数据是样本内的，模型相关两行偏乐观。盘口数据只用于模型评估与对照，不构成投注建议。`;
+}
+
+function renderCalib(){
+  const M=S.model;if(!M)return;
+  const bt=M.backtest||{},m=bt.metrics||{};const cal=M.calibration||[];const last=cal.length?cal[cal.length-1].cumulative:null;
+  const k=(v,t)=>`<div class="kpi"><b>${v}</b><span>${t}</span></div>`;
+  $('kpis').innerHTML=(last&&last.n?k(last.n,'赛前预测已完赛场次')+k(pct(last.accuracy),'赛前预测胜负命中率')+k(last.brier.toFixed(3),'Brier 分数（越低越好）')+k(f1(last.margin_mae),'分差平均误差'):'')+
+    k(m.n??'—','回测场次（12/6–12/16）')+k(m.accuracy!=null?pct(m.accuracy):'—','回测胜负命中率')+k(m.brier!=null?m.brier.toFixed(3):'—','回测 Brier')+k(f1(m.margin_mae),'回测分差 MAE')+k(f1(m.total_mae),'回测总分 MAE')+k(f1(bt.minutes_mae),'球员上场时间 MAE（分钟）');
+  $('btnote').textContent=(bt.note||'')+'。回测时用的是当场实际出战的球员和首发，但上场时间用模型自己的预测。';
+  $('clog').innerHTML=`<thead><tr><th>日期</th><th>场次</th><th>胜负命中</th><th>Brier</th><th>分差 MAE</th><th>总分 MAE</th><th>模型版本</th><th>温度</th><th>主场系数</th></tr></thead><tbody>`+
+    (cal.length?cal.slice().reverse().map(c=>`<tr><td>${esc(c.date)}</td><td>${c.day.n}</td><td>${pct(c.day.accuracy)}</td><td>${c.day.brier.toFixed(3)}</td><td>${f1(c.day.margin_mae)}</td><td>${f1(c.day.total_mae)}</td><td>v${esc(c.params.version)}</td><td>${(+c.params.temperature).toFixed(2)}</td><td>${(+c.params.hca).toFixed(4)}</td></tr>`).join(''):'<tr><td colspan="9" class="mute">第一次赛后校准会在 12 月 17 日的比赛打完后的下一次运行中写入。</td></tr>')+'</tbody>';
+  $('clognote').textContent='每次赛后校准：球队进攻/防守修正按每百回合误差的 7% 更新（主客队各分一半），全局效率、节奏、主场系数、裁判尺度慢速跟随，胜率温度系数用全部历史预测重新拟合。';
+  const pn={blend_w_margin:'融合：模型分差权重',blend_w_total:'融合：模型总分权重',blend_w_margin_prior:'融合：分差权重先验',blend_w_total_prior:'融合：总分权重先验',eff_scale:'全局命中率系数',pace_scale:'节奏系数',tov_scale:'失误系数',orb_scale:'前场篮板系数',foul_scale:'犯规系数',three_scale:'三分命中系数',rim_scale:'篮下命中系数',hca:'主场命中加成',temperature:'胜率温度（<1 更自信）',min_gamma:'分钟集中度'};
+  $('ptab').innerHTML='<thead><tr><th>参数</th><th>值</th></tr></thead><tbody>'+Object.entries(M.params||{}).map(([a,b])=>`<tr><td>${esc(pn[a]||a)}</td><td>${(+b).toFixed(4)}</td></tr>`).join('')+'</tbody>';
+  const PT=M.pit;
+  if(PT&&PT.n){
+    $('pitcard').hidden=false;const pm=PT.metrics||{},pk=PT.market||{},pc=PT.clv||{},pb=PT.bootstrap||{};
+    const kk=(v,t)=>`<div class="kpi"><b>${v}</b><span>${t}</span></div>`;
+    $('pitkpis').innerHTML=kk(PT.n,`场次（${esc(PT.start)}–${esc(PT.end)}）`)+kk(pct(pm.accuracy),'猜中胜负')+kk(f1(pm.margin_mae),'分差平均误差')+kk(f1(pm.total_mae),'总分平均误差')+kk(pk.spread_side_hit!=null?pct(pk.spread_side_hit):'—',`站初盘一边命中（${pk.spread_side_n??0} 场）`)+kk(pc.rate!=null?pct(pc.rate):'—',`盘口往模型方向移动（${pc.n??0} 场）`);
+    $('pittab').innerHTML='<thead><tr><th>指标（有盘口的场次）</th><th>纯模型</th><th>初盘</th><th>收盘</th></tr></thead><tbody>'+
+      `<tr><td>分差平均误差（${pk.n_margin??0} 场）</td><td>${f1(pk.margin_mae_model)}</td><td>${f1(pk.margin_mae_open)}</td><td>${f1(pk.margin_mae_close)}</td></tr>`+
+      `<tr><td>总分平均误差</td><td>${f1(pk.total_mae_model)}</td><td>${f1(pk.total_mae_open)}</td><td>${f1(pk.total_mae_close)}</td></tr>`+
+      `<tr><td>模型不比收盘准的概率（bootstrap）</td><td>分差 ${pct(pb.p_model_not_better_than_close_margin)}</td><td>总分 ${pct(pb.p_model_not_better_than_close_total)}</td><td></td></tr></tbody>`;
+    $('pitnote').textContent=(PT.note||'')+' 追踪防守数据无法按日期还原，回测中设为中性。盘口数据只用于模型评估与对照，不构成投注建议。';
+  }
+  const mk=bt.market||{},live=M.market_live||{},bw=M.blend||{};
+  const mae=(a,b)=>a==null?'—':`${f1(a)}`;
+  $('mkpis').innerHTML=k(f1(mk.margin_mae_model),'回测分差 MAE · 纯模型')+k(f1(mk.margin_mae_open),'回测分差 MAE · 初盘')+k(f1(mk.margin_mae_close),'回测分差 MAE · 收盘')+k(f1(mk.total_mae_model),'回测总分 MAE · 纯模型')+k(f1(mk.total_mae_open),'回测总分 MAE · 初盘')+k(mk.spread_side_hit!=null?pct(mk.spread_side_hit):'—',`模型站初盘一边的命中率（${mk.spread_side_n??0} 场）`)+k(mk.total_side_hit!=null?pct(mk.total_side_hit):'—',`模型大小分方向命中率（${mk.total_side_n??0} 场）`);
+  const lr=(t,a,b,c,d)=>`<tr><td>${t}</td><td>${a}</td><td>${b}</td><td>${c}</td><td>${d}</td></tr>`;
+  $('mtab').innerHTML='<thead><tr><th>指标</th><th>纯模型</th><th>初盘</th><th>收盘</th><th>融合</th></tr></thead><tbody>'+
+    lr(`回测分差 MAE（${mk.n_margin??0} 场）`,f1(mk.margin_mae_model),f1(mk.margin_mae_open),f1(mk.margin_mae_close),'—')+
+    lr('回测总分 MAE',f1(mk.total_mae_model),f1(mk.total_mae_open),f1(mk.total_mae_close),'—')+
+    lr(`赛前实测分差 MAE（${live.n_margin??0} 场）`,f1(live.margin_mae_model),f1(live.margin_mae_open),f1(live.margin_mae_close),f1(live.margin_mae_blend))+
+    lr('赛前实测总分 MAE',f1(live.total_mae_model),f1(live.total_mae_open),f1(live.total_mae_close),f1(live.total_mae_blend))+
+    lr('赛前实测：站初盘一边命中',live.spread_side_hit!=null?pct(live.spread_side_hit)+` (${live.spread_side_n})`:'—','','','')+
+    lr('赛前实测：猜中胜负',live.winner_model!=null?pct(live.winner_model):'—',live.winner_open_fav!=null?pct(live.winner_open_fav)+' <span class="mute">初盘热门</span>':'—','','')+'</tbody>';
+  const ws=[0,20,30,40,50,100];
+  $('wtab').innerHTML='<thead><tr><th>模型权重（回测）</th><th>分差 MAE</th><th>总分 MAE</th></tr></thead><tbody>'+ws.map(w=>`<tr><td>${w}%${w===0?' <span class="mute">只用初盘</span>':w===100?' <span class="mute">纯模型</span>':''}</td><td>${f1(mk['blend'+w+'_margin_mae'])}</td><td>${f1(mk['blend'+w+'_total_mae'])}</td></tr>`).join('')+
+    `<tr><td><b>当前使用</b></td><td><b>${bw.w_margin!=null?Math.round(bw.w_margin*100)+'%':'—'}</b></td><td><b>${bw.w_total!=null?Math.round(bw.w_total*100)+'%':'—'}</b></td></tr></tbody>`;
+  $('mnote').textContent=`回测把 12/6–12/16 的模型预测和 DraftKings 初盘、收盘对照。${bt.market_note||''}。正因为样本内偏乐观，融合权重从保守的模型 35% 起步，之后只用每天赛前记录（样本外）重新估计。盘口数据只用于模型评估与对照，不构成投注建议。`;
+  const rows=(bt.rows||[]).slice().reverse();
+  $('bttab').innerHTML='<thead><tr><th>比赛（客@主）</th><th>预测</th><th>实际</th><th>主胜率</th><th>胜负</th></tr></thead><tbody>'+rows.map(r=>{const ok=(r.p_raw>=.5)===(r.act_margin>0);return `<tr><td>${esc(r.date.slice(5))} ${esc(r.away)}@${esc(r.home)}</td><td>${Math.round(r.pred_a)}-${Math.round(r.pred_h)}</td><td>${r.act_a}-${r.act_h}</td><td>${pct(r.p_raw)}</td><td class="${ok?'ok':'bad'}">${ok?'✓':'✗'}</td></tr>`}).join('')+'</tbody>';
+}
+
+async function loadPlayers(){
+  if(!S.players){try{S.players=await J('data/players.json')}catch(e){$('ptable').innerHTML='<tr><td>载入失败</td></tr>';return}
+    const teams=[...new Set(S.players.rows.map(r=>r[1]))].sort();$('tsel').innerHTML='<option value="">全部球队</option>'+teams.map(t=>`<option>${esc(t)}</option>`).join('');
+    $('q').oninput=()=>{S.ppage=0;renderPlayers()};$('tsel').onchange=()=>{S.ppage=0;renderPlayers()};
+    $('pp').onclick=()=>{if(S.ppage>0){S.ppage--;renderPlayers()}};$('pn').onclick=()=>{S.ppage++;renderPlayers()};}
+  renderPlayers();
+}
+function renderPlayers(){
+  const P=S.players,q=$('q').value.trim().toLowerCase(),t=$('tsel').value;
+  let rows=P.rows.filter(r=>(!q||r[0].toLowerCase().includes(q))&&(!t||r[1]===t));
+  const c=S.psort;rows.sort((a,b)=>typeof a[c]==='string'?a[c].localeCompare(b[c])*S.pdir:(a[c]-b[c])*S.pdir);
+  const per=60,pages=Math.max(1,Math.ceil(rows.length/per));if(S.ppage>=pages)S.ppage=pages-1;
+  const sl=rows.slice(S.ppage*per,S.ppage*per+per);
+  $('pinfo').textContent=`${rows.length} 名球员（本赛季出场 30 分钟以上）· 点击表头排序`;
+  $('pgl').textContent=`第 ${S.ppage+1} / ${pages} 页`;
+  const shade=v=>v>=90?'background:rgba(232,37,26,.22);font-weight:700':v>=75?'background:rgba(232,37,26,.10)':'';
+  $('ptable').innerHTML='<thead><tr>'+P.cols.map((h,i)=>`<th data-c="${i}" style="cursor:pointer">${esc(h)}${i===S.psort?(S.pdir<0?' ↓':' ↑'):''}</th>`).join('')+'</tr></thead><tbody>'+
+   sl.map(r=>'<tr>'+r.map((v,i)=>`<td style="${i>=10&&i<=25?shade(v):''}">${esc(v)}</td>`).join('')+'</tr>').join('')+'</tbody>';
+  document.querySelectorAll('#ptable th').forEach(h=>h.onclick=()=>{const c=+h.dataset.c;if(S.psort===c)S.pdir*=-1;else{S.psort=c;S.pdir=c<3?1:-1}renderPlayers()});
+}
+async function loadTeams(){
+  if(!S.teams){try{S.teams=await J('data/teams.json')}catch(e){return}}
+  $('ttable').innerHTML='<thead><tr><th>球队</th><th>主教练</th><th>战绩</th><th>净效率</th><th>节奏</th><th>风格标签</th><th>最常用战术</th><th>防守：对手篮下/三分出手</th><th>模型修正（攻/防）</th></tr></thead><tbody>'+
+   S.teams.teams.map(t=>{const top=Object.entries(t.style).sort((a,b)=>b[1][0]-a[1][0]).slice(0,4).map(([k,v])=>`${PT[k]||k} ${v[0]}%`).join('，');
+   return `<tr><td><b>${esc(t.cn)}</b> <span class="mute">${esc(t.abbr)}</span></td><td>${esc(t.coach)}</td><td>${t.w}-${t.l}</td><td class="${t.net>=0?'ok':'bad'}">${t.net>0?'+':''}${t.net}</td><td>${t.pace}</td><td style="white-space:normal;text-align:left">${t.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</td><td style="white-space:normal;text-align:left">${esc(top)}</td><td>${t.opp_ra}% / ${t.opp_3}%</td><td>${t.adj_off>0?'+':''}${t.adj_off} / ${t.adj_def>0?'+':''}${t.adj_def}</td></tr>`}).join('')+'</tbody>';
+}
+async function loadRefs(){
+  if(!S.refs){try{S.refs=await J('data/refs.json')}catch(e){return}}
+  const L=S.refs.lg;$('refnote').textContent=`联盟场均罚球 ${f1(L.fta)} 次、犯规 ${f1(L.pf)} 次，主队平均比客队多罚 ${f1(L.home_diff)} 次。下表是每位裁判在场时相对平均的额外罚球和犯规（已剔除两队自身倾向，样本少的裁判向 0 收缩），以及主场倾向。`;
+  $('rtable').innerHTML='<thead><tr><th>裁判</th><th>执法场次</th><th>场均罚球效应</th><th>场均犯规效应</th><th>主场倾向（罚球差）</th><th>尺度</th></tr></thead><tbody>'+
+   S.refs.refs.map(r=>`<tr><td>${esc(r.name)}</td><td>${r.n}</td><td>${r.fta>0?'+':''}${r.fta}</td><td>${r.pf>0?'+':''}${r.pf}</td><td>${r.home>0?'+':''}${r.home}</td><td>${r.fta>1?'<span class="bad">偏严</span>':r.fta<-1?'偏松':'中性'}</td></tr>`).join('')+'</tbody>';
+}
+boot();
+}
+</script>
+</body>
+</html>
