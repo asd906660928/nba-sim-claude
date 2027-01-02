@@ -192,27 +192,27 @@
   },
   {
    "team": "DAL",
-   "player": "Tobi Lawal",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
-  },
-  {
-   "team": "DAL",
-   "player": "Cooper Flagg",
-   "status": "Doubtful",
-   "note": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
-  },
-  {
-   "team": "DAL",
    "player": "Caleb Martin",
-   "status": "Doubtful",
-   "note": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+   "status": "Out",
+   "note": "Martin (ankle) has been ruled out for Friday's game against Houston."
   },
   {
    "team": "DAL",
    "player": "Daniel Gafford",
-   "status": "Doubtful",
-   "note": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+   "status": "Out",
+   "note": "Gafford (knee) is listed as out for Friday's game against the Rockets."
+  },
+  {
+   "team": "DAL",
+   "player": "Cooper Flagg",
+   "status": "Out",
+   "note": "Flagg (arm) won't play in Friday's game against Houston."
+  },
+  {
+   "team": "DAL",
+   "player": "Tobi Lawal",
+   "status": "Out",
+   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
   },
   {
    "team": "DAL",
@@ -249,12 +249,6 @@
    "player": "Rui Hachimura",
    "status": "Out",
    "note": "Hachimura (illness) is listed as out for Saturday's game versus New York."
-  },
-  {
-   "team": "DEN",
-   "player": "Trevon Brazile",
-   "status": "Out",
-   "note": "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
   },
   {
    "team": "DEN",
@@ -319,14 +313,8 @@
   {
    "team": "HOU",
    "player": "Marcus Smart",
-   "status": "Questionable",
-   "note": "Smart is questionable for Friday's game against the Mavericks due to an illness."
-  },
-  {
-   "team": "HOU",
-   "player": "Tari Eason",
-   "status": "Questionable",
-   "note": "Eason (thigh) is listed as questionable for Friday's game against the Rockets."
+   "status": "Out",
+   "note": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com."
   },
   {
    "team": "HOU",
@@ -433,8 +421,8 @@
   {
    "team": "MIA",
    "player": "Pelle Larsson",
-   "status": "Day-To-Day",
-   "note": "Larsson will come off the bench for Thursday's game against the Thunder."
+   "status": "Probable",
+   "note": "Larsson (ankle) is listed as probable for Saturday's game against the Pelicans."
   },
   {
    "team": "MIA",
@@ -528,21 +516,21 @@
   },
   {
    "team": "NY",
-   "player": "OG Anunoby",
-   "status": "Day-To-Day",
-   "note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
-  },
-  {
-   "team": "NY",
    "player": "Landry Shamet",
-   "status": "Out",
-   "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
+   "status": "Doubtful",
+   "note": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets."
   },
   {
    "team": "NY",
    "player": "Jordan Clarkson",
-   "status": "Day-To-Day",
-   "note": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one reb"
+   "status": "Out",
+   "note": "Clarkson (foot) is out for Saturday's game versus the Nuggets."
+  },
+  {
+   "team": "NY",
+   "player": "OG Anunoby",
+   "status": "Questionable",
+   "note": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver."
   },
   {
    "team": "NY",
@@ -631,14 +619,14 @@
   {
    "team": "PHI",
    "player": "Kentavious Caldwell-Pope",
-   "status": "Questionable",
-   "note": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks."
+   "status": "Out",
+   "note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports."
   },
   {
    "team": "PHI",
    "player": "VJ Edgecombe",
-   "status": "Questionable",
-   "note": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports."
+   "status": "Out",
+   "note": "Edgecombe (back) is listed as out for Friday's game in Milwaukee."
   },
   {
    "team": "PHI",
@@ -866,7 +854,7 @@
  "roster_moves": [],
  "odds": {
   "ORL@DET": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -7.5,
    "spread": -6.5,
    "open_total": 210.5,
@@ -890,19 +878,19 @@
    }
   },
   "LAC@TOR": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -7.5,
    "spread": -9.5,
    "open_total": 217.5,
-   "total": 218.5,
+   "total": 219.5,
    "ml_home_open": -336.0,
    "ml_home": -392.0,
    "ml_away_open": 270.0,
    "ml_away": 310.0,
    "spread_odds_home": -109.0,
    "spread_odds_away": -111.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -8.0,
@@ -914,23 +902,23 @@
    }
   },
   "PHI@MIL": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 11.5,
    "spread": 11.5,
    "open_total": 224.5,
-   "total": 229.5,
+   "total": 230.5,
    "ml_home_open": 447.0,
    "ml_home": 402.0,
    "ml_away_open": -610.0,
    "ml_away": -532.0,
-   "spread_odds_home": -110.0,
-   "spread_odds_away": -110.0,
-   "over_odds": -113.0,
-   "under_odds": -107.0,
+   "spread_odds_home": -106.0,
+   "spread_odds_away": -114.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": 11.0,
-    "spread": 11.5,
+    "spread": 12.5,
     "dec_home_open": 5.5,
     "dec_home": 5.0,
     "dec_away_open": 1.16,
@@ -938,7 +926,7 @@
    }
   },
   "DAL@HOU": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": -16.5,
    "spread": -13.5,
    "open_total": 222.5,
@@ -946,23 +934,23 @@
    "ml_home_open": -1180.0,
    "ml_home": -750.0,
    "ml_away_open": 740.0,
-   "ml_away": 532.0,
+   "ml_away": 530.0,
    "spread_odds_home": -108.0,
    "spread_odds_away": -112.0,
-   "over_odds": -110.0,
-   "under_odds": -110.0,
+   "over_odds": -105.0,
+   "under_odds": -115.0,
    "nba": {
     "book": "Caliente",
     "open_spread": -15.5,
     "spread": -13.5,
     "dec_home_open": 1.09,
-    "dec_home": 1.14,
+    "dec_home": 1.13,
     "dec_away_open": 7.9,
-    "dec_away": 6.0
+    "dec_away": 6.2
    }
   },
   "BOS@UTA": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "open_spread": 7.5,
    "spread": 8.5,
    "open_total": 223.5,
